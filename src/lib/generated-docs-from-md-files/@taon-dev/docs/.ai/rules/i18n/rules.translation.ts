@@ -38,6 +38,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesN
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml } from './testing.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml } from './testing.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml } from './testing.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs } from './testing.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs } from './testing.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs } from './testing.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml } from './typescript.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml } from './typescript.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml } from './typescript.component.html.de-DE.i18n.data';
@@ -80,6 +86,12 @@ export type RulesOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibG
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesNpmYarnPackagesComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTestingComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiRulesTypescriptComponentHtml 

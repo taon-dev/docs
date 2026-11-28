@@ -72,31 +72,19 @@ codeblock17Html: "/taon-dev/cms\n/taon-projects/cms\n",
 // @taonSkipNextLineCut
 codeblock18: "/src/**",
 // @taonSkipNextLineCut
-codeblock19: "/src",
+codeblock19: "taon init",
 // @taonSkipNextLineCut
-codeblock20: "taon",
+codeblock20: "taon init",
 // @taonSkipNextLineCut
-codeblock21: "taon mc my-new-migration\n",
+codeblock21: "/src",
 // @taonSkipNextLineCut
-codeblock21Html: "taon mc my-new-migration\n",
+codeblock22: "/package.json\n/taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock22: "taon lang:extract\n",
+codeblock22Html: "/package.json\n/taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock22Html: "taon lang:extract\n",
+codeblock23: "node_modules",
 // @taonSkipNextLineCut
-codeblock23: "taon",
-// @taonSkipNextLineCut
-codeblock24: "*.spec.ts\n*.test.ts\n*.spec.js\n*.test.js\n/test/**\n/tests/**\n/__tests__/**\n",
-// @taonSkipNextLineCut
-codeblock24Html: "*.spec.ts\n*.test.ts\n*.spec.js\n*.test.js\n/test/**\n/tests/**\n/__tests__/**\n",
-// @taonSkipNextLineCut
-codeblock25: "/package.json\n/taon.jsonc\n",
-// @taonSkipNextLineCut
-codeblock25Html: "/package.json\n/taon.jsonc\n",
-// @taonSkipNextLineCut
-codeblock26: "node_modules",
-// @taonSkipNextLineCut
-codeblock27: "/src/**"
+codeblock24: "/src/**"
   };
 
   headings: DocsHeading[] = [
@@ -144,21 +132,6 @@ codeblock27: "/src/**"
     "id": "project-and-artifact-management",
     "title": "Project and Artifact Management",
     "level": 1
-  },
-  {
-    "id": "taon-cli-commands",
-    "title": "Taon CLI Commands",
-    "level": 1
-  },
-  {
-    "id": "absolute-rule-never-create-or-modify-tests",
-    "title": "ABSOLUTE RULE: Never Create or Modify Tests",
-    "level": 1
-  },
-  {
-    "id": "explicit-user-override",
-    "title": "Explicit User Override",
-    "level": 2
   },
   {
     "id": "configuration-and-dependencies",

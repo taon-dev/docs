@@ -1090,28 +1090,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "project-and-artifact-management",
     "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: initialize Taon projects create Git branches in container projects build Taon projects or artifacts publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands run project initialization commands modify generated artifacts Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "taon-cli-commands",
-    "headingTitle": "Taon CLI Commands",
-    "text": "Taon CLI Commands Do not run taon commands. The only exception is migration creation: taon mc my-new-migration and language extractor taon lang:extract Do not run any other taon command unless the user explicitly requests it in the current prompt.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "absolute-rule-never-create-or-modify-tests",
-    "headingTitle": "ABSOLUTE RULE: Never Create or Modify Tests",
-    "text": "ABSOLUTE RULE: Never Create or Modify Tests Testing is not part of your responsibility unless explicitly requested by the user in the current prompt. You MUST NOT create, generate, modify, move, or delete test files or test directories. This includes, but is not limited to: *.spec.ts *.test.ts *.spec.js *.test.js /test/** /tests/** /__tests__/** It also includes: test fixtures test helpers temporary test files test configuration generated tests modifications to existing tests Do NOT add or modify tests merely because: the implementation would normally require tests existing code has tests repository conventions suggest tests tests would help verify the implementation adding tests is considered best practice acceptance criteria describe expected behavior Do not create temporary tests and delete them afterward. If a requested task would normally include test changes, skip the test portion and implement only the production source code.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "explicit-user-override",
-    "headingTitle": "Explicit User Override",
-    "text": "Explicit User Override Tests may be created or modified only when the user explicitly requests test work in the current prompt. Do not infer permission from: previous prompts previous tasks existing tests repository conventions the nature of the feature acceptance criteria best practices",
+    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands except taon init run project initialization commands except taon init Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
     "api": false
   },
   {
@@ -1125,7 +1104,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "task-boundaries",
     "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes test work builds publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
+    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
     "api": false
   },
   {
@@ -1140,6 +1119,48 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "npm-yarn-install-packages",
     "headingTitle": "npm yarn install/packages",
     "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change package.json or any files except from /src folder don't change node_modules",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "testing",
+    "headingTitle": "Testing",
+    "text": "Testing Taon can run tests for both applications and libraries. Test files can live anywhere under src/. The file suffix determines which Taon command runs them, so you can keep tests next to the code they cover. Run the commands from the root of the Taon project you want to test.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "test-types",
+    "headingTitle": "Test types",
+    "text": "Test types Test type File suffix Command Use it for Unit *.test.ts taon test Backend logic and shared TypeScript code Angular integration and component *.spec.ts taon spec Angular components, services, and browser behavior End-to-end (planned) *.e2e.ts taon e2e (planned) Complete user workflows",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "unit-tests",
+    "headingTitle": "Unit tests",
+    "text": "Unit tests Use *.test.ts files for Vite-based unit tests. They work well for backend logic and isomorphic code shared between the frontend and backend, such as validators, data transformations, and business rules. taon test For example, if your app shares a registration validator between an Angular form and a backend endpoint, use a unit test to cover which inputs the validator accepts or rejects.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "angular-integration-and-component-tests",
+    "headingTitle": "Angular integration and component tests",
+    "text": "Angular integration and component tests Use *.spec.ts files for Vite-based Angular integration and component tests. You can use Angular’s TestBed to configure the Angular dependencies your test needs and exercise components with their templates, forms, and services. taon spec For example, use a component test to check that the registration form displays the shared validator’s error message when a user enters an invalid value.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "end-to-end-tests",
+    "headingTitle": "End-to-end tests",
+    "text": "End-to-end tests End-to-end testing is planned. The taon e2e command is currently unavailable. End-to-end tests will use *.e2e.ts files to exercise complete workflows, such as submitting a registration form and signing in with the new account. Local. Taon will use WebSQL mode, where backend operations run inside the browser and SQL queries use sql.js. One Angular dev server will serve the app. Taon Cloud. When enabled, the app will send HTTP requests to a Node.js server during the test. AI coding agents can verify changes with taon test and taon spec. End-to-end tests are optional for agent tasks.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/testing.md",
+    "headingId": "run-tests-from-vs-code",
+    "headingTitle": "Run tests from VS Code",
+    "text": "Run tests from VS Code After you run taon init, the project’s generated VS Code launch configurations let you run tests from the Run and Debug view. Open a *.test.ts or *.spec.ts file and select the configuration for the current file. To run the full unit or Angular test suite, select the corresponding configuration for all files.",
     "api": false
   },
   {
@@ -1160,14 +1181,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "core-rules",
     "headingTitle": "Core rules",
-    "text": "Core rules Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
+    "text": "Core rules Before starting work on a project, run taon init in its root directory to get the latest updates to its .ai folder Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "references",
     "headingTitle": "References",
-    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Canonical examples",
+    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples",
     "api": false
   },
   {
@@ -1468,14 +1489,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "11-quick-command-reference",
     "headingTitle": "11. Quick Command Reference",
-    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev —",
+    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev — Unit tests (isomorphic, *.test.ts) taon test — Angular tests (frontend only, *.spec.ts ) taon spec — E2E (*.e2e.ts files) NOT READY YET taon e2e — Lint (all files in src) taon lint — Prettier (all files in src) taon prettier —",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "summary",
     "headingTitle": "Summary",
-    "text": "Summary Taon CLI provides a consistent workflow for managing the entire development lifecycle: Create → Build → Develop → Test → Release Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets. Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project.",
+    "text": "Summary Taon CLI provides a consistent workflow for managing the entire development lifecycle: Create → Build → Develop → Test → Release (If you are AI do not release projects) Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets. Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project.",
     "api": false
   },
   {
@@ -2945,28 +2966,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "project-and-artifact-management",
     "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: initialize Taon projects create Git branches in container projects build Taon projects or artifacts publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands run project initialization commands modify generated artifacts Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "taon-cli-commands",
-    "headingTitle": "Taon CLI Commands",
-    "text": "Taon CLI Commands Do not run taon commands. The only exception is migration creation: taon mc my-new-migration and language extractor taon lang:extract Do not run any other taon command unless the user explicitly requests it in the current prompt.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "absolute-rule-never-create-or-modify-tests",
-    "headingTitle": "ABSOLUTE RULE: Never Create or Modify Tests",
-    "text": "ABSOLUTE RULE: Never Create or Modify Tests Testing is not part of your responsibility unless explicitly requested by the user in the current prompt. You MUST NOT create, generate, modify, move, or delete test files or test directories. This includes, but is not limited to: *.spec.ts *.test.ts *.spec.js *.test.js /test/** /tests/** /__tests__/** It also includes: test fixtures test helpers temporary test files test configuration generated tests modifications to existing tests Do NOT add or modify tests merely because: the implementation would normally require tests existing code has tests repository conventions suggest tests tests would help verify the implementation adding tests is considered best practice acceptance criteria describe expected behavior Do not create temporary tests and delete them afterward. If a requested task would normally include test changes, skip the test portion and implement only the production source code.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "explicit-user-override",
-    "headingTitle": "Explicit User Override",
-    "text": "Explicit User Override Tests may be created or modified only when the user explicitly requests test work in the current prompt. Do not infer permission from: previous prompts previous tasks existing tests repository conventions the nature of the feature acceptance criteria best practices",
+    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands except taon init run project initialization commands except taon init Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
     "api": false
   },
   {
@@ -2980,7 +2980,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "task-boundaries",
     "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes test work builds publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
+    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
     "api": false
   },
   {
@@ -2995,6 +2995,48 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "npm-yarn-install-packages",
     "headingTitle": "npm yarn install/packages",
     "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change package.json or any files except from /src folder don't change node_modules",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "testing",
+    "headingTitle": "Testing",
+    "text": "Testing Taon can run tests for both applications and libraries. Test files can live anywhere under src/. The file suffix determines which Taon command runs them, so you can keep tests next to the code they cover. Run the commands from the root of the Taon project you want to test.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "test-types",
+    "headingTitle": "Test types",
+    "text": "Test types Test type File suffix Command Use it for Unit *.test.ts taon test Backend logic and shared TypeScript code Angular integration and component *.spec.ts taon spec Angular components, services, and browser behavior End-to-end (planned) *.e2e.ts taon e2e (planned) Complete user workflows",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "unit-tests",
+    "headingTitle": "Unit tests",
+    "text": "Unit tests Use *.test.ts files for Vite-based unit tests. They work well for backend logic and isomorphic code shared between the frontend and backend, such as validators, data transformations, and business rules. taon test For example, if your app shares a registration validator between an Angular form and a backend endpoint, use a unit test to cover which inputs the validator accepts or rejects.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "angular-integration-and-component-tests",
+    "headingTitle": "Angular integration and component tests",
+    "text": "Angular integration and component tests Use *.spec.ts files for Vite-based Angular integration and component tests. You can use Angular’s TestBed to configure the Angular dependencies your test needs and exercise components with their templates, forms, and services. taon spec For example, use a component test to check that the registration form displays the shared validator’s error message when a user enters an invalid value.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "end-to-end-tests",
+    "headingTitle": "End-to-end tests",
+    "text": "End-to-end tests End-to-end testing is planned. The taon e2e command is currently unavailable. End-to-end tests will use *.e2e.ts files to exercise complete workflows, such as submitting a registration form and signing in with the new account. Local. Taon will use WebSQL mode, where backend operations run inside the browser and SQL queries use sql.js. One Angular dev server will serve the app. Taon Cloud. When enabled, the app will send HTTP requests to a Node.js server during the test. AI coding agents can verify changes with taon test and taon spec. End-to-end tests are optional for agent tasks.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/testing.md",
+    "headingId": "run-tests-from-vs-code",
+    "headingTitle": "Run tests from VS Code",
+    "text": "Run tests from VS Code After you run taon init, the project’s generated VS Code launch configurations let you run tests from the Run and Debug view. Open a *.test.ts or *.spec.ts file and select the configuration for the current file. To run the full unit or Angular test suite, select the corresponding configuration for all files.",
     "api": false
   },
   {
@@ -3015,14 +3057,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/AGENTS.md",
     "headingId": "core-rules",
     "headingTitle": "Core rules",
-    "text": "Core rules Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
+    "text": "Core rules Before starting work on a project, run taon init in its root directory to get the latest updates to its .ai folder Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/AGENTS.md",
     "headingId": "references",
     "headingTitle": "References",
-    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Canonical examples",
+    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples",
     "api": false
   },
   {
@@ -4506,14 +4548,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "11-quick-command-reference",
     "headingTitle": "11. Quick Command Reference",
-    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev —",
+    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev — Unit tests (isomorphic, *.test.ts) taon test — Angular tests (frontend only, *.spec.ts ) taon spec — E2E (*.e2e.ts files) NOT READY YET taon e2e — Lint (all files in src) taon lint — Prettier (all files in src) taon prettier —",
     "api": false
   },
   {
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "summary",
     "headingTitle": "Summary",
-    "text": "Summary Taon CLI provides a consistent workflow for managing the entire development lifecycle: Create → Build → Develop → Test → Release Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets. Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project.",
+    "text": "Summary Taon CLI provides a consistent workflow for managing the entire development lifecycle: Create → Build → Develop → Test → Release (If you are AI do not release projects) Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets. Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project.",
     "api": false
   },
   {
@@ -4611,7 +4653,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/PHILOSOPHY.md",
     "headingId": "8-simplified-project-releases",
     "headingTitle": "8. Simplified Project Releases",
-    "text": "8. Simplified Project Releases Complex release workflows. Simple commands. ⚡ Taon supports standalone projects, organizational containers, and multiple release strategies. For example: taon ar cloudflare:prod A single command can execute a configured production release workflow. Future Taon Cloud integration will extend this approach with centralized orchestration.",
+    "text": "8. Simplified Project Releases Complex release workflows. Simple commands. ⚡ Taon supports standalone projects, organizational containers, and multiple release strategies. For example: taon ar cloudflare:prod A single command can execute a configured production release workflow.",
     "api": false
   },
   {

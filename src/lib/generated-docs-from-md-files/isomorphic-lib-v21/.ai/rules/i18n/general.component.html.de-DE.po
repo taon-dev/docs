@@ -123,7 +123,6 @@ msgid "Do not create, modify, move, or delete files outside the relevant project
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:68
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:135
 msgid "This includes, but is not limited to:"
 msgstr ""
 
@@ -183,146 +182,66 @@ msgstr ""
 msgid "Do <strong>not</strong>:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:114
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:111
 msgid "Your responsibility normally ends after making the requested production source-code changes inside the appropriate"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:114
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:111
 msgid "directories."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:116
-msgid "Taon CLI Commands"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:117
-msgid "Do <strong>not</strong> run"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:117
-msgid "commands."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:118
-msgid "The only exception is migration creation:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:119
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:124
-msgid "and language extractor"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:125
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:130
-msgid "Do not run any other"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:130
-msgid "command unless the user explicitly requests it in the current prompt."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:132
-msgid "ABSOLUTE RULE: Never Create or Modify Tests"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:133
-msgid "Testing is <strong>not part of your responsibility</strong> unless explicitly requested by the user in the current prompt."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:134
-msgid "You MUST NOT create, generate, modify, move, or delete test files or test directories."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:136
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:141
-msgid "It also includes:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:150
-msgid "Do NOT add or modify tests merely because:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:159
-msgid "Do not create temporary tests and delete them afterward."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:160
-msgid "If a requested task would normally include test changes, <strong>skip the test portion and implement only the production source code</strong>."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:161
-msgid "Explicit User Override"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:162
-msgid "Tests may be created or modified <strong>only when the user explicitly requests test work in the current prompt</strong>."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:163
-msgid "Do not infer permission from:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:174
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:113
 msgid "Configuration and Dependencies"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:175
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:114
 msgid "Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:176
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:115
 msgid "In particular, never modify:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:177
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock25, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:116
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:182
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:121
 msgid "Do not:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:190
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:129
 msgid "If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:192
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:131
 msgid "Task Boundaries"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:193
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:132
 msgid "Implement the requested task and avoid unrelated cleanup."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:194
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:133
 msgid "Do not perform additional:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:207
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:144
 msgid "Existing code in sibling Taon projects may be inspected and reused as a reference when useful."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:209
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:146
 msgid "Highest-Priority Working Rule"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:210
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:147
 msgid "Unless the user explicitly overrides these rules in the <strong>current prompt</strong>:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:214
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:151
 msgid "You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:215
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/general.component.html:152
 msgid "<strong>Read broadly when necessary. Modify narrowly.</strong>"
 msgstr ""

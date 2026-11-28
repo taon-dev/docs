@@ -693,344 +693,348 @@ msgstr ""
 msgid "11. Quick Command Reference"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:533
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:558
 msgid "Summary"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:534
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:559
 msgid "Taon CLI provides a consistent workflow for managing the entire development lifecycle:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:535
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:560
 msgid "<strong>Create → Build → Develop → Test → Release</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:536
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:561
+msgid "<span style=\"color:red\">(If you are AI do not release projects)</span>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:562
 msgid "Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:537
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:563
 msgid "Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:538
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:564
 msgid "Os"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:539
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:565
 msgid "=> check if port(s) are taken"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:540
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:566
 msgid "=> copy file or folder"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:541
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:567
 msgid "=> link file or folder"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:542
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:568
 msgid "=> refresh linked projects configuration (after deleting or adding new repo)"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:544
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:570
 msgid "=> set random nice colors for you vscode window"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:545
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:571
 msgid "java & tomcat"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:546
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:572
 msgid "=> select java for $JAVA_HOME"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:547
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:573
 msgid "=> select tomcat for $TOMCAT_HOME"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:548
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:574
 msgid "/etc/host"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:549
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:575
 msgid "=> modify /etc/host in a nice way"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:550
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:576
 msgid "=> open /etc/hosts files in VSCode"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:551
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:577
 msgid "Git"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:552
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:578
 msgid "Handy shortcuts"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:553
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:562
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:564
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:577
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:584
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:585
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:579
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:588
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:590
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:603
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:610
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:611
 msgid "=>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:554
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:561
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:580
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:587
 msgid "=> show origin of project"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:555
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:581
 msgid "=> remove all submodules from repo"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:556
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:582
 msgid "=> remove submodule by folder name"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:557
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:583
 msgid "=> remove git tag (if not provided name - select menu appears)"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:558
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:559
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:584
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:585
 msgid "=> display info aboutlast tag"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:560
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:586
 msgid "Remotes"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:563
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:589
 msgid "=> show all origins of project"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:565
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:591
 msgid "=> replaces default origin new provided"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:566
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:592
 msgid "=> alias to rename:origin"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:567
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:593
 msgid "=> changes http remote to ssh remote"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:568
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:594
 msgid "=> changes ssh remote to https remote"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:569
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:595
 msgid "Rebase"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:570
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:596
 msgid "=> rebase current branch with default branch"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:571
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:597
 msgid "=> rebase current branch with changes from branch-to-rebase"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:572
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:598
 msgid "Stash"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:573
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:599
 msgid "=> stash only staged files"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:574
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:600
 msgid "=> stash all files"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:575
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:601
 msgid "Reset + change branch"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:576
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:602
 msgid "=> git fetch / display menu with branches to select / select branch"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:577
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:603
 msgid "+ remove tmp files for project +"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:577
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:603
 msgid "(include children)"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:578
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:604
 msgid "=> same as"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:578
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:604
 msgid "but specific branch"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:579
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:605
 msgid "=> reset hard and pull (recrusively)"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:580
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:606
 msgid "Pull & Pull"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:581
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:607
 msgid "=> pull current branch or current workspace projects one after another"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:582
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:608
 msgid "=> pull current repo branch and first level of children projects"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:583
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:609
 msgid "=> pull current repo branch and all projects deep"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:586
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:612
 msgid "=> push current project repo with temp message"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:587
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:613
 msgid "=> push current project (+ first level children) repo with temp message"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:588
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:614
 msgid "=> push current project (+ deep children repos) repo with temp message"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:589
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:615
 msgid "=> push code to all remotes(origins) defined in .git/config"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:590
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:616
 msgid "Smart Conventional Commits Branching"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:591
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:617
 msgid "<strong>Checkout branch + add changes + commit message + push branch</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:592
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:618
 msgid "Create special branches (with metadata inside name) that can be use later with command"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:593
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:619
 msgid "<br> to \"re-push\" changes and use matadata from branch name\nas commit message."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:596
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:622
 msgid "Quick commit and push bugfix<br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:597
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:623
 msgid "<br>\n&lt;=&gt;<br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:599
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:600
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:601
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:608
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:609
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:610
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:617
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:618
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:619
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:625
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:626
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:627
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:628
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:634
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:635
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:636
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:637
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:643
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:644
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:645
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:646
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:652
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:653
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:654
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:655
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:661
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:662
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:663
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:664
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:670
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:671
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:672
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:679
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:680
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:681
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:688
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:689
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:690
 msgid "+ <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:603
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:629
 msgid "taon pfix <=> taon pushfix <=> taon push:fix"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:605
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:631
 msgid "Quick commit and push feature<br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:606
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:632
 msgid "<br>\n&lt;&gt;=&gt;<br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:612
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:638
 msgid "taon pf <=> taon pushfeature <=> taon push:feature"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:614
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:640
 msgid "Quick commit and push chore <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:615
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:641
 msgid "<br>\n&lt;=&gt;  <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:621
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:647
 msgid "taon pc <=> taon chore <=> taon pchore"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:623
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:649
 msgid "Quick commit and push docs update <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:624
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:633
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:642
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:651
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:660
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:650
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:659
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:668
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:677
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:686
 msgid "<br>\n&lt;=&gt; <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:630
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:656
 msgid "taon pd <=> taon pdocs"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:632
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:658
 msgid "Quick commit and push tests update <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:639
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:665
 msgid "taon push:test <=> taon ptest <=> taon ptests"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:641
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:667
 msgid "Quick commit and push style update (formatting, linting etc.) <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:648
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:674
 msgid "taon pstyl <=> taon pstyle"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:650
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:676
 msgid "Quick commit and push code refactor <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:657
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:683
 msgid "taon pref <=> taon prefactor"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:659
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:685
 msgid "Quick commit and push release commit <br>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:666
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/CLI.component.html:692
 msgid "taon prel <=> taon prelase"
 msgstr ""

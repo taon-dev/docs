@@ -215,6 +215,7 @@
         "src/lib/base/classes/base-node-modules.ts#dest",
         "src/lib/base/classes/base-node-modules.ts#deleteNodeModules",
         "src/lib/base/classes/base-node-modules.ts#options",
+        "src/lib/base/classes/base-node-modules.ts#command",
         "src/lib/base/classes/base-node-modules.ts#nodeModulesInstallFailOptions",
         "src/lib/base/classes/base-node-modules.ts#res",
         "src/lib/base/classes/base-node-modules.ts#node_modules_path",
@@ -222,9 +223,7 @@
         "src/lib/base/classes/base-node-modules.ts#childrenInNodeModules",
         "src/lib/base/classes/base-node-modules.ts#minDepsLength",
         "src/lib/base/classes/base-node-modules.ts#notFullyInstalled",
-        "src/lib/base/classes/base-node-modules.ts#command",
         "src/lib/base/classes/base-node-modules.ts#commonOptions",
-        "src/lib/base/classes/base-node-modules.ts#envPrefix",
         "src/lib/base/classes/base-node-modules.ts#argsForFasterInstall",
         "src/lib/base/classes/base-node-modules.ts#yarnLock",
         "src/lib/base/classes/base-node-modules.ts#packageLock",
@@ -5801,32 +5800,32 @@
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 220,
+          "line": 235,
           "column": 16
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 286,
+          "line": 317,
           "column": 16
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 314,
+          "line": 345,
           "column": 16
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 326,
+          "line": 357,
           "column": 16
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 413,
+          "line": 438,
           "column": 18
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 439,
+          "line": 463,
           "column": 18
         }
       ],
@@ -5964,7 +5963,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 190,
+          "line": 189,
           "column": 11
         }
       ],
@@ -5981,10 +5980,48 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "Omit<CoreModels.NpmInstallOptions, \"pkg\">",
+        "text": "Omit<CoreModels.NpmInstallOptions, \"pkg\"> & { onnxruntimeNodeInstallCudaSkip?: boolean; }",
+        "symbolIds": [
+          "src/lib/base/classes/base-node-modules.ts#__type"
+        ]
+      },
+      "value": "_.cloneDeep(reinstallOptions || {}) as Omit<\n      CoreModels.NpmInstallOptions,\n      'pkg'\n    > & {\n      onnxruntimeNodeInstallCudaSkip?: boolean;\n    }",
+      "taonCategory": "other"
+    },
+    "src/lib/base/classes/base-node-modules.ts#command": {
+      "id": "src/lib/base/classes/base-node-modules.ts#command",
+      "name": "command",
+      "kind": "variable",
+      "fileId": "src/lib/base/classes/base-node-modules.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/base/classes/base-node-modules.ts",
+          "line": 218,
+          "column": 15
+        },
+        {
+          "fileId": "src/lib/base/classes/base-node-modules.ts",
+          "line": 426,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
         "symbolIds": []
       },
-      "value": "_.cloneDeep(reinstallOptions || {})",
+      "value": "''",
       "taonCategory": "other"
     },
     "src/lib/base/classes/base-node-modules.ts#nodeModulesInstallFailOptions": {
@@ -5995,7 +6032,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 222,
+          "line": 238,
           "column": 15
         }
       ],
@@ -6012,12 +6049,12 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ again: { name: string; }; againUnautorized: { name: string; }; againForce: { name: string; }; skip: { name: string; }; exit: { name: string; }; }",
+        "text": "{ again: { name: string; }; againUnautorized: { name: string; }; againWithoutOnnxCuda: { name: string; }; againForce: { name: string; }; skip: { name: string; }; exit: { name: string; }; }",
         "symbolIds": [
           "src/lib/base/classes/base-node-modules.ts#nodeModulesInstallFailOptions"
         ]
       },
-      "value": "{\n          again: {\n            name: 'Try again normal installation',\n          },\n          againUnautorized: {\n            name: 'Try again normal installation with NODE_TLS_REJECT_UNAUTHORIZED',\n          },\n          againForce: {\n            name: 'Try again force installation',\n          },\n          skip: {\n            name: 'Skip this error and continue',\n          },\n          exit: {\n            name: 'Exit process',\n          },\n        }",
+      "value": "{\n          again: {\n            name: 'Try again normal installation',\n          },\n          againUnautorized: {\n            name: 'Try again with NODE_TLS_REJECT_UNAUTHORIZED=0',\n          },\n          againWithoutOnnxCuda: {\n            name: 'Try again without ONNX Runtime CUDA',\n          },\n          againForce: {\n            name: 'Try again force installation',\n          },\n          skip: {\n            name: 'Skip this error and continue',\n          },\n          exit: {\n            name: 'Exit process',\n          },\n        }",
       "taonCategory": "other"
     },
     "src/lib/base/classes/base-node-modules.ts#res": {
@@ -6028,7 +6065,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 239,
+          "line": 259,
           "column": 15
         }
       ],
@@ -6045,7 +6082,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"again\" | \"skip\" | \"exit\" | \"againUnautorized\" | \"againForce\"",
+        "text": "\"again\" | \"skip\" | \"exit\" | \"againUnautorized\" | \"againWithoutOnnxCuda\" | \"againForce\"",
         "symbolIds": []
       },
       "value": "await HelpersTaon.consoleGui.select<\n          keyof typeof nodeModulesInstallFailOptions\n        >('What to do?', nodeModulesInstallFailOptions)",
@@ -6059,7 +6096,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 305,
+          "line": 336,
           "column": 9
         }
       ],
@@ -6090,7 +6127,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 320,
+          "line": 351,
           "column": 15
         }
       ],
@@ -6121,7 +6158,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 337,
+          "line": 368,
           "column": 11
         }
       ],
@@ -6152,7 +6189,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 357,
+          "line": 388,
           "column": 11
         }
       ],
@@ -6183,7 +6220,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 361,
+          "line": 392,
           "column": 11
         }
       ],
@@ -6206,37 +6243,6 @@
       "value": "childrenInNodeModules.length < minDepsLength + 1",
       "taonCategory": "other"
     },
-    "src/lib/base/classes/base-node-modules.ts#command": {
-      "id": "src/lib/base/classes/base-node-modules.ts#command",
-      "name": "command",
-      "kind": "variable",
-      "fileId": "src/lib/base/classes/base-node-modules.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 396,
-          "column": 9
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "string",
-        "symbolIds": []
-      },
-      "value": "''",
-      "taonCategory": "other"
-    },
     "src/lib/base/classes/base-node-modules.ts#commonOptions": {
       "id": "src/lib/base/classes/base-node-modules.ts#commonOptions",
       "name": "commonOptions",
@@ -6245,7 +6251,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 397,
+          "line": 427,
           "column": 11
         }
       ],
@@ -6268,37 +6274,6 @@
       "value": "`--ignore-engines`",
       "taonCategory": "other"
     },
-    "src/lib/base/classes/base-node-modules.ts#envPrefix": {
-      "id": "src/lib/base/classes/base-node-modules.ts#envPrefix",
-      "name": "envPrefix",
-      "kind": "variable",
-      "fileId": "src/lib/base/classes/base-node-modules.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 399,
-          "column": 11
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "\"\" | \"npx --yes cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 \"",
-        "symbolIds": []
-      },
-      "value": "NODE_TLS_REJECT_UNAUTHORIZED === true\n        ? `npx --yes cross-env NODE_TLS_REJECT_UNAUTHORIZED=0 `\n        : ''",
-      "taonCategory": "other"
-    },
     "src/lib/base/classes/base-node-modules.ts#argsForFasterInstall": {
       "id": "src/lib/base/classes/base-node-modules.ts#argsForFasterInstall",
       "name": "argsForFasterInstall",
@@ -6307,12 +6282,12 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 406,
+          "line": 431,
           "column": 13
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 427,
+          "line": 451,
           "column": 13
         }
       ],
@@ -6343,7 +6318,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 409,
+          "line": 434,
           "column": 15
         }
       ],
@@ -6374,7 +6349,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 432,
+          "line": 456,
           "column": 15
         }
       ],
@@ -6405,7 +6380,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 444,
+          "line": 468,
           "column": 13
         }
       ],
@@ -6436,7 +6411,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 445,
+          "line": 470,
           "column": 13
         }
       ],
@@ -6467,7 +6442,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 481,
+          "line": 505,
           "column": 11
         }
       ],
@@ -6498,7 +6473,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 482,
+          "line": 506,
           "column": 11
         }
       ],
@@ -6529,7 +6504,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 483,
+          "line": 507,
           "column": 11
         }
       ],
@@ -6560,7 +6535,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 485,
+          "line": 509,
           "column": 11
         }
       ],
@@ -6591,7 +6566,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 487,
+          "line": 511,
           "column": 11
         }
       ],
@@ -6624,7 +6599,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 493,
+          "line": 517,
           "column": 11
         }
       ],
@@ -6654,12 +6629,12 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 500,
+          "line": 524,
           "column": 18
         },
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 545,
+          "line": 569,
           "column": 16
         }
       ],
@@ -6692,7 +6667,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 502,
+          "line": 526,
           "column": 15
         }
       ],
@@ -6723,7 +6698,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 513,
+          "line": 537,
           "column": 19
         }
       ],
@@ -6754,7 +6729,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 515,
+          "line": 539,
           "column": 21
         }
       ],
@@ -6785,7 +6760,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 546,
+          "line": 570,
           "column": 11
         }
       ],
@@ -6815,7 +6790,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 547,
+          "line": 571,
           "column": 11
         }
       ],
@@ -6846,7 +6821,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 548,
+          "line": 572,
           "column": 11
         }
       ],
@@ -6877,7 +6852,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 565,
+          "line": 589,
           "column": 13
         }
       ],
@@ -6908,7 +6883,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 573,
+          "line": 597,
           "column": 13
         }
       ],
@@ -6939,7 +6914,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 584,
+          "line": 608,
           "column": 13
         }
       ],
@@ -6970,7 +6945,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 587,
+          "line": 611,
           "column": 15
         }
       ],
@@ -7001,7 +6976,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 596,
+          "line": 620,
           "column": 13
         }
       ],
@@ -7032,7 +7007,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 602,
+          "line": 626,
           "column": 15
         }
       ],
@@ -7063,7 +7038,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 608,
+          "line": 632,
           "column": 15
         }
       ],
@@ -7094,7 +7069,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 622,
+          "line": 646,
           "column": 15
         }
       ],
@@ -7125,7 +7100,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 624,
+          "line": 648,
           "column": 15
         }
       ],
@@ -7156,7 +7131,7 @@
       "locations": [
         {
           "fileId": "src/lib/base/classes/base-node-modules.ts",
-          "line": 626,
+          "line": 650,
           "column": 13
         }
       ],
@@ -7484,7 +7459,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "CoreProject<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>",
+        "text": "CoreProject<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>",
         "symbolIds": [
           "src/lib/base/core-project.ts#CoreProject",
           "src/lib/base/classes/base-project.ts#BaseProject"
@@ -7553,7 +7528,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "CoreProject<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>",
+        "text": "CoreProject<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>",
         "symbolIds": [
           "src/lib/base/core-project.ts#CoreProject",
           "src/lib/base/classes/base-project.ts#BaseProject"
@@ -8120,10 +8095,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.148\"",
+        "text": "\"21.0.144\"",
         "symbolIds": []
       },
-      "value": "'21.0.148'",
+      "value": "'21.0.144'",
       "taonCategory": "other"
     },
     "src/lib/base/classes/base-db.ts#BaseDb": {
@@ -8362,7 +8337,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ config: { [key: string]: string | number | boolean | null; }; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ config: { [key: string]: string | number | boolean | null; }; }>",
         "symbolIds": [
           "src/lib/base/config-database.ts#defaultDb"
         ]
@@ -8689,7 +8664,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ projects: { location: string; }[]; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ projects: { location: string; }[]; }>",
         "symbolIds": [
           "src/lib/base/project-database.ts#defaultDb"
         ]
@@ -9159,7 +9134,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -9281,7 +9256,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -9601,7 +9576,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -9787,7 +9762,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -9952,7 +9927,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon-typeorm/src\").Repository<Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -10092,7 +10067,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "() => { readonly contextName: string; readonly expressApp: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext>; readonly __refSync: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext>; readonly realtime: { readonly client: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
+        "text": "() => { readonly contextName: string; readonly expressApp: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext>; readonly __refSync: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").EndpointContext>; readonly realtime: { readonly client: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
         "symbolIds": []
       },
       "value": "Taon.createContextTemplate(() => ({\n  contextName: 'TaonPortsContext',\n  appId: 'dev.taon.taon-ports-worker',\n  contexts: { TaonBaseContext },\n  controllers: { TaonPortsController },\n  entities: { Port },\n  migrations: { ...MIGRATIONS_CLASSES_FOR_TaonPortsContext },\n  skipWritingServerRoutes: true,\n  ...getBaseCliWorkerDatabaseConfig('ports-worker', 'DROP_DB__RUN_MIGRATIONS'),\n  logs: {\n    migrations: true,\n  },\n}))",
@@ -10191,7 +10166,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.controller.ts#TaonPortsController"
         ]
@@ -10578,7 +10553,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.controller.ts#TaonPortsController"
         ]
@@ -10611,7 +10586,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<Port[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<Port[]>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -10905,7 +10880,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
+        "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
         "symbolIds": [
           "src/lib/base/classes/base-project.ts#BaseProject"
         ]
@@ -11043,7 +11018,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
+        "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
         "symbolIds": [
           "src/lib/base/classes/base-project.ts#BaseProject"
         ]
@@ -11107,7 +11082,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "PROJECT & BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
+        "text": "PROJECT & BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
         "symbolIds": [
           "src/lib/base/classes/base-project-resolver.ts#BaseProjectResolver.PROJECT",
           "src/lib/base/classes/base-project.ts#BaseProject"
@@ -11295,7 +11270,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
+        "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
         "symbolIds": [
           "src/lib/base/classes/base-project.ts#BaseProject"
         ]
@@ -11923,7 +11898,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(() => void) & import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
+        "text": "(() => void) & import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
         "symbolIds": [
           "src/lib/base/classes/base-library-build.ts#(Anonymous function)"
         ]
@@ -28294,7 +28269,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ projects: { location: string; }[]; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").Low<{ projects: { location: string; }[]; }>",
         "symbolIds": [
           "src/lib/base/project-database.ts#defaultDb"
         ]
@@ -32768,7 +32743,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>[]",
+        "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>[]",
         "symbolIds": [
           "src/lib/base/classes/base-project.ts#BaseProject"
         ]
@@ -32971,7 +32946,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>[]",
+        "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>[]",
         "symbolIds": [
           "src/lib/base/classes/base-project.ts#BaseProject"
         ]
@@ -54954,7 +54929,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "BaseCommandLineFeature<any, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+        "text": "BaseCommandLineFeature<any, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
         "symbolIds": [
           "src/lib/base/classes/base-command-line-feature.ts#BaseCommandLineFeature",
           "src/lib/base/classes/base-project.ts#BaseProject",
@@ -55129,7 +55104,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\")",
+        "text": "typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\")",
         "symbolIds": []
       },
       "value": "require(sharePackageName) as typeof import('sharp')",
@@ -55160,7 +55135,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Sharp",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Sharp",
         "symbolIds": []
       },
       "value": "sharp(inputPath)",
@@ -55191,7 +55166,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Metadata",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Metadata",
         "symbolIds": []
       },
       "value": "await image.metadata()",
@@ -55346,7 +55321,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Stats",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/sharp/lib/index\").Stats",
         "symbolIds": []
       },
       "value": "await sharp(inputPath)\n      .extract({\n        left,\n        top,\n        width: sampleWidth,\n        height: sampleHeight,\n      })\n      .stats()",
@@ -59549,7 +59524,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.controller.ts#TaonPortsController"
         ]
@@ -59582,7 +59557,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -63555,7 +63530,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").TaonPortsController",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.controller.ts#TaonPortsController"
         ]
@@ -63650,7 +63625,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").Port>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").Port>",
         "symbolIds": [
           "src/lib/base/tcp-udp-ports/ports.entity.ts#Port"
         ]
@@ -66561,7 +66536,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ default: typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\"); open(path: string, options: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; open(path: string, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromFd(fd: number, options: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromFd(fd: number, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromBuffer(buffer: Buffer, options: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromBuffer(buffer: Buffer, callback?: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromRandomAccessReader(reader: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader, totalSize: number, options: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromRandomAccessReader(reader: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader, totalSize: number, callback: (err: Error | null, zipfile: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; dosDateTimeToDate(date: number, time: number): Date; validateFileName(fileName: string): string | null; RandomAccessReader: typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader; Entry: typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Entry; ZipFile: typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile; }",
+        "text": "{ default: typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\"); open(path: string, options: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; open(path: string, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromFd(fd: number, options: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromFd(fd: number, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromBuffer(buffer: Buffer, options: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromBuffer(buffer: Buffer, callback?: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromRandomAccessReader(reader: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader, totalSize: number, options: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Options, callback: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; fromRandomAccessReader(reader: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader, totalSize: number, callback: (err: Error | null, zipfile: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile) => void): void; dosDateTimeToDate(date: number, time: number): Date; validateFileName(fileName: string): string | null; RandomAccessReader: typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").RandomAccessReader; Entry: typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").Entry; ZipFile: typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/yauzl/index\").ZipFile; }",
         "symbolIds": []
       },
       "value": "await import('yauzl')",
@@ -76524,7 +76499,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ readonly contextName: string; readonly expressApp: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<EndpointContext>; readonly __refSync: EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<EndpointContext>; readonly realtime: { readonly client: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
+        "text": "any",
         "symbolIds": []
       },
       "value": "this.workerContextTemplate().cloneAsRemote({\n      overrideRemoteHost,\n    })",
@@ -76555,7 +76530,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "EndpointContext",
+        "text": "any",
         "symbolIds": []
       },
       "value": "await remoteCtx.initialize()",
@@ -76617,7 +76592,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ readonly contextName: string; readonly expressApp: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<EndpointContext>; readonly __refSync: EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<EndpointContext>; readonly realtime: { readonly client: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
+        "text": "any",
         "symbolIds": []
       },
       "value": "this.workerContextTemplate().cloneAsNormal({\n      overrideHost: `http://localhost:${port}`,\n    })",
@@ -76689,7 +76664,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/ng2-rest/src\").HttpResponse<boolean>",
         "symbolIds": []
       },
       "value": "await ctrl\n          .baseCLiWorkerCommand_isHealthy(this.processLocalInfoObj)\n          .request({\n            // timeout: 1000,\n          })",
@@ -79899,10 +79874,10 @@
       },
       "signatures": [
         {
-          "text": "(): import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
+          "text": "(): import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
           "parameters": [],
           "returnType": {
-            "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
+            "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
             "symbolIds": [
               "src/lib/base/classes/base-project-resolver.ts#BaseProjectResolver"
             ]
@@ -79911,7 +79886,7 @@
         }
       ],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-helpers/src/lib/index\").BaseProjectResolver<any>",
         "symbolIds": [
           "src/lib/base/classes/base-project-resolver.ts#BaseProjectResolver"
         ]
@@ -80493,14 +80468,14 @@
           "text": "(): PackageJson[\"contributes\"]",
           "parameters": [],
           "returnType": {
-            "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").JsonValue",
+            "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").JsonValue",
             "symbolIds": []
           },
           "typeParameters": []
         }
       ],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").JsonValue",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").JsonValue",
         "symbolIds": []
       }
     },
@@ -81212,14 +81187,14 @@
           "text": "(): PackageJson[\"homepage\"]",
           "parameters": [],
           "returnType": {
-            "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
+            "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
             "symbolIds": []
           },
           "typeParameters": []
         }
       ],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
         "symbolIds": []
       }
     },
@@ -81250,7 +81225,7 @@
             {
               "name": "homepage",
               "type": {
-                "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
+                "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/type-fest/index\").LiteralUnion<\".\", string>",
                 "symbolIds": []
               },
               "optional": false,
@@ -83364,7 +83339,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 273,
+        "line": 304,
         "column": 3
       },
       "signatures": [
@@ -83400,7 +83375,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 278,
+        "line": 309,
         "column": 3
       },
       "signatures": [
@@ -83432,7 +83407,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 292,
+        "line": 323,
         "column": 3
       },
       "signatures": [
@@ -83473,7 +83448,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 303,
+        "line": 334,
         "column": 3
       },
       "signatures": [
@@ -83505,7 +83480,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 379,
+        "line": 410,
         "column": 3
       },
       "signatures": [
@@ -83578,7 +83553,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 475,
+        "line": 499,
         "column": 3
       },
       "signatures": [
@@ -83663,7 +83638,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/base/classes/base-node-modules.ts",
-        "line": 534,
+        "line": 558,
         "column": 3
       },
       "signatures": [
@@ -84199,7 +84174,7 @@
       },
       "signatures": [
         {
-          "text": "<PROJECT extends BaseProject = BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(): CoreProject<PROJECT>",
+          "text": "<PROJECT extends BaseProject = BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(): CoreProject<PROJECT>",
           "parameters": [],
           "returnType": {
             "text": "CoreProject<PROJECT>",
@@ -89269,7 +89244,7 @@
       },
       "signatures": [
         {
-          "text": "<T extends { location?: string; name?: string; } = BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(projects: T[], resoveDepsArray: (proj: T) => string[], projNameToCompare: (proj: T) => string, projUniqueKeyToCompare?: (proj: T) => string, overridePackagesOrder?: string[]): T[]",
+          "text": "<T extends { location?: string; name?: string; } = BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(projects: T[], resoveDepsArray: (proj: T) => string[], projNameToCompare: (proj: T) => string, projUniqueKeyToCompare?: (proj: T) => string, overridePackagesOrder?: string[]): T[]",
           "parameters": [
             {
               "name": "projects",
@@ -90277,7 +90252,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "\"function\" | \"module\" | \"type\" | \"class\" | \"const\" | \"let\" | \"var\" | \"enum\" | \"interface\" | \"default\" | \"namespace\"",
+        "text": "\"function\" | \"type\" | \"class\" | \"const\" | \"let\" | \"var\" | \"enum\" | \"interface\" | \"default\" | \"module\" | \"namespace\"",
         "symbolIds": []
       }
     },
@@ -99777,7 +99752,7 @@
       },
       "signatures": [
         {
-          "text": "<ADDITIONAL_DATA = any, PROJECT extends BaseProject = BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(project: PROJECT, options?: BaseClientCompilerOptions, allowFolderOutSideProject?: boolean): BaseCompilerForProject<ADDITIONAL_DATA, PROJECT>",
+          "text": "<ADDITIONAL_DATA = any, PROJECT extends BaseProject = BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>(project: PROJECT, options?: BaseClientCompilerOptions, allowFolderOutSideProject?: boolean): BaseCompilerForProject<ADDITIONAL_DATA, PROJECT>",
           "parameters": [
             {
               "name": "project",
@@ -100079,7 +100054,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "(() => void) & import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
+        "text": "(() => void) & import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
         "symbolIds": [
           "src/lib/base/classes/base-debounce-compiler-for-project.ts#(Anonymous function)"
         ]
@@ -100850,7 +100825,7 @@
       },
       "signatures": [
         {
-          "text": "<PARAMS extends {} = any, PROJECT extends BaseProject<any, any> = BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, PROJECT_RESOLVER extends BaseProjectResolver<PROJECT> = BaseProjectResolver<PROJECT>>(argsWithParams: string, methodNameToCall: string, project: PROJECT, cwd: string, ins: PROJECT_RESOLVER): BaseCommandLineFeature<PARAMS, PROJECT, PROJECT_RESOLVER>",
+          "text": "<PARAMS extends {} = any, PROJECT extends BaseProject<any, any> = BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, PROJECT_RESOLVER extends BaseProjectResolver<PROJECT> = BaseProjectResolver<PROJECT>>(argsWithParams: string, methodNameToCall: string, project: PROJECT, cwd: string, ins: PROJECT_RESOLVER): BaseCommandLineFeature<PARAMS, PROJECT, PROJECT_RESOLVER>",
           "parameters": [
             {
               "name": "argsWithParams",
@@ -101636,7 +101611,7 @@
             {
               "name": "project",
               "type": {
-                "text": "BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
+                "text": "BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>",
                 "symbolIds": [
                   "src/lib/base/classes/base-project.ts#BaseProject"
                 ]
@@ -119488,7 +119463,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "() => { readonly contextName: string; readonly expressApp: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<EndpointContext>; readonly __refSync: EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<EndpointContext>; readonly realtime: { readonly client: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
+        "text": "() => { readonly contextName: string; readonly expressApp: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express/index\").Application; readonly appId: string; cloneAsRemote: (cloneOpt?: Pick<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideRemoteHost\" | \"overrideContextName\" | \"overrideUseSession\">) => any; cloneAsNormal: (cloneOpt?: Partial<Pick<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonCtxCloneParams, \"overrideHost\" | \"overrideContextName\" | \"overrideUseSession\">>) => any; __ref(): Promise<EndpointContext>; readonly __refSync: EndpointContext; getClassInstance<T>(ctor: new (...args: any[]) => T): T; getClass<T>(ctor: new (...args: any[]) => T): new (...args: any[]) => T; initialize: (overrideOptions?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").Models.TaonInitializeParams) => Promise<EndpointContext>; readonly realtime: { readonly client: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeClient; readonly server: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/taon/src\").RealtimeServer; }; }",
         "symbolIds": []
       }
     },
@@ -121667,6 +121642,11 @@
       "fromId": "src/lib/base/classes/base-node-modules.ts#BaseNodeModules::method:dedupePackages",
       "toId": "src/lib/base/classes/base-node-modules.ts#__type",
       "kind": "parameter"
+    },
+    {
+      "fromId": "src/lib/base/classes/base-node-modules.ts#options",
+      "toId": "src/lib/base/classes/base-node-modules.ts#__type",
+      "kind": "references"
     },
     {
       "fromId": "src/lib/base/classes/base-node-modules.ts#entry",

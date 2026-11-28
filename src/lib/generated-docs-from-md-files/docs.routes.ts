@@ -367,6 +367,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/docs/.ai/rules/testing.md',
+      loadChildren: () =>
+        import('./@taon-dev/docs/.ai/rules/testing.routes').then(
+          m => m.TaonDevDocsAiRulesTestingMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/docs/.ai/rules/typescript.md',
       loadChildren: () =>
         import('./@taon-dev/docs/.ai/rules/typescript.routes').then(
@@ -971,6 +981,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
       loadChildren: () =>
         import('./isomorphic-lib-v21/.ai/rules/npm-yarn-packages.routes').then(
           m => m.IsomorphicLibV21AiRulesNpmYarnPackagesMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'isomorphic-lib-v21/.ai/rules/testing.md',
+      loadChildren: () =>
+        import('./isomorphic-lib-v21/.ai/rules/testing.routes').then(
+          m => m.IsomorphicLibV21AiRulesTestingMdRoutes,
         ),
     }
 

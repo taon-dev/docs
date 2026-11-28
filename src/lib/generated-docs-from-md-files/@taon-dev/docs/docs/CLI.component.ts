@@ -308,185 +308,195 @@ codeblock97: "taon sub deploy",
 // @taonSkipNextLineCut
 codeblock98: "taon sub dev",
 // @taonSkipNextLineCut
-codeblock99: "taon check:port 80 443 8080",
+codeblock99: "taon test",
 // @taonSkipNextLineCut
-codeblock100: "taon copy from-path to-path",
+codeblock100: "taon spec",
 // @taonSkipNextLineCut
-codeblock101: "taon ln from-path to-path",
+codeblock101: "taon e2e",
 // @taonSkipNextLineCut
-codeblock102: "taon refresh",
+codeblock102: "taon lint",
 // @taonSkipNextLineCut
-codeblock103: "taon settings:vscode",
+codeblock103: "taon prettier",
 // @taonSkipNextLineCut
-codeblock104: "taon select:java",
+codeblock104: "taon check:port 80 443 8080",
 // @taonSkipNextLineCut
-codeblock105: "taon select:tomcat",
+codeblock105: "taon copy from-path to-path",
 // @taonSkipNextLineCut
-codeblock106: "taon simulateDomain my-test-domain.com",
+codeblock106: "taon ln from-path to-path",
 // @taonSkipNextLineCut
-codeblock107: "taon hosts",
+codeblock107: "taon refresh",
 // @taonSkipNextLineCut
-codeblock108: "taon soft",
+codeblock108: "taon settings:vscode",
 // @taonSkipNextLineCut
-codeblock109: "git reset --soft HEAD~1",
+codeblock109: "taon select:java",
 // @taonSkipNextLineCut
-codeblock110: "taon count:commits",
+codeblock110: "taon select:tomcat",
 // @taonSkipNextLineCut
-codeblock111: "taon remove:submodules",
+codeblock111: "taon simulateDomain my-test-domain.com",
 // @taonSkipNextLineCut
-codeblock112: "taon remove:submodule my-not-wanted-git-submodules",
+codeblock112: "taon hosts",
 // @taonSkipNextLineCut
-codeblock113: "taon remove:tag git-tag-name-optionally",
+codeblock113: "taon soft",
 // @taonSkipNextLineCut
-codeblock114: "taon last:tag",
+codeblock114: "git reset --soft HEAD~1",
 // @taonSkipNextLineCut
-codeblock115: "taon clone git-repo-address-to-clone",
+codeblock115: "taon count:commits",
 // @taonSkipNextLineCut
-codeblock116: "taon origin",
+codeblock116: "taon remove:submodules",
 // @taonSkipNextLineCut
-codeblock117: "taon remote",
+codeblock117: "taon remove:submodule my-not-wanted-git-submodules",
 // @taonSkipNextLineCut
-codeblock118: "taon origin",
+codeblock118: "taon remove:tag git-tag-name-optionally",
 // @taonSkipNextLineCut
-codeblock119: "taon origins",
+codeblock119: "taon last:tag",
 // @taonSkipNextLineCut
-codeblock120: "taon remotes",
+codeblock120: "taon clone git-repo-address-to-clone",
 // @taonSkipNextLineCut
-codeblock121: "taon origins",
+codeblock121: "taon origin",
 // @taonSkipNextLineCut
-codeblock122: "taon rename:origin http://my-new-origin",
+codeblock122: "taon remote",
 // @taonSkipNextLineCut
-codeblock123: "taon set:origin http://my-new-origin",
+codeblock123: "taon origin",
 // @taonSkipNextLineCut
-codeblock124: "taon set:remote:ssh",
+codeblock124: "taon origins",
 // @taonSkipNextLineCut
-codeblock125: "taon set:remote:http",
+codeblock125: "taon remotes",
 // @taonSkipNextLineCut
-codeblock126: "taon rebase",
+codeblock126: "taon origins",
 // @taonSkipNextLineCut
-codeblock127: "taon rebase branch-to-rebase",
+codeblock127: "taon rename:origin http://my-new-origin",
 // @taonSkipNextLineCut
-codeblock128: "taon stash",
+codeblock128: "taon set:origin http://my-new-origin",
 // @taonSkipNextLineCut
-codeblock129: "taon stashall",
+codeblock129: "taon set:remote:ssh",
 // @taonSkipNextLineCut
-codeblock130: "taon branch",
+codeblock130: "taon set:remote:http",
 // @taonSkipNextLineCut
-codeblock131: "taon reset",
+codeblock131: "taon rebase",
 // @taonSkipNextLineCut
-codeblock132: "git fetch",
+codeblock132: "taon rebase branch-to-rebase",
 // @taonSkipNextLineCut
-codeblock133: "taon branch",
+codeblock133: "taon stash",
 // @taonSkipNextLineCut
-codeblock134: "taon reset my-branch",
+codeblock134: "taon stashall",
 // @taonSkipNextLineCut
-codeblock135: "taon reset",
+codeblock135: "taon branch",
 // @taonSkipNextLineCut
 codeblock136: "taon reset",
 // @taonSkipNextLineCut
-codeblock137: "taon pull",
+codeblock137: "git fetch",
 // @taonSkipNextLineCut
-codeblock138: "taon pull:all",
+codeblock138: "taon branch",
 // @taonSkipNextLineCut
-codeblock139: "taon pull:deep",
+codeblock139: "taon reset my-branch",
 // @taonSkipNextLineCut
-codeblock140: "taon pul",
+codeblock140: "taon reset",
 // @taonSkipNextLineCut
-codeblock141: "taon pushall",
+codeblock141: "taon reset",
 // @taonSkipNextLineCut
-codeblock142: "taon pall",
+codeblock142: "taon pull",
 // @taonSkipNextLineCut
-codeblock143: "taon pushall",
+codeblock143: "taon pull:all",
 // @taonSkipNextLineCut
-codeblock144: "taon push",
+codeblock144: "taon pull:deep",
 // @taonSkipNextLineCut
-codeblock145: "taon push",
+codeblock145: "taon pul",
 // @taonSkipNextLineCut
-codeblock146: "taon push:deep",
+codeblock146: "taon pushall",
 // @taonSkipNextLineCut
-codeblock147: "taon pushallorigins",
+codeblock147: "taon pall",
 // @taonSkipNextLineCut
-codeblock148: "taon push",
+codeblock148: "taon pushall",
 // @taonSkipNextLineCut
-codeblock149: "taon pfix JIRA-379089 JIRA-380320 proper counter message [my-lib]",
+codeblock149: "taon push",
 // @taonSkipNextLineCut
-codeblock150: "git checkout -b bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message",
+codeblock150: "taon push",
 // @taonSkipNextLineCut
-codeblock151: "git add",
+codeblock151: "taon push:deep",
 // @taonSkipNextLineCut
-codeblock152: "git commit -m \"fix(my-lib): proper counter message JIRA-379089 JIRA-380320\"",
+codeblock152: "taon pushallorigins",
 // @taonSkipNextLineCut
-codeblock153: "git push origin bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message",
+codeblock153: "taon push",
 // @taonSkipNextLineCut
-codeblock154: "taon pf JIRA-379089 JIRA-380320 admin notification [my-lib]",
+codeblock154: "taon pfix JIRA-379089 JIRA-380320 proper counter message [my-lib]",
 // @taonSkipNextLineCut
-codeblock155: "git checkout -b feature/JIRA-379089-JIRA-380320--my-lib--admin-notification",
+codeblock155: "git checkout -b bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message",
 // @taonSkipNextLineCut
 codeblock156: "git add",
 // @taonSkipNextLineCut
-codeblock157: "git commit -m \"feat(my-lib): admin notification JIRA-379089 JIRA-380320\"",
+codeblock157: "git commit -m \"fix(my-lib): proper counter message JIRA-379089 JIRA-380320\"",
 // @taonSkipNextLineCut
-codeblock158: "git push origin feature/JIRA-379089-JIRA-380320--my-lib--admin-notification",
+codeblock158: "git push origin bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message",
 // @taonSkipNextLineCut
-codeblock159: "taon pc JIRA-379089 update deps",
+codeblock159: "taon pf JIRA-379089 JIRA-380320 admin notification [my-lib]",
 // @taonSkipNextLineCut
-codeblock160: "git checkout -b chore/JIRA-379089-update-deps",
+codeblock160: "git checkout -b feature/JIRA-379089-JIRA-380320--my-lib--admin-notification",
 // @taonSkipNextLineCut
 codeblock161: "git add",
 // @taonSkipNextLineCut
-codeblock162: "git commit -m \"chore: update deps JIRA-379089\"",
+codeblock162: "git commit -m \"feat(my-lib): admin notification JIRA-379089 JIRA-380320\"",
 // @taonSkipNextLineCut
-codeblock163: "git push origin  chore/JIRA-379089-update-deps",
+codeblock163: "git push origin feature/JIRA-379089-JIRA-380320--my-lib--admin-notification",
 // @taonSkipNextLineCut
-codeblock164: "taon pd explained installation",
+codeblock164: "taon pc JIRA-379089 update deps",
 // @taonSkipNextLineCut
-codeblock165: "git checkout -b docs/explained-installation",
+codeblock165: "git checkout -b chore/JIRA-379089-update-deps",
 // @taonSkipNextLineCut
 codeblock166: "git add",
 // @taonSkipNextLineCut
-codeblock167: "git commit -m \"docs:explained installation\"",
+codeblock167: "git commit -m \"chore: update deps JIRA-379089\"",
 // @taonSkipNextLineCut
-codeblock168: "git push origin docs/explained-installation",
+codeblock168: "git push origin  chore/JIRA-379089-update-deps",
 // @taonSkipNextLineCut
-codeblock169: "taon ptest admin permission new use case",
+codeblock169: "taon pd explained installation",
 // @taonSkipNextLineCut
-codeblock170: "git checkout -b test/admin-permission-new-use-case",
+codeblock170: "git checkout -b docs/explained-installation",
 // @taonSkipNextLineCut
 codeblock171: "git add",
 // @taonSkipNextLineCut
-codeblock172: "git commit -m \"test: admin permission new use case\"",
+codeblock172: "git commit -m \"docs:explained installation\"",
 // @taonSkipNextLineCut
-codeblock173: "git push origin test/admin-permission-new-use-case",
+codeblock173: "git push origin docs/explained-installation",
 // @taonSkipNextLineCut
-codeblock174: "taon pstyle proper project methods",
+codeblock174: "taon ptest admin permission new use case",
 // @taonSkipNextLineCut
-codeblock175: "git checkout -b style/proper-project-methods",
+codeblock175: "git checkout -b test/admin-permission-new-use-case",
 // @taonSkipNextLineCut
 codeblock176: "git add",
 // @taonSkipNextLineCut
-codeblock177: "git commit -m \"style: proper project methods\"",
+codeblock177: "git commit -m \"test: admin permission new use case\"",
 // @taonSkipNextLineCut
-codeblock178: "git push origin style/proper-project-methods",
+codeblock178: "git push origin test/admin-permission-new-use-case",
 // @taonSkipNextLineCut
-codeblock179: "taon pref new permission module",
+codeblock179: "taon pstyle proper project methods",
 // @taonSkipNextLineCut
-codeblock180: "git checkout -b refactor/new-permission-module",
+codeblock180: "git checkout -b style/proper-project-methods",
 // @taonSkipNextLineCut
 codeblock181: "git add",
 // @taonSkipNextLineCut
-codeblock182: "git commit -m \"refactor: new permission module\"",
+codeblock182: "git commit -m \"style: proper project methods\"",
 // @taonSkipNextLineCut
-codeblock183: "git push origin refactor/new-permission-module",
+codeblock183: "git push origin style/proper-project-methods",
 // @taonSkipNextLineCut
-codeblock184: "taon prelease",
+codeblock184: "taon pref new permission module",
 // @taonSkipNextLineCut
-codeblock185: "git checkout -b release/version-v1-2-3",
+codeblock185: "git checkout -b refactor/new-permission-module",
 // @taonSkipNextLineCut
 codeblock186: "git add",
 // @taonSkipNextLineCut
-codeblock187: "git commit -m \"release: version v1.2.3\"",
+codeblock187: "git commit -m \"refactor: new permission module\"",
 // @taonSkipNextLineCut
-codeblock188: "git push origin release/version-1-2-3"
+codeblock188: "git push origin refactor/new-permission-module",
+// @taonSkipNextLineCut
+codeblock189: "taon prelease",
+// @taonSkipNextLineCut
+codeblock190: "git checkout -b release/version-v1-2-3",
+// @taonSkipNextLineCut
+codeblock191: "git add",
+// @taonSkipNextLineCut
+codeblock192: "git commit -m \"release: version v1.2.3\"",
+// @taonSkipNextLineCut
+codeblock193: "git push origin release/version-1-2-3"
   };
 
   headings: DocsHeading[] = [

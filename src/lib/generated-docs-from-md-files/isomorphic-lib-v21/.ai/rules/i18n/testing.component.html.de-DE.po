@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Language: de-DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:1
+msgid "Testing"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:2
+msgid "Taon can run tests for both applications and libraries. Test files can live anywhere under"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:2
+msgid ". The file suffix determines which Taon command runs them, so you can keep tests next to the code they cover."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:3
+msgid "Run the commands from the root of the Taon project you want to test."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:4
+msgid "Test types"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:35
+msgid "Unit tests"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:36
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:44
+msgid "Use"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:36
+msgid "files for Vite-based unit tests. They work well for backend logic and isomorphic code shared between the frontend and backend, such as validators, data transformations, and business rules."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:37
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock8, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:42
+msgid "For example, if your app shares a registration validator between an Angular form and a backend endpoint, use a unit test to cover which inputs the validator accepts or rejects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:43
+msgid "Angular integration and component tests"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:44
+msgid "files for Vite-based Angular integration and component tests. You can use Angular’s"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:44
+msgid "to configure the Angular dependencies your test needs and exercise components with their templates, forms, and services."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:45
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock11, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:50
+msgid "For example, use a component test to check that the registration form displays the shared validator’s error message when a user enters an invalid value."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:51
+msgid "End-to-end tests"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:53
+msgid "End-to-end testing is planned. The"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:53
+msgid "command is currently unavailable."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:55
+msgid "End-to-end tests will use"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:55
+msgid "files to exercise complete workflows, such as submitting a registration form and signing in with the new account."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:60
+msgid "AI coding agents can verify changes with"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:60
+msgid "and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:60
+msgid ". End-to-end tests are optional for agent tasks."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:61
+msgid "Run tests from VS Code"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:62
+msgid "After you run"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:62
+msgid ", the project’s generated VS Code launch configurations let you run tests from the <strong>Run and Debug</strong> view."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:63
+msgid "Open a"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:63
+msgid "or"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/rules/testing.component.html:63
+msgid "file and select the configuration for the current file. To run the full unit or Angular test suite, select the corresponding configuration for all files."
+msgstr ""

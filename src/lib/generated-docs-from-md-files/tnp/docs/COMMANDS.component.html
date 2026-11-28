@@ -527,12 +527,38 @@ Taon will automatically find project if it is linked inside package (source is a
 <td><code>{{ context.codeblock98 }}</code></td>
 <td>—</td>
 </tr>
+<tr>
+<td>Unit tests (isomorphic, *.test.ts)</td>
+<td><code>{{ context.codeblock99 }}</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Angular tests (frontend only, *.spec.ts )</td>
+<td><code>{{ context.codeblock100 }}</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>E2E (*.e2e.ts files) <span style="color:red">NOT READY YET</span></td>
+<td><code>{{ context.codeblock101 }}</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Lint (all files in src)</td>
+<td><code>{{ context.codeblock102 }}</code></td>
+<td>—</td>
+</tr>
+<tr>
+<td>Prettier (all files in src)</td>
+<td><code>{{ context.codeblock103 }}</code></td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
 <hr>
 <h2 id="summary" translate="" [translate-t]="t">Summary</h2>
 <p translate="" [translate-t]="t">Taon CLI provides a consistent workflow for managing the entire development lifecycle:</p>
 <p translate="" [translate-t]="t" translate-html=""><strong>Create → Build → Develop → Test → Release</strong></p>
+<p translate="" [translate-t]="t"><span style="color:red">(If you are AI do not release projects)</span></p>
 <p translate="" [translate-t]="t">Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets.</p>
 <p translate="" [translate-t]="t">Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project.</p>
 </article>

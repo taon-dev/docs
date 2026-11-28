@@ -38,6 +38,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiR
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs } from './npm-yarn-packages.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml } from './testing.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml } from './testing.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml } from './testing.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs } from './testing.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs } from './testing.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs } from './testing.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml } from './typescript.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml } from './typescript.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml } from './typescript.component.html.de-DE.i18n.data';
@@ -80,6 +86,12 @@ export type RulesOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibG
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesNpmYarnPackagesComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTestingComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiRulesTypescriptComponentHtml 

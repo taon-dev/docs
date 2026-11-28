@@ -223,11 +223,7 @@
         "src/lib/taon-admin-layout/taon-admin-layout.models.ts#adminLazyRoute",
         "src/lib/taon-admin-layout/taon-admin-layout.models.ts#injectNavigateTo",
         "src/lib/taon-admin-layout/taon-admin-layout.models.ts#router",
-        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#route",
-        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#findOutlet",
-        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#child",
-        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#found",
-        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#adminOutlet"
+        "src/lib/taon-admin-layout/taon-admin-layout.models.ts#segments"
       ]
     },
     "src/lib/taon-admin-layout/taon-admin-menu-context.ts": {
@@ -803,6 +799,7 @@
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#forceFullScreen",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#tree",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#baseSegments",
+        "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#target",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#png",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#error",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#outletGroup",
@@ -2067,10 +2064,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.36\"",
+        "text": "\"21.0.27\"",
         "symbolIds": []
       },
-      "value": "'21.0.36'",
+      "value": "'21.0.27'",
       "taonCategory": "other"
     },
     "src/lib/directives/taon-horizontal-wheel-scrolling.directive.ts#TaonHorizontalWheelScrollDirective": {
@@ -2619,7 +2616,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#$Global"
             ]
@@ -2658,7 +2655,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#__type",
               "src/lib/start-cli.ts#$Version"
@@ -3023,7 +3020,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-view/dist/index\").EditorView",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-view/dist/index\").EditorView",
         "symbolIds": []
       },
       "value": "editor.view",
@@ -3054,7 +3051,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-model/dist/index\").Node[]",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-model/dist/index\").Node[]",
         "symbolIds": []
       },
       "value": "Array.from({ length: rows }, () =>\n    schema.nodes['table_row'].create(\n      null,\n      Array.from({ length: columns }, () =>\n        schema.nodes['table_cell'].create(\n          null,\n          schema.nodes['paragraph'].create(),\n        ),\n      ),\n    ),\n  )",
@@ -3085,7 +3082,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-model/dist/index\").Node",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-model/dist/index\").Node",
         "symbolIds": []
       },
       "value": "schema.nodes['table'].create(null, tableRows)",
@@ -3116,7 +3113,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-state/dist/index\").Transaction",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/prosemirror-state/dist/index\").Transaction",
         "symbolIds": []
       },
       "value": "state.tr.replaceSelectionWith(table)",
@@ -3572,7 +3569,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 101,
+          "line": 100,
           "column": 1
         }
       ],
@@ -3616,7 +3613,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 104,
+          "line": 103,
           "column": 9
         }
       ],
@@ -3639,170 +3636,15 @@
       "value": "inject(Router)",
       "taonCategory": "other"
     },
-    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#route": {
-      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#route",
-      "name": "route",
+    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#segments": {
+      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#segments",
+      "name": "segments",
       "kind": "variable",
       "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
       "locations": [
         {
           "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 105,
-          "column": 9
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "ActivatedRoute",
-        "symbolIds": []
-      },
-      "value": "inject(ActivatedRoute)",
-      "taonCategory": "other"
-    },
-    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#findOutlet": {
-      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#findOutlet",
-      "name": "findOutlet",
-      "kind": "function",
-      "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 107,
-          "column": 3
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [
-        {
-          "text": "(snapshot: ActivatedRouteSnapshot, outletName: string): ActivatedRouteSnapshot | undefined",
-          "parameters": [
-            {
-              "name": "snapshot",
-              "type": {
-                "text": "ActivatedRouteSnapshot",
-                "symbolIds": []
-              },
-              "optional": false,
-              "rest": false,
-              "docs": {
-                "description": "",
-                "tags": []
-              }
-            },
-            {
-              "name": "outletName",
-              "type": {
-                "text": "string",
-                "symbolIds": []
-              },
-              "optional": false,
-              "rest": false,
-              "docs": {
-                "description": "",
-                "tags": []
-              }
-            }
-          ],
-          "returnType": {
-            "text": "ActivatedRouteSnapshot",
-            "symbolIds": []
-          },
-          "typeParameters": []
-        }
-      ],
-      "taonCategory": "other"
-    },
-    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#child": {
-      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#child",
-      "name": "child",
-      "kind": "variable",
-      "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 115,
-          "column": 16
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "ActivatedRouteSnapshot",
-        "symbolIds": []
-      },
-      "taonCategory": "other"
-    },
-    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#found": {
-      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#found",
-      "name": "found",
-      "kind": "variable",
-      "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 116,
-          "column": 13
-        }
-      ],
-      "exported": false,
-      "exportPaths": [],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "ActivatedRouteSnapshot",
-        "symbolIds": []
-      },
-      "value": "findOutlet(child, outletName)",
-      "taonCategory": "other"
-    },
-    "src/lib/taon-admin-layout/taon-admin-layout.models.ts#adminOutlet": {
-      "id": "src/lib/taon-admin-layout/taon-admin-layout.models.ts#adminOutlet",
-      "name": "adminOutlet",
-      "kind": "variable",
-      "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/taon-admin-layout/taon-admin-layout.models.ts",
-          "line": 127,
+          "line": 106,
           "column": 11
         }
       ],
@@ -3819,10 +3661,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "ActivatedRouteSnapshot",
+        "text": "string[]",
         "symbolIds": []
       },
-      "value": "findOutlet(router.routerState.snapshot.root, 'admin')",
+      "value": "path.split('/').filter(Boolean)",
       "taonCategory": "other"
     },
     "src/lib/taon-admin-layout/taon-admin-menu-context.ts#TaonAdminMenuContext": {
@@ -4069,7 +3911,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlTree",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlTree",
         "symbolIds": []
       },
       "value": "this.router.parseUrl(this.router.url)",
@@ -4100,7 +3942,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
         "symbolIds": []
       },
       "value": "tree.root.children[this.outlet]",
@@ -4537,7 +4379,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
         "symbolIds": []
       },
       "value": "tree.root.children[outletName]",
@@ -5744,7 +5586,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
         "symbolIds": []
       },
       "value": "tree.root.children[this.outlet]",
@@ -6117,7 +5959,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
         "symbolIds": []
       },
       "value": "tree.root.children[outletName]",
@@ -9556,7 +9398,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).DestroyableInjector",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).DestroyableInjector",
         "symbolIds": []
       },
       "value": "Injector.create({\n      parent: this.injector,\n\n      providers: [\n        {\n          provide: ActivatedRoute,\n          useValue: detachedActivatedRoute,\n        },\n        {\n          provide: TAON_IS_DETACHED_WINDOW,\n          useValue: true,\n        },\n      ],\n    })",
@@ -9990,8 +9832,11 @@
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:effectiveState",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:waitForInitialNavigation",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:ensureOutletBasePath",
+        "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:minimized",
+        "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:toggleMinimized",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:copyStatus",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:copyAsImage",
+        "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:minize",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:setState",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:open",
         "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:toggle",
@@ -10084,12 +9929,12 @@
         },
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 442,
+          "line": 452,
           "column": 11
         },
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 500,
+          "line": 510,
           "column": 11
         }
       ],
@@ -10106,7 +9951,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlTree",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlTree",
         "symbolIds": []
       },
       "value": "this.router.parseUrl(this.router.url)",
@@ -10143,6 +9988,37 @@
       "value": "this.basePath.split('/').filter(Boolean)",
       "taonCategory": "other"
     },
+    "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#target": {
+      "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#target",
+      "name": "target",
+      "kind": "variable",
+      "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
+          "line": 340,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "HTMLElement",
+        "symbolIds": []
+      },
+      "value": "element ?? document.body",
+      "taonCategory": "other"
+    },
     "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#png": {
       "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#png",
       "name": "png",
@@ -10151,7 +10027,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 337,
+          "line": 344,
           "column": 13
         }
       ],
@@ -10171,7 +10047,7 @@
         "text": "Promise<Blob>",
         "symbolIds": []
       },
-      "value": "import('html-to-image')\n        .then(({ toBlob }) => toBlob(element, { pixelRatio: 2 }))\n        .then(blob => {\n          if (!blob) {\n            throw new Error('Could not render the panel as a PNG.');\n          }\n          return blob;\n        })",
+      "value": "import('html-to-image')\n        .then(({ toBlob }) => toBlob(target, { pixelRatio: 2 }))\n        .then(blob => {\n          if (!blob) {\n            throw new Error('Could not render the element as a PNG.');\n          }\n\n          return blob;\n        })",
       "taonCategory": "other"
     },
     "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#error": {
@@ -10182,7 +10058,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 351,
+          "line": 359,
           "column": 14
         }
       ],
@@ -10212,12 +10088,12 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 444,
+          "line": 454,
           "column": 11
         },
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 502,
+          "line": 512,
           "column": 11
         }
       ],
@@ -10234,7 +10110,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegmentGroup",
         "symbolIds": []
       },
       "value": "tree.root.children[this.outlet]",
@@ -10248,12 +10124,12 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 458,
+          "line": 468,
           "column": 11
         },
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 514,
+          "line": 524,
           "column": 11
         }
       ],
@@ -10270,7 +10146,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegment",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/router/types/_router_module-chunk\", { with: { \"resolution-mode\": \"import\" } }).UrlSegment",
         "symbolIds": []
       },
       "value": "outletGroup.segments[0]",
@@ -10284,7 +10160,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 464,
+          "line": 474,
           "column": 11
         }
       ],
@@ -10315,7 +10191,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 557,
+          "line": 567,
           "column": 11
         }
       ],
@@ -10352,7 +10228,7 @@
       "locations": [
         {
           "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-          "line": 559,
+          "line": 569,
           "column": 11
         }
       ],
@@ -11192,7 +11068,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.models.ts#TaonAdminRoute"
         ]
@@ -11324,7 +11200,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/index\").Mock<() => Promise<any[]>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/index\").Mock<() => Promise<any[]>>",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.component.spec.ts#(Anonymous function)"
         ]
@@ -11357,7 +11233,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/index\").Mock<() => Promise<{ path: string; children: import(\"/home/dfilipiak/projects/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]; }[]>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/index\").Mock<() => Promise<{ path: string; children: import(\"/Users/dfilipiak/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]; }[]>>",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.component.spec.ts#(Anonymous function)"
         ]
@@ -11405,7 +11281,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/testing\", { with: { \"resolution-mode\": \"import\" } }).ComponentFixture<TestShellComponent>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/testing\", { with: { \"resolution-mode\": \"import\" } }).ComponentFixture<TestShellComponent>",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.component.spec.ts#TestShellComponent"
         ]
@@ -14576,7 +14452,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
         "symbolIds": []
       }
     },
@@ -14602,7 +14478,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
         "symbolIds": []
       }
     },
@@ -14628,7 +14504,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
         "symbolIds": []
       }
     },
@@ -14654,7 +14530,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TemplateRef<unknown>>",
         "symbolIds": []
       }
     },
@@ -15244,7 +15120,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<unknown>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<unknown>",
         "symbolIds": []
       }
     },
@@ -15741,7 +15617,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonAdminTabLevel[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonAdminTabLevel[]>",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-page-tabs.component.ts#TaonAdminTabLevel"
         ]
@@ -16846,7 +16722,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<number>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<number>",
         "symbolIds": []
       }
     },
@@ -16872,7 +16748,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<number>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<number>",
         "symbolIds": []
       }
     },
@@ -16898,7 +16774,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<Map<Route, Routes>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<Map<Route, Routes>>",
         "symbolIds": []
       }
     },
@@ -16924,7 +16800,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
         "symbolIds": []
       }
     },
@@ -16950,7 +16826,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<Set<Route>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<Set<Route>>",
         "symbolIds": []
       }
     },
@@ -16976,7 +16852,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -17002,7 +16878,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
         "symbolIds": []
       }
     },
@@ -17028,7 +16904,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -17054,7 +16930,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -17080,7 +16956,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<AdminSearchPage[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<AdminSearchPage[]>",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.component.ts#AdminSearchPage"
         ]
@@ -17217,7 +17093,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -19992,7 +19868,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<AdminStat[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<AdminStat[]>",
         "symbolIds": [
           "src/lib/taon-admin-welcome/taon-admin-welcome.component.ts#AdminStat"
         ]
@@ -24460,7 +24336,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonDetachedWindow[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonDetachedWindow[]>",
         "symbolIds": [
           "src/lib/taon-detachable-dialog-content/taon-detached-window-content.component.ts#TaonDetachedWindow"
         ]
@@ -26001,7 +25877,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -26055,7 +25931,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonDraggableButtonPanelState>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<TaonDraggableButtonPanelState>",
         "symbolIds": [
           "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.models.ts#TaonDraggableButtonPanelState",
           "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.models.ts#TaonDraggableButtonPanelState.CLICKABLE_BUTTON",
@@ -26447,6 +26323,64 @@
         }
       ]
     },
+    "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:minimized": {
+      "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:minimized",
+      "ownerId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent",
+      "name": "minimized",
+      "kind": "property",
+      "visibility": "protected",
+      "static": false,
+      "readonly": true,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
+        "line": 331,
+        "column": 3
+      },
+      "signatures": [],
+      "type": {
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "symbolIds": []
+      }
+    },
+    "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:toggleMinimized": {
+      "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:toggleMinimized",
+      "ownerId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent",
+      "name": "toggleMinimized",
+      "kind": "method",
+      "visibility": "protected",
+      "static": false,
+      "readonly": false,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
+        "line": 333,
+        "column": 3
+      },
+      "signatures": [
+        {
+          "text": "(): void",
+          "parameters": [],
+          "returnType": {
+            "text": "void",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ]
+    },
     "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:copyStatus": {
       "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::property:copyStatus",
       "ownerId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent",
@@ -26464,12 +26398,12 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 331,
+        "line": 337,
         "column": 3
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<string>",
         "symbolIds": []
       }
     },
@@ -26490,12 +26424,12 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 333,
+        "line": 339,
         "column": 3
       },
       "signatures": [
         {
-          "text": "(element: HTMLElement): Promise<void>",
+          "text": "(element?: HTMLElement): Promise<void>",
           "parameters": [
             {
               "name": "element",
@@ -26503,7 +26437,7 @@
                 "text": "HTMLElement",
                 "symbolIds": []
               },
-              "optional": false,
+              "optional": true,
               "rest": false,
               "docs": {
                 "description": "",
@@ -26513,6 +26447,38 @@
           ],
           "returnType": {
             "text": "Promise<void>",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ]
+    },
+    "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:minize": {
+      "id": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent::method:minize",
+      "ownerId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts#TaonDraggableButtonPanelComponent",
+      "name": "minize",
+      "kind": "method",
+      "visibility": "public",
+      "static": false,
+      "readonly": false,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
+        "line": 365,
+        "column": 3
+      },
+      "signatures": [
+        {
+          "text": "(): void",
+          "parameters": [],
+          "returnType": {
+            "text": "void",
             "symbolIds": []
           },
           "typeParameters": []
@@ -26536,7 +26502,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 362,
+        "line": 372,
         "column": 3
       },
       "signatures": [
@@ -26588,7 +26554,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 376,
+        "line": 386,
         "column": 3
       },
       "signatures": [
@@ -26620,7 +26586,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 380,
+        "line": 390,
         "column": 3
       },
       "signatures": [
@@ -26652,7 +26618,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 390,
+        "line": 400,
         "column": 3
       },
       "signatures": [
@@ -26684,7 +26650,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 397,
+        "line": 407,
         "column": 3
       },
       "signatures": [
@@ -26716,7 +26682,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 403,
+        "line": 413,
         "column": 3
       },
       "signatures": [
@@ -26748,7 +26714,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 411,
+        "line": 421,
         "column": 3
       },
       "signatures": [
@@ -26780,7 +26746,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 419,
+        "line": 429,
         "column": 3
       },
       "signatures": [
@@ -26812,7 +26778,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 437,
+        "line": 447,
         "column": 3
       },
       "signatures": [
@@ -26844,7 +26810,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 493,
+        "line": 503,
         "column": 3
       },
       "signatures": [
@@ -26896,7 +26862,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 532,
+        "line": 542,
         "column": 3
       },
       "signatures": [
@@ -26942,7 +26908,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 546,
+        "line": 556,
         "column": 3
       },
       "signatures": [
@@ -26974,7 +26940,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/taon-draggable-button-panel/taon-draggable-button-panel.component.ts",
-        "line": 556,
+        "line": 566,
         "column": 3
       },
       "signatures": [
@@ -27114,7 +27080,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).WritableSignal<boolean>",
         "symbolIds": []
       }
     },
@@ -27300,7 +27266,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<number>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<number>",
         "symbolIds": []
       }
     },
@@ -27326,7 +27292,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignalWithTransform<number, unknown>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignalWithTransform<number, unknown>",
         "symbolIds": []
       }
     },
@@ -27378,7 +27344,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).Signal<number>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).Signal<number>",
         "symbolIds": []
       }
     },
@@ -27404,7 +27370,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).Signal<number[]>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/_chrome_dev_tools_performance-chunk\", { with: { \"resolution-mode\": \"import\" } }).Signal<number[]>",
         "symbolIds": []
       }
     },
@@ -27532,7 +27498,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
         "symbolIds": []
       }
     },
@@ -27558,7 +27524,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
         "symbolIds": []
       }
     },
@@ -27584,7 +27550,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/core/types/core\", { with: { \"resolution-mode\": \"import\" } }).InputSignal<string>",
         "symbolIds": []
       }
     },
@@ -27772,7 +27738,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.models.ts#TaonAdminRoute"
         ]
@@ -27800,7 +27766,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/ui/src/lib/index\").TaonAdminRoute[]",
         "symbolIds": [
           "src/lib/taon-admin-layout/taon-admin-layout.models.ts#TaonAdminRoute"
         ]

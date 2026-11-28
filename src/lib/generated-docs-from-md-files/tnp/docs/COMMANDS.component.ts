@@ -306,7 +306,17 @@ codeblock96: "taon sub add",
 // @taonSkipNextLineCut
 codeblock97: "taon sub deploy",
 // @taonSkipNextLineCut
-codeblock98: "taon sub dev"
+codeblock98: "taon sub dev",
+// @taonSkipNextLineCut
+codeblock99: "taon test",
+// @taonSkipNextLineCut
+codeblock100: "taon spec",
+// @taonSkipNextLineCut
+codeblock101: "taon e2e",
+// @taonSkipNextLineCut
+codeblock102: "taon lint",
+// @taonSkipNextLineCut
+codeblock103: "taon prettier"
   };
 
   headings: DocsHeading[] = [

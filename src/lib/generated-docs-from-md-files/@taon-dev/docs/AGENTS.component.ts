@@ -22,13 +22,17 @@ export class TaonDevDocsAgentsMdComponent extends TaonDocsPageComponent {
   public baseHref: string = '/';
   public context: any = {
 // @taonSkipNextLineCut
-codeblock0: "npm install",
+codeblock0: "taon init",
 // @taonSkipNextLineCut
-codeblock1: "yarn install",
+codeblock1: ".ai",
 // @taonSkipNextLineCut
-codeblock2: "/src",
+codeblock2: "npm install",
 // @taonSkipNextLineCut
-codeblock3: "/src"
+codeblock3: "yarn install",
+// @taonSkipNextLineCut
+codeblock4: "/src",
+// @taonSkipNextLineCut
+codeblock5: "/src"
   };
 
   headings: DocsHeading[] = [

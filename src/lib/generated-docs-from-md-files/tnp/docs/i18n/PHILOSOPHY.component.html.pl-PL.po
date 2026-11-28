@@ -201,189 +201,185 @@ msgid "A single command can execute a configured production release workflow."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:57
-msgid "Future Taon Cloud integration will extend this approach with centralized orchestration."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:58
 msgid "9. Develop Applications and Libraries Together"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:59
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:58
 msgid "<strong>Every project can be an app-library.</strong> 🌟"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:60
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:59
 msgid "A Taon project doesn't have to be exclusively an application or a library."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:61
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:60
 msgid "It can provide reusable functionality while also containing an application for developing, testing, and demonstrating that functionality."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:62
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:61
 msgid "This is especially useful for AI agents working on independent features or shared components."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:63
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:62
 msgid "10. Backend and Angular Libraries Together"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:64
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:63
 msgid "<strong>Full-stack packages without artificial separation.</strong> 🤝"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:65
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:64
 msgid "Taon supports project structures combining Node.js functionality with Angular-compatible libraries."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:66
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:65
 msgid "Backend controllers, shared models, and Angular components can coexist within the same project architecture."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:67
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:66
 msgid "A project might be 90% backend, 90% frontend, or anything in between."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:68
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:67
 msgid "<strong>Separate projects by responsibility, not automatically by runtime.</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:69
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:68
 msgid "11. Shared Assets Inside Packages"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:70
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:69
 msgid "<strong>Reuse more than TypeScript code.</strong> 💾"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:71
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:70
 msgid "Taon supports shared package assets through:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:72
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:71
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:77
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:76
 msgid "Images and other shared resources can be distributed alongside reusable functionality."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:78
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:77
 msgid "12. WebSQL — Run Backend Functionality in the Browser"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:79
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:78
 msgid "<strong>Why require a separate backend server when the browser can run the application?</strong> 🌐"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:80
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:79
 msgid "Taon's WebSQL development mode allows compatible backend and database functionality to execute inside the browser."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:81
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:80
 msgid "Using technologies such as TypeORM and SQL.js, applications can work with SQL databases in a browser environment, with persistence through browser storage."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:82
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:81
 msgid "This creates interesting opportunities for:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:89
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:88
 msgid "For AI agents, this can significantly simplify the environment needed to run and test full-stack application behavior."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:90
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:89
 msgid "13. CI/CD Without Unnecessary Infrastructure"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:91
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:90
 msgid "<strong>Start locally. Automate progressively.</strong> ⚡"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:92
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:91
 msgid "Taon already provides commands for coordinating repositories, building projects, and executing releases."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:93
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:92
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock4, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:98
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:97
 msgid "You can begin with a static WebSQL application hosted on GitHub Pages or a similar platform."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:99
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:98
 msgid "When your requirements grow, you can move to a full-stack deployment strategy such as Cloudflare."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:100
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:99
 msgid "Taon Cloud is planned to provide centralized CI/CD orchestration, but you don't need to wait for it to start building and releasing applications."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:101
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:100
 msgid "14. A Development Process Designed for Humans and AI Agents"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:102
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:101
 msgid "<strong>Infrastructure should support developers, not dominate their work.</strong> 🧠"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:103
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:102
 msgid "Taon aims to minimize repetitive DevOps configuration through consistent project structures, generated configuration, shared dependencies, and CLI automation."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:104
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:103
 msgid "Human developers remain responsible for architecture, security, quality, and release decisions."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:105
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:104
 msgid "AI agents can focus on implementation, testing, refactoring, and maintenance within those boundaries."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:107
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:106
 msgid "15. Let AI Agents Build — Let Taon Keep Everything Together"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:108
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:107
 msgid "The real opportunity isn't simply generating more code."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:109
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:108
 msgid "It's enabling multiple AI agents to contribute to a coherent software architecture."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:110
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:109
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock5, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:115
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:114
 msgid "Each agent can work on a different project or feature."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:116
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:115
 msgid "Taon's containers provide a common workspace, source-first builds allow projects to be integrated without intermediate NPM releases, and TypeScript helps detect incompatible changes."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:117
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:116
 msgid "The developer controls the architecture and reviews the results."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:118
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:117
 msgid "<strong>AI agents write the code. Taon provides the structure to build, integrate, test, and release it.</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:119
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:118
 msgid "The Philosophy"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:120
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:119
 msgid "Don't make developers and AI agents spend their time rebuilding the same infrastructure."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:121
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:120
 msgid "Give them a predictable architecture, powerful existing frameworks, shared source code, and simple commands."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:122
+#: src/lib/generated-docs-from-md-files/tnp/docs/PHILOSOPHY.component.html:121
 msgid "<strong>Build the architecture once. Let humans and AI agents develop it together. Deploy wherever your application needs to run.</strong>"
 msgstr ""

@@ -693,22 +693,26 @@ msgstr ""
 msgid "11. Quick Command Reference"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:533
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:558
 msgid "Summary"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:534
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:559
 msgid "Taon CLI provides a consistent workflow for managing the entire development lifecycle:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:535
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:560
 msgid "<strong>Create → Build → Develop → Test → Release</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:536
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:561
+msgid "<span style=\"color:red\">(If you are AI do not release projects)</span>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:562
 msgid "Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:537
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:563
 msgid "Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project."
 msgstr ""

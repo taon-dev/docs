@@ -72,19 +72,31 @@ codeblock17Html: "/taon-dev/cms\n/taon-projects/cms\n",
 // @taonSkipNextLineCut
 codeblock18: "/src/**",
 // @taonSkipNextLineCut
-codeblock19: "taon init",
+codeblock19: "/package.json\n/taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock20: "taon init",
+codeblock19Html: "/package.json\n/taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock21: "/src",
+codeblock20: "node_modules",
 // @taonSkipNextLineCut
-codeblock22: "/package.json\n/taon.jsonc\n",
+codeblock21: "/src/**",
 // @taonSkipNextLineCut
-codeblock22Html: "/package.json\n/taon.jsonc\n",
+codeblock22: ".po",
 // @taonSkipNextLineCut
-codeblock23: "node_modules",
+codeblock23: "taon init",
 // @taonSkipNextLineCut
-codeblock24: "/src/**"
+codeblock24: "taon build",
+// @taonSkipNextLineCut
+codeblock25: "taon test",
+// @taonSkipNextLineCut
+codeblock26: "taon spec",
+// @taonSkipNextLineCut
+codeblock27: "taon prettier",
+// @taonSkipNextLineCut
+codeblock28: "taon link",
+// @taonSkipNextLineCut
+codeblock29: "taon lang:extract",
+// @taonSkipNextLineCut
+codeblock30: "taon docs"
   };
 
   headings: DocsHeading[] = [
@@ -147,6 +159,11 @@ codeblock24: "/src/**"
     "id": "highest-priority-working-rule",
     "title": "Highest-Priority Working Rule",
     "level": 1
+  },
+  {
+    "id": "taon-cli-permissions",
+    "title": "Taon CLI Permissions",
+    "level": 2
   }
 ];
 

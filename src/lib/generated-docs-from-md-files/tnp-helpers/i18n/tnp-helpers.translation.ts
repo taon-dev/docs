@@ -2,6 +2,9 @@
 import { CoreModels } from 'tnp-core/src';
 
 // join interface type here
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml } from './BASE-HELPERS-COMMANDS.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml } from './BASE-HELPERS-COMMANDS.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml } from './BASE-HELPERS-COMMANDS.component.html.de-DE.i18n.data';
@@ -19,11 +22,11 @@ import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoCompo
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentHtml } from './TODO.component.html.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs } from './TODO.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs } from './TODO.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs } from './api.component.ts.de-DE.i18n.data';;
-export type TnpHelpersOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml 
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';;
+export type TnpHelpersOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersBaseHelpersCommandsComponentTs 
@@ -40,10 +43,7 @@ export type TnpHelpersOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSr
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersApiComponentTs>;
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpHelpersTodoComponentTs>;
 
  // THIS FILE IS GENERATED - DO NOT MODIFY
         

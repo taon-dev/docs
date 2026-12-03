@@ -22,31 +22,37 @@ export class TaonReadmeMdComponent extends TaonDocsPageComponent {
   public baseHref: string = '/';
   public context: any = {
 // @taonSkipNextLineCut
-codeblock0: "echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p\n",
+codeblock0: "echo fs.inotify.max_user_watches=1048576 | sudo tee /etc/sysctl.d/99-taon.conf\nsudo sysctl --system\n",
 // @taonSkipNextLineCut
-codeblock0Html: "<span class=\"hljs-built_in\">echo</span> fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf &amp;&amp; sudo sysctl -p\n",
+codeblock0Html: "<span class=\"hljs-built_in\">echo</span> fs.inotify.max_user_watches=1048576 | sudo tee /etc/sysctl.d/99-taon.conf\nsudo sysctl --system\n",
 // @taonSkipNextLineCut
-codeblock1: "npm i -g taon\n",
+codeblock1: "sysctl fs.inotify.max_user_watches\n",
 // @taonSkipNextLineCut
-codeblock1Html: "npm i -g taon\n",
+codeblock1Html: "sysctl fs.inotify.max_user_watches\n",
 // @taonSkipNextLineCut
-codeblock2: "SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm i -g taon\n",
+codeblock2: "npm i -g taon\n",
 // @taonSkipNextLineCut
-codeblock2Html: "SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm i -g taon\n",
+codeblock2Html: "npm i -g taon\n",
 // @taonSkipNextLineCut
-codeblock3: "taon sync \n",
+codeblock3: "SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm i -g taon\n",
 // @taonSkipNextLineCut
-codeblock3Html: "taon sync \n",
+codeblock3Html: "SHARP_IGNORE_GLOBAL_LIBVIPS=1 npm i -g taon\n",
 // @taonSkipNextLineCut
-codeblock4: "npm i -g taon@19",
+codeblock4: "taon sync \n",
 // @taonSkipNextLineCut
-codeblock5: "taon sync",
+codeblock4Html: "taon sync \n",
 // @taonSkipNextLineCut
-codeblock6: "npm uninstall -g taon\nrm -rf ~/.taon  # taon local repositories, databases, settings, caches.\n",
+codeblock5: "npm i -g taon@19",
 // @taonSkipNextLineCut
-codeblock6Html: "npm uninstall -g taon\nrm -rf ~/.taon  <span class=\"hljs-comment\"># taon local repositories, databases, settings, caches.</span>\n",
+codeblock6: "taon sync",
 // @taonSkipNextLineCut
-codeblock7: "[\n  // alternative to npx ( it wil not download package from npm if is not installed )\n  { name: 'npm-run', version: '4.1.2' },\n  //handy for removing files\n  { name: 'rimraf', version: '3.0.2' },\n  //handy for recreating catalogs\n  { name: 'mkdirp' },\n  // package manager\n  { name: 'yarn' },\n  // https server with --base-href\n  { name: 'taon-http-server' },\n  // code formatter\n  { name: 'prettier' },\n  // process killer\n  { name: 'fkill', installName: 'fkill-cli' },\n  // for unit tests runner \n  { name: 'mocha' },\n  // for unit tests runner\n  { name: 'jest' },\n  // run ts like js\n  { name: 'ts-node' },\n  // fork of vsce package without npm dependencies restrictions\n  { name: 'taon-vsce' },\n  // analyze you final bundle\n  { name: 'webpack-bundle-analyzer' }\n]\n"
+codeblock7: "npm uninstall -g taon\nrm -rf ~/.taon  # taon local repositories, databases, settings, caches.\n",
+// @taonSkipNextLineCut
+codeblock7Html: "npm uninstall -g taon\nrm -rf ~/.taon  <span class=\"hljs-comment\"># taon local repositories, databases, settings, caches.</span>\n",
+// @taonSkipNextLineCut
+codeblock8: "4.1.2",
+// @taonSkipNextLineCut
+codeblock9: "3.0.2"
   };
 
   headings: DocsHeading[] = [
@@ -54,6 +60,31 @@ codeblock7: "[\n  // alternative to npx ( it wil not download package from npm i
     "id": "taon-framework-cli-cloud",
     "title": "Taon Framework/CLI/Cloud",
     "level": 1
+  },
+  {
+    "id": "what-is-taon",
+    "title": "What is Taon?",
+    "level": 2
+  },
+  {
+    "id": "supported-application-and-library-types",
+    "title": "Supported application and library types",
+    "level": 3
+  },
+  {
+    "id": "database-support",
+    "title": "Database support",
+    "level": 3
+  },
+  {
+    "id": "status-legend",
+    "title": "Status legend",
+    "level": 3
+  },
+  {
+    "id": "initial-requirements-for-taon",
+    "title": "Initial requirements for Taon",
+    "level": 2
   },
   {
     "id": "supported-os-es",
@@ -86,8 +117,8 @@ codeblock7: "[\n  // alternative to npx ( it wil not download package from npm i
     "level": 2
   },
   {
-    "id": "projects-that-are-part-of-taon-dev",
-    "title": "Projects that are part of taon.dev:",
+    "id": "taon-ecosystem-repositories",
+    "title": "Taon Ecosystem Repositories",
     "level": 2
   },
   {

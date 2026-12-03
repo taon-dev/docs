@@ -7,20 +7,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
 // },
 
    {
-      path: '@taon-dev/analytics/README.md',
+      path: '@taon-dev/analytics/api.md',
       loadChildren: () =>
-        import('./@taon-dev/analytics/README.routes').then(
-          m => m.TaonDevAnalyticsReadmeMdRoutes,
+        import('./@taon-dev/analytics/api.routes').then(
+          m => m.TaonDevAnalyticsApiMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/analytics/api.md',
+      path: '@taon-dev/analytics/README.md',
       loadChildren: () =>
-        import('./@taon-dev/analytics/api.routes').then(
-          m => m.TaonDevAnalyticsApiMdRoutes,
+        import('./@taon-dev/analytics/README.routes').then(
+          m => m.TaonDevAnalyticsReadmeMdRoutes,
         ),
     }
 
@@ -37,26 +37,6 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/cms/README.md',
-      loadChildren: () =>
-        import('./@taon-dev/cms/README.routes').then(
-          m => m.TaonDevCmsReadmeMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: '@taon-dev/cms/TODO.md',
-      loadChildren: () =>
-        import('./@taon-dev/cms/TODO.routes').then(
-          m => m.TaonDevCmsTodoMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: '@taon-dev/cms/api.md',
       loadChildren: () =>
         import('./@taon-dev/cms/api.routes').then(
@@ -67,10 +47,30 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/cms/README.md',
+      loadChildren: () =>
+        import('./@taon-dev/cms/README.routes').then(
+          m => m.TaonDevCmsReadmeMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/cms/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./@taon-dev/cms/src/app.auto-gen-docs.routes').then(
           m => m.TaonDevCmsSrcAppAutoGenDocsMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: '@taon-dev/cms/TODO.md',
+      loadChildren: () =>
+        import('./@taon-dev/cms/TODO.routes').then(
+          m => m.TaonDevCmsTodoMdRoutes,
         ),
     }
 
@@ -397,16 +397,6 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/docs/README.md',
-      loadChildren: () =>
-        import('./@taon-dev/docs/README.routes').then(
-          m => m.TaonDevDocsReadmeMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: '@taon-dev/docs/api.md',
       loadChildren: () =>
         import('./@taon-dev/docs/api.routes').then(
@@ -427,20 +417,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/docs/src/app.auto-gen-docs.md',
+      path: '@taon-dev/docs/README.md',
       loadChildren: () =>
-        import('./@taon-dev/docs/src/app.auto-gen-docs.routes').then(
-          m => m.TaonDevDocsSrcAppAutoGenDocsMdRoutes,
+        import('./@taon-dev/docs/README.routes').then(
+          m => m.TaonDevDocsReadmeMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/e-commerce/README.md',
+      path: '@taon-dev/docs/src/app.auto-gen-docs.md',
       loadChildren: () =>
-        import('./@taon-dev/e-commerce/README.routes').then(
-          m => m.TaonDevECommerceReadmeMdRoutes,
+        import('./@taon-dev/docs/src/app.auto-gen-docs.routes').then(
+          m => m.TaonDevDocsSrcAppAutoGenDocsMdRoutes,
         ),
     }
 
@@ -457,20 +447,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/e-commerce/src/app.auto-gen-docs.md',
+      path: '@taon-dev/e-commerce/README.md',
       loadChildren: () =>
-        import('./@taon-dev/e-commerce/src/app.auto-gen-docs.routes').then(
-          m => m.TaonDevECommerceSrcAppAutoGenDocsMdRoutes,
+        import('./@taon-dev/e-commerce/README.routes').then(
+          m => m.TaonDevECommerceReadmeMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/i18n/README.md',
+      path: '@taon-dev/e-commerce/src/app.auto-gen-docs.md',
       loadChildren: () =>
-        import('./@taon-dev/i18n/README.routes').then(
-          m => m.TaonDevI18NReadmeMdRoutes,
+        import('./@taon-dev/e-commerce/src/app.auto-gen-docs.routes').then(
+          m => m.TaonDevECommerceSrcAppAutoGenDocsMdRoutes,
         ),
     }
 
@@ -487,20 +477,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/i18n/src/app.auto-gen-docs.md',
+      path: '@taon-dev/i18n/README.md',
       loadChildren: () =>
-        import('./@taon-dev/i18n/src/app.auto-gen-docs.routes').then(
-          m => m.TaonDevI18NSrcAppAutoGenDocsMdRoutes,
+        import('./@taon-dev/i18n/README.routes').then(
+          m => m.TaonDevI18NReadmeMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/marketing/README.md',
+      path: '@taon-dev/i18n/src/app.auto-gen-docs.md',
       loadChildren: () =>
-        import('./@taon-dev/marketing/README.routes').then(
-          m => m.TaonDevMarketingReadmeMdRoutes,
+        import('./@taon-dev/i18n/src/app.auto-gen-docs.routes').then(
+          m => m.TaonDevI18NSrcAppAutoGenDocsMdRoutes,
         ),
     }
 
@@ -517,20 +507,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/marketing/src/app.auto-gen-docs.md',
+      path: '@taon-dev/marketing/README.md',
       loadChildren: () =>
-        import('./@taon-dev/marketing/src/app.auto-gen-docs.routes').then(
-          m => m.TaonDevMarketingSrcAppAutoGenDocsMdRoutes,
+        import('./@taon-dev/marketing/README.routes').then(
+          m => m.TaonDevMarketingReadmeMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/seo/README.md',
+      path: '@taon-dev/marketing/src/app.auto-gen-docs.md',
       loadChildren: () =>
-        import('./@taon-dev/seo/README.routes').then(
-          m => m.TaonDevSeoReadmeMdRoutes,
+        import('./@taon-dev/marketing/src/app.auto-gen-docs.routes').then(
+          m => m.TaonDevMarketingSrcAppAutoGenDocsMdRoutes,
         ),
     }
 
@@ -547,6 +537,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/seo/README.md',
+      loadChildren: () =>
+        import('./@taon-dev/seo/README.routes').then(
+          m => m.TaonDevSeoReadmeMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/seo/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./@taon-dev/seo/src/app.auto-gen-docs.routes').then(
@@ -557,30 +557,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/session/README.md',
-      loadChildren: () =>
-        import('./@taon-dev/session/README.routes').then(
-          m => m.TaonDevSessionReadmeMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: '@taon-dev/session/TODO.md',
-      loadChildren: () =>
-        import('./@taon-dev/session/TODO.routes').then(
-          m => m.TaonDevSessionTodoMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: '@taon-dev/session/api.md',
       loadChildren: () =>
         import('./@taon-dev/session/api.routes').then(
           m => m.TaonDevSessionApiMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: '@taon-dev/session/README.md',
+      loadChildren: () =>
+        import('./@taon-dev/session/README.routes').then(
+          m => m.TaonDevSessionReadmeMdRoutes,
         ),
     }
 
@@ -617,10 +607,10 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/sudo/README.md',
+      path: '@taon-dev/session/TODO.md',
       loadChildren: () =>
-        import('./@taon-dev/sudo/README.routes').then(
-          m => m.TaonDevSudoReadmeMdRoutes,
+        import('./@taon-dev/session/TODO.routes').then(
+          m => m.TaonDevSessionTodoMdRoutes,
         ),
     }
 
@@ -637,6 +627,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/sudo/README.md',
+      loadChildren: () =>
+        import('./@taon-dev/sudo/README.routes').then(
+          m => m.TaonDevSudoReadmeMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/sudo/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./@taon-dev/sudo/src/app.auto-gen-docs.routes').then(
@@ -647,20 +647,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: '@taon-dev/ui/README.md',
+      path: '@taon-dev/ui/api.md',
       loadChildren: () =>
-        import('./@taon-dev/ui/README.routes').then(
-          m => m.TaonDevUiReadmeMdRoutes,
+        import('./@taon-dev/ui/api.routes').then(
+          m => m.TaonDevUiApiMdRoutes,
         ),
     }
 
   ,
 
    {
-      path: '@taon-dev/ui/api.md',
+      path: '@taon-dev/ui/README.md',
       loadChildren: () =>
-        import('./@taon-dev/ui/api.routes').then(
-          m => m.TaonDevUiApiMdRoutes,
+        import('./@taon-dev/ui/README.routes').then(
+          m => m.TaonDevUiReadmeMdRoutes,
         ),
     }
 
@@ -1017,26 +1017,6 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'isomorphic-lib-v21/README.md',
-      loadChildren: () =>
-        import('./isomorphic-lib-v21/README.routes').then(
-          m => m.IsomorphicLibV21ReadmeMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: 'isomorphic-lib-v21/TODO.md',
-      loadChildren: () =>
-        import('./isomorphic-lib-v21/TODO.routes').then(
-          m => m.IsomorphicLibV21TodoMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: 'isomorphic-lib-v21/api.md',
       loadChildren: () =>
         import('./isomorphic-lib-v21/api.routes').then(
@@ -1157,6 +1137,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: 'isomorphic-lib-v21/README.md',
+      loadChildren: () =>
+        import('./isomorphic-lib-v21/README.routes').then(
+          m => m.IsomorphicLibV21ReadmeMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: 'isomorphic-lib-v21/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./isomorphic-lib-v21/src/app.auto-gen-docs.routes').then(
@@ -1167,10 +1157,10 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'ng2-rest/README.md',
+      path: 'isomorphic-lib-v21/TODO.md',
       loadChildren: () =>
-        import('./ng2-rest/README.routes').then(
-          m => m.Ng2RestReadmeMdRoutes,
+        import('./isomorphic-lib-v21/TODO.routes').then(
+          m => m.IsomorphicLibV21TodoMdRoutes,
         ),
     }
 
@@ -1187,10 +1177,30 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: 'ng2-rest/README.md',
+      loadChildren: () =>
+        import('./ng2-rest/README.routes').then(
+          m => m.Ng2RestReadmeMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: 'ng2-rest/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./ng2-rest/src/app.auto-gen-docs.routes').then(
           m => m.Ng2RestSrcAppAutoGenDocsMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'taon/api.md',
+      loadChildren: () =>
+        import('./taon/api.routes').then(
+          m => m.TaonApiMdRoutes,
         ),
     }
 
@@ -1217,26 +1227,6 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'taon/TODO.md',
-      loadChildren: () =>
-        import('./taon/TODO.routes').then(
-          m => m.TaonTodoMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: 'taon/api.md',
-      loadChildren: () =>
-        import('./taon/api.routes').then(
-          m => m.TaonApiMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: 'taon/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./taon/src/app.auto-gen-docs.routes').then(
@@ -1247,30 +1237,10 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'tnp/DEVELOPER_GUIDE.md',
+      path: 'taon/TODO.md',
       loadChildren: () =>
-        import('./tnp/DEVELOPER_GUIDE.routes').then(
-          m => m.TnpDeveloperGuideMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: 'tnp/README.md',
-      loadChildren: () =>
-        import('./tnp/README.routes').then(
-          m => m.TnpReadmeMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: 'tnp/TODO.md',
-      loadChildren: () =>
-        import('./tnp/TODO.routes').then(
-          m => m.TnpTodoMdRoutes,
+        import('./taon/TODO.routes').then(
+          m => m.TaonTodoMdRoutes,
         ),
     }
 
@@ -1281,6 +1251,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
       loadChildren: () =>
         import('./tnp/api.routes').then(
           m => m.TnpApiMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'tnp/DEVELOPER_GUIDE.md',
+      loadChildren: () =>
+        import('./tnp/DEVELOPER_GUIDE.routes').then(
+          m => m.TnpDeveloperGuideMdRoutes,
         ),
     }
 
@@ -1331,6 +1311,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
       loadChildren: () =>
         import('./tnp/docs/EXAMPLES.routes').then(
           m => m.TnpDocsExamplesMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'tnp/docs/link-test.md',
+      loadChildren: () =>
+        import('./tnp/docs/link-test.routes').then(
+          m => m.TnpDocsLinkTestMdRoutes,
         ),
     }
 
@@ -1407,10 +1397,10 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'tnp/docs/link-test.md',
+      path: 'tnp/README.md',
       loadChildren: () =>
-        import('./tnp/docs/link-test.routes').then(
-          m => m.TnpDocsLinkTestMdRoutes,
+        import('./tnp/README.routes').then(
+          m => m.TnpReadmeMdRoutes,
         ),
     }
 
@@ -1467,6 +1457,26 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: 'tnp/TODO.md',
+      loadChildren: () =>
+        import('./tnp/TODO.routes').then(
+          m => m.TnpTodoMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'tnp-helpers/api.md',
+      loadChildren: () =>
+        import('./tnp-helpers/api.routes').then(
+          m => m.TnpHelpersApiMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: 'tnp-helpers/BASE-HELPERS-COMMANDS.md',
       loadChildren: () =>
         import('./tnp-helpers/BASE-HELPERS-COMMANDS.routes').then(
@@ -1487,30 +1497,20 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
-      path: 'tnp-helpers/TODO.md',
-      loadChildren: () =>
-        import('./tnp-helpers/TODO.routes').then(
-          m => m.TnpHelpersTodoMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
-      path: 'tnp-helpers/api.md',
-      loadChildren: () =>
-        import('./tnp-helpers/api.routes').then(
-          m => m.TnpHelpersApiMdRoutes,
-        ),
-    }
-
-  ,
-
-   {
       path: 'tnp-helpers/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./tnp-helpers/src/app.auto-gen-docs.routes').then(
           m => m.TnpHelpersSrcAppAutoGenDocsMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'tnp-helpers/TODO.md',
+      loadChildren: () =>
+        import('./tnp-helpers/TODO.routes').then(
+          m => m.TnpHelpersTodoMdRoutes,
         ),
     }
 

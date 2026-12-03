@@ -66,257 +66,277 @@ codeblock13: "./src/app.vscode.ts",
 // @taonSkipNextLineCut
 codeblock14: "./src/app.mobile.ts",
 // @taonSkipNextLineCut
-codeblock15: "**/*.md",
+codeblock15: "taon new my-docs --docs",
 // @taonSkipNextLineCut
-codeblock16: "**/*.story.ts",
+codeblock16: ".md",
 // @taonSkipNextLineCut
-codeblock17: "taon build\n",
+codeblock17: "taon docs",
 // @taonSkipNextLineCut
-codeblock17Html: "taon build\n",
+codeblock18: "taon docs",
 // @taonSkipNextLineCut
-codeblock18: "taon b\n",
+codeblock19: "*.demo.ts",
 // @taonSkipNextLineCut
-codeblock18Html: "taon b\n",
+codeblock20: "*.stories.ts",
 // @taonSkipNextLineCut
-codeblock19: "taon clear:build\n",
+codeblock21: "taon build\n",
 // @taonSkipNextLineCut
-codeblock19Html: "taon clear:build\n",
+codeblock21Html: "taon build\n",
 // @taonSkipNextLineCut
-codeblock20: "taon cb\n",
+codeblock22: "taon b\n",
 // @taonSkipNextLineCut
-codeblock20Html: "taon cb\n",
+codeblock22Html: "taon b\n",
 // @taonSkipNextLineCut
-codeblock21: "taon build:prod\n",
+codeblock23: "taon clear:build\n",
 // @taonSkipNextLineCut
-codeblock21Html: "taon build:prod\n",
+codeblock23Html: "taon clear:build\n",
 // @taonSkipNextLineCut
-codeblock22: "taon bp\n",
+codeblock24: "taon cb\n",
 // @taonSkipNextLineCut
-codeblock22Html: "taon bp\n",
+codeblock24Html: "taon cb\n",
 // @taonSkipNextLineCut
-codeblock23: "taon build:watch\n",
+codeblock25: "taon build:prod\n",
 // @taonSkipNextLineCut
-codeblock23Html: "taon build:watch\n",
+codeblock25Html: "taon build:prod\n",
 // @taonSkipNextLineCut
-codeblock24: "taon bw\n",
+codeblock26: "taon bp\n",
 // @taonSkipNextLineCut
-codeblock24Html: "taon bw\n",
+codeblock26Html: "taon bp\n",
 // @taonSkipNextLineCut
-codeblock25: "genTsDocsInclude:[ ]",
+codeblock27: "taon build:watch\n",
 // @taonSkipNextLineCut
-codeblock26: "taon.jsonc",
+codeblock27Html: "taon build:watch\n",
 // @taonSkipNextLineCut
-codeblock27: "taon build",
+codeblock28: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock28: "node_modules/my-porject/source \n",
+codeblock28Html: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock28Html: "node_modules/my-porject/<span class=\"hljs-built_in\">source</span> \n",
+codeblock29: "genTsDocsInclude:[ ]",
 // @taonSkipNextLineCut
-codeblock29: "src/lib/generated-docs-from-md-files",
+codeblock30: "taon.jsonc",
 // @taonSkipNextLineCut
-codeblock30: "taon docs\n",
+codeblock31: "taon build",
 // @taonSkipNextLineCut
-codeblock30Html: "taon docs\n",
+codeblock32: "node_modules/my-porject/source \n",
 // @taonSkipNextLineCut
-codeblock31: "taon d\n",
+codeblock32Html: "node_modules/my-porject/<span class=\"hljs-built_in\">source</span> \n",
 // @taonSkipNextLineCut
-codeblock31Html: "taon d\n",
+codeblock33: "src/lib/generated-docs-from-md-files",
 // @taonSkipNextLineCut
-codeblock32: "taon app\n",
+codeblock34: "taon docs\n",
 // @taonSkipNextLineCut
-codeblock32Html: "taon app\n",
+codeblock34Html: "taon docs\n",
 // @taonSkipNextLineCut
-codeblock33: "taon app:normal",
+codeblock35: "taon d\n",
 // @taonSkipNextLineCut
-codeblock34: "taon an",
+codeblock35Html: "taon d\n",
 // @taonSkipNextLineCut
-codeblock35: "taon app:cloudflare",
+codeblock36: "taon app\n",
 // @taonSkipNextLineCut
-codeblock36: "taon ac",
+codeblock36Html: "taon app\n",
 // @taonSkipNextLineCut
-codeblock37: "taon app:websql",
+codeblock37: "taon bw",
 // @taonSkipNextLineCut
-codeblock38: "taon aw",
+codeblock38: "taon an",
 // @taonSkipNextLineCut
-codeblock39: "taon app:electron",
+codeblock39: "taon app:normal",
 // @taonSkipNextLineCut
-codeblock40: "taon ae",
+codeblock40: "taon an",
 // @taonSkipNextLineCut
-codeblock41: "taon an\n",
+codeblock41: "taon app:cloudflare",
 // @taonSkipNextLineCut
-codeblock41Html: "taon an\n",
+codeblock42: "taon ac",
 // @taonSkipNextLineCut
-codeblock42: "taon ac\n",
+codeblock43: "taon app:websql",
 // @taonSkipNextLineCut
-codeblock42Html: "taon ac\n",
+codeblock44: "taon aw",
 // @taonSkipNextLineCut
-codeblock43: "taon aw\n",
+codeblock45: "taon app:electron",
 // @taonSkipNextLineCut
-codeblock43Html: "taon aw\n",
+codeblock46: "taon ae",
 // @taonSkipNextLineCut
-codeblock44: "taon ae\n",
+codeblock47: "taon an\n",
 // @taonSkipNextLineCut
-codeblock44Html: "taon ae\n",
+codeblock47Html: "taon an\n",
 // @taonSkipNextLineCut
-codeblock45: "taon bw\n",
+codeblock48: "taon ac\n",
 // @taonSkipNextLineCut
-codeblock45Html: "taon bw\n",
+codeblock48Html: "taon ac\n",
 // @taonSkipNextLineCut
-codeblock46: "taon an\n",
+codeblock49: "taon aw\n",
 // @taonSkipNextLineCut
-codeblock46Html: "taon an\n",
+codeblock49Html: "taon aw\n",
 // @taonSkipNextLineCut
-codeblock47: "taon bw\n",
+codeblock50: "taon ae\n",
 // @taonSkipNextLineCut
-codeblock47Html: "taon bw\n",
+codeblock50Html: "taon ae\n",
 // @taonSkipNextLineCut
-codeblock48: "taon ae\n",
+codeblock51: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock48Html: "taon ae\n",
+codeblock51Html: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock49: "taon bw\n",
+codeblock52: "taon an\n",
 // @taonSkipNextLineCut
-codeblock49Html: "taon bw\n",
+codeblock52Html: "taon an\n",
 // @taonSkipNextLineCut
-codeblock50: "taon release\n",
+codeblock53: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock50Html: "taon release\n",
+codeblock53Html: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock51: "taon r\n",
+codeblock54: "taon ae\n",
 // @taonSkipNextLineCut
-codeblock51Html: "taon r\n",
+codeblock54Html: "taon ae\n",
 // @taonSkipNextLineCut
-codeblock52: "taon auto:release\n",
+codeblock55: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock52Html: "taon auto:release\n",
+codeblock55Html: "taon bw\n",
 // @taonSkipNextLineCut
-codeblock53: "taon.jsonc",
+codeblock56: "taon release\n",
 // @taonSkipNextLineCut
-codeblock54: "autoReleaseConfigAllowedItems",
+codeblock56Html: "taon release\n",
 // @taonSkipNextLineCut
-codeblock55: "taon ar task-name-from-taon-jsonc\n",
+codeblock57: "taon r\n",
 // @taonSkipNextLineCut
-codeblock55Html: "taon ar task-name-from-taon-jsonc\n",
+codeblock57Html: "taon r\n",
 // @taonSkipNextLineCut
-codeblock56: "taon ar npm\n",
+codeblock58: "taon auto:release\n",
 // @taonSkipNextLineCut
-codeblock56Html: "taon ar npm\n",
+codeblock58Html: "taon auto:release\n",
 // @taonSkipNextLineCut
-codeblock57: "taon ar cloudflare:prod\n",
+codeblock59: "taon.jsonc",
 // @taonSkipNextLineCut
-codeblock57Html: "taon ar cloudflare:prod\n",
+codeblock60: "autoReleaseConfigAllowedItems",
 // @taonSkipNextLineCut
-codeblock58: "npm link",
+codeblock61: "taon ar task-name-from-taon-jsonc\n",
 // @taonSkipNextLineCut
-codeblock59: "taon link\n",
+codeblock61Html: "taon ar task-name-from-taon-jsonc\n",
 // @taonSkipNextLineCut
-codeblock59Html: "taon link\n",
+codeblock62: "taon ar npm\n",
 // @taonSkipNextLineCut
-codeblock60: "taon link:global\n",
+codeblock62Html: "taon ar npm\n",
 // @taonSkipNextLineCut
-codeblock60Html: "taon link:global\n",
+codeblock63: "taon ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock61: "logo.png",
+codeblock63Html: "taon ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock62: "taon branding\n",
+codeblock64: "taon proxy ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock62Html: "taon branding\n",
+codeblock64Html: "taon proxy ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock63: "taon refactor\n",
+codeblock65: "taon p ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock63Html: "taon refactor\n",
+codeblock65Html: "taon p ar cloudflare:prod\n",
 // @taonSkipNextLineCut
-codeblock64: "taon sub add\n",
+codeblock66: "npm link",
 // @taonSkipNextLineCut
-codeblock64Html: "taon sub add\n",
+codeblock67: "taon link\n",
 // @taonSkipNextLineCut
-codeblock65: "sub-projects",
+codeblock67Html: "taon link\n",
 // @taonSkipNextLineCut
-codeblock66: "my-taon-project/\n│\n├── src/\n│\n├── sub-projects/\n│   └── custom-workers/\n│       └── my-worker/\n│\n└── taon.jsonc\n",
+codeblock68: "taon link:global\n",
 // @taonSkipNextLineCut
-codeblock66Html: "my-taon-project/\n│\n├── src/\n│\n├── sub-projects/\n│   └── custom-workers/\n│       └── my-worker/\n│\n└── taon.jsonc\n",
+codeblock68Html: "taon link:global\n",
 // @taonSkipNextLineCut
-codeblock67: "rimraf ./sub-projects/custom-workers/my-worker\n",
+codeblock69: "logo.png",
 // @taonSkipNextLineCut
-codeblock67Html: "rimraf ./sub-projects/custom-workers/my-worker\n",
+codeblock70: "taon branding\n",
 // @taonSkipNextLineCut
-codeblock68: "taon sub deploy\n",
+codeblock70Html: "taon branding\n",
 // @taonSkipNextLineCut
-codeblock68Html: "taon sub deploy\n",
+codeblock71: "taon refactor\n",
 // @taonSkipNextLineCut
-codeblock69: "taon sub dev\n",
+codeblock71Html: "taon refactor\n",
 // @taonSkipNextLineCut
-codeblock69Html: "taon sub dev\n",
+codeblock72: "taon sub add\n",
 // @taonSkipNextLineCut
-codeblock70: "taon ac\n",
+codeblock72Html: "taon sub add\n",
 // @taonSkipNextLineCut
-codeblock70Html: "taon ac\n",
+codeblock73: "sub-projects",
 // @taonSkipNextLineCut
-codeblock71: "taon new",
+codeblock74: "my-taon-project/\n│\n├── src/\n│\n├── sub-projects/\n│   └── custom-workers/\n│       └── my-worker/\n│\n└── taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock72: "taon build",
+codeblock74Html: "my-taon-project/\n│\n├── src/\n│\n├── sub-projects/\n│   └── custom-workers/\n│       └── my-worker/\n│\n└── taon.jsonc\n",
 // @taonSkipNextLineCut
-codeblock73: "taon b",
+codeblock75: "rimraf ./sub-projects/custom-workers/my-worker\n",
 // @taonSkipNextLineCut
-codeblock74: "taon clear:build",
+codeblock75Html: "rimraf ./sub-projects/custom-workers/my-worker\n",
 // @taonSkipNextLineCut
-codeblock75: "taon cb",
+codeblock76: "taon sub deploy\n",
 // @taonSkipNextLineCut
-codeblock76: "taon build:prod",
+codeblock76Html: "taon sub deploy\n",
 // @taonSkipNextLineCut
-codeblock77: "taon bp",
+codeblock77: "taon sub dev\n",
 // @taonSkipNextLineCut
-codeblock78: "taon build:watch",
+codeblock77Html: "taon sub dev\n",
 // @taonSkipNextLineCut
-codeblock79: "taon bw",
+codeblock78: "taon ac\n",
 // @taonSkipNextLineCut
-codeblock80: "taon app",
+codeblock78Html: "taon ac\n",
 // @taonSkipNextLineCut
-codeblock81: "taon app:normal",
+codeblock79: "taon new",
 // @taonSkipNextLineCut
-codeblock82: "taon an",
+codeblock80: "taon build",
 // @taonSkipNextLineCut
-codeblock83: "taon app:cloudflare",
+codeblock81: "taon b",
 // @taonSkipNextLineCut
-codeblock84: "taon ac",
+codeblock82: "taon clear:build",
 // @taonSkipNextLineCut
-codeblock85: "taon app:websql",
+codeblock83: "taon cb",
 // @taonSkipNextLineCut
-codeblock86: "taon aw",
+codeblock84: "taon build:prod",
 // @taonSkipNextLineCut
-codeblock87: "taon app:electron",
+codeblock85: "taon bp",
 // @taonSkipNextLineCut
-codeblock88: "taon ae",
+codeblock86: "taon build:watch",
 // @taonSkipNextLineCut
-codeblock89: "taon release",
+codeblock87: "taon bw",
 // @taonSkipNextLineCut
-codeblock90: "taon r",
+codeblock88: "taon app",
 // @taonSkipNextLineCut
-codeblock91: "taon auto:release",
+codeblock89: "taon app:normal",
 // @taonSkipNextLineCut
-codeblock92: "taon ar",
+codeblock90: "taon an",
 // @taonSkipNextLineCut
-codeblock93: "taon link:global",
+codeblock91: "taon app:cloudflare",
 // @taonSkipNextLineCut
-codeblock94: "taon branding",
+codeblock92: "taon ac",
 // @taonSkipNextLineCut
-codeblock95: "taon refactor",
+codeblock93: "taon app:websql",
 // @taonSkipNextLineCut
-codeblock96: "taon sub add",
+codeblock94: "taon aw",
 // @taonSkipNextLineCut
-codeblock97: "taon sub deploy",
+codeblock95: "taon app:electron",
 // @taonSkipNextLineCut
-codeblock98: "taon sub dev",
+codeblock96: "taon ae",
 // @taonSkipNextLineCut
-codeblock99: "taon test",
+codeblock97: "taon release",
 // @taonSkipNextLineCut
-codeblock100: "taon spec",
+codeblock98: "taon r",
 // @taonSkipNextLineCut
-codeblock101: "taon e2e",
+codeblock99: "taon auto:release",
 // @taonSkipNextLineCut
-codeblock102: "taon lint",
+codeblock100: "taon ar",
 // @taonSkipNextLineCut
-codeblock103: "taon prettier"
+codeblock101: "taon link:global",
+// @taonSkipNextLineCut
+codeblock102: "taon branding",
+// @taonSkipNextLineCut
+codeblock103: "taon refactor",
+// @taonSkipNextLineCut
+codeblock104: "taon sub add",
+// @taonSkipNextLineCut
+codeblock105: "taon sub deploy",
+// @taonSkipNextLineCut
+codeblock106: "taon sub dev",
+// @taonSkipNextLineCut
+codeblock107: "taon test",
+// @taonSkipNextLineCut
+codeblock108: "taon spec",
+// @taonSkipNextLineCut
+codeblock109: "taon e2e",
+// @taonSkipNextLineCut
+codeblock110: "taon lint",
+// @taonSkipNextLineCut
+codeblock111: "taon prettier"
   };
 
   headings: DocsHeading[] = [
@@ -359,6 +379,11 @@ codeblock103: "taon prettier"
     "id": "2-supported-build-artifacts",
     "title": "2. Supported Build Artifacts",
     "level": 2
+  },
+  {
+    "id": "documentation",
+    "title": "Documentation",
+    "level": 3
   },
   {
     "id": "3-building-projects",
@@ -463,6 +488,11 @@ codeblock103: "taon prettier"
   {
     "id": "cloudflare-production-release",
     "title": "Cloudflare Production Release",
+    "level": 3
+  },
+  {
+    "id": "auto-release-and-watch-build-at-the-same-time",
+    "title": "Auto-release and watch build at the same time",
     "level": 3
   },
   {

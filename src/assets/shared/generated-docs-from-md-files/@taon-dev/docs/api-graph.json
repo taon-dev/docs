@@ -40,12 +40,6 @@
         "src/lib/i18n/lib.translation.ts#LibOverride"
       ]
     },
-    "src/lib/index._auto-generated_.ts": {
-      "id": "src/lib/index._auto-generated_.ts",
-      "imports": [],
-      "exports": [],
-      "symbolIds": []
-    },
     "src/lib/start-cli.ts": {
       "id": "src/lib/start-cli.ts",
       "imports": [
@@ -70,6 +64,12 @@
       "exports": [
         "startCli"
       ],
+      "symbolIds": []
+    },
+    "src/lib/index._auto-generated_.ts": {
+      "id": "src/lib/index._auto-generated_.ts",
+      "imports": [],
+      "exports": [],
       "symbolIds": []
     },
     "src/lib/migrations/migrations_index._auto-generated_.ts": {
@@ -298,10 +298,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.0\"",
+        "text": "\"21.0.2\"",
         "symbolIds": []
       },
-      "value": "'21.0.0'",
+      "value": "'21.0.2'",
       "taonCategory": "other"
     },
     "src/lib/i18n/lib.translation.ts#LibOverride": {
@@ -353,7 +353,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "This class is for handling global arguments. *\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\n(lower case, camel case) .. so you don't need to worry about misspelling\narguments",
+        "description": "This class is for handling global arguments. *\r\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\r\n(lower case, camel case) .. so you don't need to worry about misspelling\r\narguments",
         "tags": []
       },
       "decorators": [],
@@ -363,7 +363,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#$Global"
             ]
@@ -402,7 +402,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#__type",
               "src/lib/start-cli.ts#$Version"
@@ -445,7 +445,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "UtilsJson.getValue(\n      this.project.pathFor('package.json'),\n      'version',\n      {\n        defaultValue: '<not defined>',\n      },\n    )",
+      "value": "UtilsJson.getValue(\r\n      this.project.pathFor('package.json'),\r\n      'version',\r\n      {\r\n        defaultValue: '<not defined>',\r\n      },\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#startCli": {
@@ -688,7 +688,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "When you execute: `$ cli hello:world:from:global:arg`\n(or `$ cli helloWorldFromGlobalArg`)",
+        "description": "When you execute: `$ cli hello:world:from:global:arg`\r\n(or `$ cli helloWorldFromGlobalArg`)",
         "tags": []
       },
       "decorators": [],

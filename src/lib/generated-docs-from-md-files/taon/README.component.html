@@ -2,59 +2,150 @@
 <p style="text-align: center;"><img src="/src/assets/shared/generated-docs-from-md-files/taon/images/logo-header-bold-taon.png"></p>
 <!-- cspell: disable-next-line  -->
 <p translate="" [translate-t]="t" translate-html="">TAON  <strong>T</strong>ypescript <strong>A</strong>ngular <strong>O</strong>rm <strong>N</strong>ode )</p>
-<p translate="" [translate-t]="t">( BETA VERSION - For early testing. )</p>
-<p translate="" [translate-t]="t" translate-html=""><strong>Taon</strong> 🔥🔥🔥 is a:<br></p>
-<ol>
-<li><strong>CLI</strong> <br></li>
-<li><strong>Framework</strong><br></li>
-<li><strong>Cloud</strong><br></li>
-</ol>
+<p translate="" [translate-t]="t">( RC VERSION )</p>
+<h2 id="what-is-taon" translate="" [translate-t]="t">What is Taon?</h2>
+<p translate="" [translate-t]="t" translate-html=""><strong>Taon</strong> 🔥🔥🔥 combines three essential tools into one ecosystem:</p>
+<ul>
+<li><strong>CLI</strong> – development, automation, building, testing and releasing.</li>
+<li><strong>Framework</strong> – full-stack, isomorphic TypeScript development.</li>
+<li><strong>Cloud</strong> – application hosting, deployment and management.</li>
+</ul>
+<p translate="" [translate-t]="t">Taon provides a unified development experience for building,
+testing and deploying modern applications and libraries.</p>
+<h3 id="supported-application-and-library-types" translate="" [translate-t]="t">Supported application and library types</h3>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Supported artifacts / capabilities</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.typescriptlang.org/">TypeScript</a></td>
+<td>Isomorphic libraries, backends and frontends, CLI-s</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://angular.dev/">Angular</a></td>
+<td>Angular libraries, web applications and PWAs</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://nodejs.org/">Node.js</a></td>
+<td>Backends deployable to any server with a single command (Taon Cloud)</td>
+<td>🧪 Local proof of concept</td>
+</tr>
+<tr>
+<td><a href="https://developers.cloudflare.com/workers/">Cloudflare Workers</a></td>
+<td>Serverless backends deployable with a single command</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://www.electronjs.org/">Electron</a></td>
+<td>Cross-platform desktop applications</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://capacitorjs.com/">Capacitor</a></td>
+<td>Cross-platform mobile applications</td>
+<td>🚧 Not ready yet</td>
+</tr>
+<tr>
+<td><a href="https://code.visualstudio.com/">Visual Studio Code</a> / <a href="https://vscodium.com/">VSCodium</a></td>
+<td>Editor extensions</td>
+<td>✅ Ready</td>
+</tr>
+</tbody>
+</table>
+<h3 id="database-support" translate="" [translate-t]="t">Database support</h3>
+<p translate="" [translate-t]="t">Taon provides database integration through
+<a href="https://typeorm.io/">TypeORM</a>, supporting both server-side
+and browser-based database environments.</p>
+<table>
+<thead>
+<tr>
+<th>Database</th>
+<th>Environment</th>
+<th>Mode</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://sql.js.org/">sql.js</a></td>
+<td>Development</td>
+<td>Local backend</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://sql.js.org/">sql.js</a></td>
+<td>Development</td>
+<td>Backend in the browser (WEBSQL)</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://sql.js.org/">sql.js</a></td>
+<td>Production</td>
+<td>Dockerized backend</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://sql.js.org/">sql.js</a></td>
+<td>Production</td>
+<td>Backend in the browser (WEBSQL)</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://www.mysql.com/">MySQL</a></td>
+<td>Production</td>
+<td>Dockerized backend</td>
+<td>🚧 Not ready yet</td>
+</tr>
+<tr>
+<td><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></td>
+<td>Development</td>
+<td>Managed serverless SQL database</td>
+<td>✅ Ready</td>
+</tr>
+<tr>
+<td><a href="https://developers.cloudflare.com/d1/">Cloudflare D1</a></td>
+<td>Production</td>
+<td>Managed serverless SQL database</td>
+<td>✅ Ready</td>
+</tr>
+</tbody>
+</table>
+<h3 id="status-legend" translate="" [translate-t]="t">Status legend</h3>
+<ul>
+<li>✅ <strong>Ready</strong> – implemented and available.</li>
+<li>🧪 <strong>Proof of concept</strong> – experimental implementation available.</li>
+<li>🚧 <strong>Not ready yet</strong> – planned or under development.</li>
+</ul>
 <br>
-for building/testing/deploying modern:<br>
-<br>
-<p translate="" [translate-t]="t">+
-<a href="https://www.typescriptlang.org/">TypesScript</a> isomorphic libraries/backends/frontends ✅</p>
-<p translate="" [translate-t]="t">+
-<a href="https://angular.io/">Angular</a> libraries and PWA apps ✅</p>
-<p translate="" [translate-t]="t">+ Databases with Orm (<a href="https://typeorm.io/">TypeORM</a>) <br>
-&nbsp;- <a href="https://sql.js.org">sql.js</a><br>
-&nbsp;&nbsp;&nbsp;-&gt;  local development mode ✅<br>
-&nbsp;&nbsp;&nbsp;-&gt;  local development with backend in browser mode (WEBSQL) ✅<br>
-&nbsp;&nbsp;&nbsp;-&gt;  production dockerized mode ✅<br>
-&nbsp;&nbsp;&nbsp;-&gt;  production backend in browser mode (WEBSQL) ✅<br>
-&nbsp;- <a href="https://www.mysql.com/">mysql</a><br>
-&nbsp;&nbsp;&nbsp;-&gt; production dockerized mode (NOT READY YET) <br>
-&nbsp;- <a href="https://developers.cloudflare.com/d1/">D1</a><br>
-&nbsp;&nbsp;&nbsp;-&gt; production read sql db ✅<br></p>
-<p translate="" [translate-t]="t">+
-<a href="https://nodejs.org/en/">NodeJS</a> backends deployable on any server with on command (Taon Cloud - PROOF OF CONCEPT READY)</p>
-<p translate="" [translate-t]="t">+
-<a href="https://nodejs.org/en/">NodeJS</a> backends deployable <a href="https://developers.cloudflare.com/workers/">Cloudflare Wokers®</a> on command ✅</p>
-<p translate="" [translate-t]="t">+
-<a href="https://www.electronjs.org/">Electron</a> desktop apps ✅</p>
-<p translate="" [translate-t]="t">+
-<a href="https://capacitorjs.com/">Capacitor</a> mobile apps (NOT READY YET)</p>
-<p translate="" [translate-t]="t">+
-<a href="https://www.electronjs.org/">Visual Studio Code</a>/ <a href="https://vscodium.com/">VScodium</a> plugins ✅</p>
-<!-- \+ Documentation websites with:<br>
-- [MkDocs](https://www.mkdocs.org/) beautifull material wrapper for *.md docs files ✅<br>
-- [Storybook](https://storybook.js.org/docs/get-started/angular) ui elements documentation (NOT READY YET)<br>
-- [Compodoc](https://compodoc.app/) docs from comments (NOT READY YET) <br> -->
 <p translate="" [translate-t]="t"><strong><a href="https://taon.dev/#/docs">READ DOCUMENTATION</a></strong></p>
-<p translate="" [translate-t]="t" translate-html=""><strong>Initial requirements of taon</strong></p>
+<h2 id="initial-requirements-for-taon" translate="" [translate-t]="t">Initial requirements for Taon</h2>
+<p translate="" [translate-t]="t">Before using Taon, make sure you have the following:</p>
 <ol>
-<li>
-<p translate="" [translate-t]="t">Installed git</p>
-</li>
-<li>
-<p translate="" [translate-t]="t">Increased watchers limit (only on linux):</p>
-</li>
+<li>Git installed.</li>
+<li>Node.js installed through NVM (Node Version Manager).</li>
+<li>An increased file watcher limit (Linux only).</li>
 </ol>
+<p translate="" [translate-t]="t">Taon recommends increasing the Linux file watcher limit to
+1,048,576 (1 million) to avoid issues when working with large
+projects, monorepos, and multiple watch builds.</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock0, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock0Html"></code></pre></div>
+<p translate="" [translate-t]="t">To verify the current file watcher limit, run:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock1, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock1Html"></code></pre></div>
 <h2 id="supported-os-es" translate="" [translate-t]="t">Supported OS-es:</h2>
 <ul>
 <li>Win10, Win11 (gitbash, pwsh)</li>
@@ -80,108 +171,273 @@ for building/testing/deploying modern:<br>
 <h2 id="how-to-install-taon" translate="" [translate-t]="t">How to install taon</h2>
 <p translate="" [translate-t]="t" translate-html=""><strong>every OS (except linux Arch)</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock1, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock1Html"></code></pre></div>
-<p translate="" [translate-t]="t" translate-html=""><strong>linux Arch:</strong></p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock2, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock2Html"></code></pre></div>
-<h2 id="how-to-update-taon-s-core-container" translate="" [translate-t]="t">How to update Taon's core container</h2>
-<p translate="" [translate-t]="t">Update active core containers for your current cli version</p>
-<p translate="" [translate-t]="t" translate-html="">( for taon@<strong>21</strong> =&gt; container-<strong>21</strong> )</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>linux Arch:</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock3, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock3Html"></code></pre></div>
+<h2 id="how-to-update-taon-s-core-container" translate="" [translate-t]="t">How to update Taon's core container</h2>
+<p translate="" [translate-t]="t">Update active core containers for your current cli version</p>
+<p translate="" [translate-t]="t" translate-html="">( for taon@<strong>21</strong> =&gt; container-<strong>21</strong> )</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock4, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock4Html"></code></pre></div>
 <p><span translate="" [translate-t]="t">for other containers you have to reinstall whole taon, ex.
-</span><code>{{ context.codeblock4 }}</code><span translate="" [translate-t]="t"> and then </span><code>{{ context.codeblock5 }}</code></p>
+</span><code>{{ context.codeblock5 }}</code><span translate="" [translate-t]="t"> and then </span><code>{{ context.codeblock6 }}</code></p>
 <h2 id="how-to-uninstall-taon-from-local-machine" translate="" [translate-t]="t">How to uninstall taon from local machine</h2>
 <p translate="" [translate-t]="t" translate-html="">Taon stores a big global container (in ~/.taon) for npm packages <br>
 that are being shared across all taon projects.</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock6, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock6Html"></code></pre></div>
-<h2 id="projects-that-are-part-of-taon-dev" translate="" [translate-t]="t">Projects that are part of taon.dev:</h2>
-<p translate="" [translate-t]="t">( I am slowly moving taon projects to <a href="https://github.com/orgs/taon-dev">https://github.com/orgs/taon-dev</a>)</p>
-<ul>
-<li>taon <a href="https://github.com/darekf77/taon">https://github.com/darekf77/taon</a>
-<ul>
-<li>framework library</li>
-</ul>
-</li>
-<li>tnp <a href="https://github.com/darekf77/tnp">https://github.com/darekf77/tnp</a>
-<ul>
-<li>main cli / code structuring tool</li>
-</ul>
-</li>
-<li>taon-core <a href="https://github.com/darekf77/tnp-core">https://github.com/darekf77/tnp-core</a>
-<ul>
-<li>essential/core helpers for all projects</li>
-</ul>
-</li>
-<li>taon-helpers <a href="https://github.com/darekf77/tnp-helpers">https://github.com/darekf77/tnp-helpers</a>
-<ul>
-<li>extended core helpers</li>
-</ul>
-</li>
-<li>taon-rest <a href="https://github.com/darekf77/ng2-rest">https://github.com/darekf77/ng2-rest</a>
-<ul>
-<li>easy rest api</li>
-</ul>
-</li>
-<li>taon-json <a href="https://github.com/darekf77/json10">https://github.com/darekf77/json10</a>
-<ul>
-<li>handle JSON in better way</li>
-</ul>
-</li>
-<li>taon-logger <a href="https://github.com/darekf77/ng2-logger">https://github.com/darekf77/ng2-logger</a>
-<ul>
-<li>logging in isomorphic apps</li>
-</ul>
-</li>
-<li>taon-typeorm <a href="https://github.com/darekf77/taon-typeorm">https://github.com/darekf77/taon-typeorm</a>
-<ul>
-<li>TypeOrm fork</li>
-</ul>
-</li>
-<li>taon-type-sql <a href="https://github.com/darekf77/taon-type-sql">https://github.com/darekf77/taon-type-sql</a>
-<ul>
-<li>strongly type sql</li>
-</ul>
-</li>
-<li>taon-incremental-watcher <a href="https://github.com/darekf77/incremental-compiler">https://github.com/darekf77/incremental-compiler</a>
-<ul>
-<li>abstraction for incremental builders NodeJS based</li>
-</ul>
-</li>
-<li>taon-storage <a href="https://github.com/darekf77/taon-storage">https://github.com/darekf77/taon-storage</a>
-<ul>
-<li>ts decorators based storage solution</li>
-</ul>
-</li>
-<li>taon-walk-object <a href="https://github.com/darekf77/lodash-walk-object">https://github.com/darekf77/lodash-walk-object</a>
-<ul>
-<li>iterate over deep properties in object</li>
-</ul>
-</li>
-<li>taon-class-helpers <a href="https://github.com/darekf77/typescript-class-helpers">https://github.com/darekf77/typescript-class-helpers</a>
-<ul>
-<li>helpers for OOP class names based</li>
-</ul>
-</li>
-</ul>
-<h2 id="global-npm-dependencies-installed-with-taon" translate="" [translate-t]="t">Global npm dependencies installed with taon</h2>
-<p translate="" [translate-t]="t">Installation happens when you first time use taon</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock7, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-jsonc">{{ context.codeblock7 }}</code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock7Html"></code></pre></div>
+<h2 id="taon-ecosystem-repositories" translate="" [translate-t]="t">Taon Ecosystem Repositories</h2>
+<p translate="" [translate-t]="t">The Taon ecosystem consists of the core framework, development tools,
+utility libraries, and reusable full-stack modules.</p>
+<table>
+<thead>
+<tr>
+<th>Repository Link</th>
+<th>Purpose</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/darekf77/taon">taon</a></td>
+<td>Core isomorphic full-stack TypeScript framework</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/tnp">tnp</a></td>
+<td>Main CLI, project management, and code structuring tool</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/tnp-core">tnp-core</a></td>
+<td>Essential core utilities shared across Taon projects</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/tnp-helpers">tnp-helpers</a></td>
+<td>Extended utilities for project automation and development</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/ng2-rest">ng2-rest</a></td>
+<td>Simplified, strongly typed REST API communication</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/json10">json10</a></td>
+<td>Extended JSON serialization and manipulation</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/ng2-logger">ng2-logger</a></td>
+<td>Isomorphic logging for browser and backend environments</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/taon-typeorm">taon-typeorm</a></td>
+<td>Taon-compatible fork of TypeORM</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/taon-type-sql">taon-type-sql</a></td>
+<td>Strongly typed SQL queries in TypeScript</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/incremental-compiler">incremental-compiler</a></td>
+<td>Node.js abstraction for incremental compilation and file watching</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/taon-storage">taon-storage</a></td>
+<td>TypeScript decorator-based storage solution</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/lodash-walk-object">lodash-walk-object</a></td>
+<td>Deep object traversal and nested property manipulation</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/darekf77/typescript-class-helpers">typescript-class-helpers</a></td>
+<td>Class-based utilities for object-oriented TypeScript</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/manager">manager</a></td>
+<td>Management tools for the Taon ecosystem</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/marketing">marketing</a></td>
+<td>Marketing tools and campaign management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/analytics">analytics</a></td>
+<td>Website analytics and user activity tracking</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/seo">seo</a></td>
+<td>Search engine optimization and website metadata management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/e-commerce">e-commerce</a></td>
+<td>Product management, payments, and online commerce</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/cms">cms</a></td>
+<td>Content management system for Taon applications</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/sudo">sudo</a></td>
+<td>Privileged administration, database migrations, and application state management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/cloud">cloud</a></td>
+<td>Cloud infrastructure, application hosting, and deployment management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/session">session</a></td>
+<td>Authentication, authorization, and user session management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/emails">emails</a></td>
+<td>Email delivery and email management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/ui">ui</a></td>
+<td>Reusable UI components and shared design utilities</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/i18n">i18n</a></td>
+<td>Internationalization, localization, and translation management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/messenger">messenger</a></td>
+<td>Messaging, conversations, attachments, and notifications</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/docs">docs</a></td>
+<td>Markdown-based documentation generation and presentation</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/testbench">testbench</a></td>
+<td>Framework testing and integration experiments</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/baseline">baseline</a></td>
+<td>Baseline app/lib for --baseline project</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://github.com/taon-dev/baseline-docs">baseline-docs</a></td>
+<td>Baseline app/lib for --docs project</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="global-npm-dependencies-installed-with-taon" translate="" [translate-t]="t">Global npm dependencies installed with taon</h2>
+<p translate="" [translate-t]="t">The following global npm dependencies are automatically installed
+when you run Taon for the first time.</p>
+<p translate="" [translate-t]="t">Dependencies with a specific version are pinned to ensure
+compatibility with the Taon development environment.</p>
+<table>
+<thead>
+<tr>
+<th>Package Name</th>
+<th>Specific Version</th>
+<th>Purpose</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.npmjs.com/package/npm-run">npm-run</a></td>
+<td><code>{{ context.codeblock8 }}</code></td>
+<td>Alternative to npx that runs locally installed npm binaries without automatically downloading missing packages</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/rimraf">rimraf</a></td>
+<td><code>{{ context.codeblock9 }}</code></td>
+<td>Cross-platform recursive file and directory removal</td>
+<td>@deprecarted - I am removing this from global deps soon</td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/mkdirp">mkdirp</a></td>
+<td>—</td>
+<td>Recursive directory creation</td>
+<td>@deprecated - I am removing this from global deps soon</td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/yarn">yarn</a></td>
+<td>—</td>
+<td>Package and dependency management</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/taon-http-server">taon-http-server</a></td>
+<td>—</td>
+<td>HTTP/HTTPS development server with base href support</td>
+<td>this thing have additional --basename param</td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/prettier">prettier</a></td>
+<td>—</td>
+<td>Consistent, automated source code formatting</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/fkill-cli">fkill-cli</a></td>
+<td>—</td>
+<td>Cross-platform process termination</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/ts-node">ts-node</a></td>
+<td>—</td>
+<td>Direct execution of TypeScript files in Node.js</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/taon-vsce">taon-vsce</a></td>
+<td>—</td>
+<td>Fork of VSCE without the original npm dependency restrictions</td>
+<td></td>
+</tr>
+<tr>
+<td><a href="https://www.npmjs.com/package/webpack-bundle-analyzer">webpack-bundle-analyzer</a></td>
+<td>—</td>
+<td>Interactive visualization and analysis of application bundle sizes</td>
+<td></td>
+</tr>
+</tbody>
+</table>
 </article>

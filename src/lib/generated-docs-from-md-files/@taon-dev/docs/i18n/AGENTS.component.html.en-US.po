@@ -16,26 +16,26 @@ msgstr ""
 msgid "Core rules"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:18
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:22
 msgid "References"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:28
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:32
 msgid "Existing code and verification"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:29
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:33
 msgid "Before creating an abstraction, search"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:29
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:33
 msgid "for an equivalent implementation.\nFor Taon CLI workflows, see the\n<a href=\"https://github.com/darekf77/tnp/blob/master/docs/COMMANDS.md\">CLI command guide</a>."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:32
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:36
 msgid "The project's tests and the Taon Testbench are useful for runtime-specific examples; do not assume that Node.js, WebSQL, and Cloudflare Worker support are interchangeable."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:35
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:39
 msgid "After code changes, run the smallest relevant test or build available in the project. Do not claim a command or runtime behavior is verified unless it was checked against source or a working example."
 msgstr ""

@@ -182,66 +182,102 @@ msgstr ""
 msgid "Do <strong>not</strong>:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:111
-msgid "Your responsibility normally ends after making the requested production source-code changes inside the appropriate"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:109
+msgid "Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:111
-msgid "directories."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:113
 msgid "Configuration and Dependencies"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:114
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:112
 msgid "Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:115
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:113
 msgid "In particular, never modify:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:116
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:114
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:121
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:119
 msgid "Do not:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:129
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:127
 msgid "If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:131
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:129
 msgid "Task Boundaries"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:132
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:130
 msgid "Implement the requested task and avoid unrelated cleanup."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:133
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:131
 msgid "Do not perform additional:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:144
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:141
 msgid "Existing code in sibling Taon projects may be inspected and reused as a reference when useful."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:146
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:143
 msgid "Highest-Priority Working Rule"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:147
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:144
 msgid "Unless the user explicitly overrides these rules in the <strong>current prompt</strong>:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:151
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:148
 msgid "You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:152
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:149
 msgid "<strong>Read broadly when necessary. Modify narrowly.</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:150
+msgid "Taon CLI Permissions"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:151
+msgid "AI agents are encouraged to use the Taon CLI as their primary development tool."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:152
+msgid "Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:153
+msgid "Allowed operations include:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:172
+msgid "Common commands include:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:183
+msgid "This list is not exhaustive. Consult the official documentation at <a href=\"https://taon.dev\">https://taon.dev</a> for available commands and their intended usage."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:184
+msgid "Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:185
+msgid "Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:186
+msgid "Explicit user authorization is still required for:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:196
+msgid "Do not assume that every documented Taon command is safe merely because it is available through the CLI."
 msgstr ""

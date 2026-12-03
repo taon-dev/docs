@@ -62,6 +62,24 @@
         "src/lib/i18n/lib.translation.ts#LibOverride"
       ]
     },
+    "src/lib/migrations/migrations_index._auto-generated_.ts": {
+      "id": "src/lib/migrations/migrations_index._auto-generated_.ts",
+      "imports": [],
+      "exports": [
+        "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+      ],
+      "symbolIds": [
+        "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+      ]
+    },
+    "src/lib/migrations/index.ts": {
+      "id": "src/lib/migrations/index.ts",
+      "imports": [],
+      "exports": [
+        "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+      ],
+      "symbolIds": []
+    },
     "src/lib/my-organization-proj.ts": {
       "id": "src/lib/my-organization-proj.ts",
       "imports": [
@@ -107,24 +125,6 @@
         "TAON_CLOUDFLARE_WORKERS_URLS",
         "myOrgProj",
         "startCli"
-      ],
-      "symbolIds": []
-    },
-    "src/lib/migrations/migrations_index._auto-generated_.ts": {
-      "id": "src/lib/migrations/migrations_index._auto-generated_.ts",
-      "imports": [],
-      "exports": [
-        "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
-      ],
-      "symbolIds": [
-        "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
-      ]
-    },
-    "src/lib/migrations/index.ts": {
-      "id": "src/lib/migrations/index.ts",
-      "imports": [],
-      "exports": [
-        "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
       ],
       "symbolIds": []
     },
@@ -522,6 +522,43 @@
       },
       "taonCategory": "other"
     },
+    "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context": {
+      "id": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
+      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
+      "kind": "variable",
+      "fileId": "src/lib/migrations/migrations_index._auto-generated_.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/migrations/migrations_index._auto-generated_.ts",
+          "line": 4,
+          "column": 14
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/migrations/migrations_index._auto-generated_.ts",
+        "src/lib/migrations/index.ts",
+        "src/lib/index.ts"
+      ],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "{}",
+        "symbolIds": [
+          "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+        ]
+      },
+      "value": "{}",
+      "taonCategory": "other"
+    },
     "src/lib/my-organization-proj.ts#t": {
       "id": "src/lib/my-organization-proj.ts#t",
       "name": "t",
@@ -610,7 +647,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "This class is for handling global arguments. *\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\n(lower case, camel case) .. so you don't need to worry about misspelling\narguments",
+        "description": "This class is for handling global arguments. *\r\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\r\n(lower case, camel case) .. so you don't need to worry about misspelling\r\narguments",
         "tags": []
       },
       "decorators": [],
@@ -620,7 +657,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#$Global"
             ]
@@ -659,7 +696,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"c:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#__type",
               "src/lib/start-cli.ts#$Version"
@@ -702,7 +739,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "UtilsJson.getValue(\n      this.project.pathFor('package.json'),\n      'version',\n      {\n        defaultValue: '<not defined>',\n      },\n    )",
+      "value": "UtilsJson.getValue(\r\n      this.project.pathFor('package.json'),\r\n      'version',\r\n      {\r\n        defaultValue: '<not defined>',\r\n      },\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#startCli": {
@@ -792,43 +829,6 @@
           "typeParameters": []
         }
       ],
-      "taonCategory": "other"
-    },
-    "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context": {
-      "id": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
-      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
-      "kind": "variable",
-      "fileId": "src/lib/migrations/migrations_index._auto-generated_.ts",
-      "locations": [
-        {
-          "fileId": "src/lib/migrations/migrations_index._auto-generated_.ts",
-          "line": 4,
-          "column": 14
-        }
-      ],
-      "exported": true,
-      "exportPaths": [
-        "src/lib/migrations/migrations_index._auto-generated_.ts",
-        "src/lib/migrations/index.ts",
-        "src/lib/index.ts"
-      ],
-      "docs": {
-        "description": "",
-        "tags": []
-      },
-      "decorators": [],
-      "modifiers": [],
-      "typeParameters": [],
-      "heritage": [],
-      "members": [],
-      "signatures": [],
-      "type": {
-        "text": "{}",
-        "symbolIds": [
-          "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
-        ]
-      },
-      "value": "{}",
       "taonCategory": "other"
     }
   },
@@ -932,7 +932,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "When you execute: `$ cli hello:world:from:global:arg`\n(or `$ cli helloWorldFromGlobalArg`)",
+        "description": "When you execute: `$ cli hello:world:from:global:arg`\r\n(or `$ cli helloWorldFromGlobalArg`)",
         "tags": []
       },
       "decorators": [],
@@ -1097,6 +1097,16 @@
       "symbolId": "src/lib/i18n/lib.translation.ts#LibOverride"
     },
     {
+      "moduleId": "src/lib/migrations/migrations_index._auto-generated_.ts",
+      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
+      "symbolId": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+    },
+    {
+      "moduleId": "src/lib/migrations/index.ts",
+      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
+      "symbolId": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
+    },
+    {
       "moduleId": "src/lib/my-organization-proj.ts",
       "name": "myOrgProj",
       "symbolId": "src/lib/my-organization-proj.ts#myOrgProj"
@@ -1155,16 +1165,6 @@
       "moduleId": "src/lib/index._auto-generated_.ts",
       "name": "startCli",
       "symbolId": "src/lib/start-cli.ts#startCli"
-    },
-    {
-      "moduleId": "src/lib/migrations/migrations_index._auto-generated_.ts",
-      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
-      "symbolId": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
-    },
-    {
-      "moduleId": "src/lib/migrations/index.ts",
-      "name": "MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context",
-      "symbolId": "src/lib/migrations/migrations_index._auto-generated_.ts#MIGRATIONS_CLASSES_FOR_IsomorphicLibV21Context"
     },
     {
       "moduleId": "src/lib/index.ts",

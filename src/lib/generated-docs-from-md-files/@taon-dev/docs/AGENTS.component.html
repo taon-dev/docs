@@ -4,8 +4,13 @@ verify framework behavior against the implementation when a guide does not
 cover it.</p>
 <h2 id="core-rules" translate="" [translate-t]="t">Core rules</h2>
 <ul>
-<li>Before starting work on a project, run <code>{{ context.codeblock0 }}</code> in its root directory to
-get the latest updates to its <code>{{ context.codeblock1 }}</code> folder</li>
+<li>Run <code>{{ context.codeblock0 }}</code> in the root directory of each affected standalone
+Taon project before making source-code changes.</li>
+<li>Run it only once per project during the current task.</li>
+<li>Do not repeat initialization unless required to resolve a build,
+configuration, or project initialization issue.</li>
+<li>After initialization, read the updated <code>{{ context.codeblock1 }}</code> instructions before
+proceeding with implementation.</li>
 <li>Do not install dependencies with <code>{{ context.codeblock2 }}</code> or <code>{{ context.codeblock3 }}</code>; use the
 Taon project workflow.</li>
 <li>Make application changes in <code>{{ context.codeblock4 }}</code>, preserve Taon patterns and generated
@@ -13,7 +18,6 @@ files, and do not reformat unrelated code.</li>
 <li>Reuse existing classes and helpers. Do not replace Taon conventions with
 conventional Angular, Express, or TypeORM patterns without checking the
 project guidance first.</li>
-<li>Keep code changes surgical. Do not modify sibling projects.</li>
 </ul>
 <h2 id="references" translate="" [translate-t]="t">References</h2>
 <ul>

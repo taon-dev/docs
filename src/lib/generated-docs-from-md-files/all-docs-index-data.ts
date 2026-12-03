@@ -1090,7 +1090,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "project-and-artifact-management",
     "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands except taon init run project initialization commands except taon init Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
+    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes.",
     "api": false
   },
   {
@@ -1104,7 +1104,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "task-boundaries",
     "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
+    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
     "api": false
   },
   {
@@ -1115,10 +1115,17 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "taon-cli-permissions",
+    "headingTitle": "Taon CLI Permissions",
+    "text": "Taon CLI Permissions AI agents are encouraged to use the Taon CLI as their primary development tool. Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task. Allowed operations include: Project initialization Local application builds Library builds Local development servers Unit tests Angular integration and component tests Code formatting Linting Project and library linking Translation extraction and updating .po files. Translating new and modified user-visible text into all languages supported by the affected project. Updating existing translations when the original text changes. Documentation generation Regeneration of framework-managed files Non-destructive diagnostics Common commands include: taon init taon build taon test taon spec taon prettier taon link taon lang:extract taon docs This list is not exhaustive. Consult the official documentation at https://taon.dev for available commands and their intended usage. Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions. Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation. Explicit user authorization is still required for: Publishing packages Releasing applications or libraries Production deployments Destructive database operations Installing or updating dependencies Encrypting or decrypting environment secrets Destructive Git operations Do not assume that every documented Taon command is safe merely because it is available through the CLI.",
+    "api": false
+  },
+  {
     "filePath": "@taon-dev/docs/.ai/rules/npm-yarn-packages.md",
     "headingId": "npm-yarn-install-packages",
     "headingTitle": "npm yarn install/packages",
-    "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change package.json or any files except from /src folder don't change node_modules",
+    "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change node_modules",
     "api": false
   },
   {
@@ -1181,7 +1188,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "core-rules",
     "headingTitle": "Core rules",
-    "text": "Core rules Before starting work on a project, run taon init in its root directory to get the latest updates to its .ai folder Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
+    "text": "Core rules Run taon init in the root directory of each affected standalone Taon project before making source-code changes. Run it only once per project during the current task. Do not repeat initialization unless required to resolve a build, configuration, or project initialization issue. After initialization, read the updated .ai instructions before proceeding with implementation. Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first.",
     "api": false
   },
   {
@@ -1196,13 +1203,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "existing-code-and-verification",
     "headingTitle": "Existing code and verification",
     "text": "Existing code and verification Before creating an abstraction, search /src for an equivalent implementation. For Taon CLI workflows, see the CLI command guide. The project's tests and the Taon Testbench are useful for runtime-specific examples; do not assume that Node.js, WebSQL, and Cloudflare Worker support are interchangeable. After code changes, run the smallest relevant test or build available in the project. Do not claim a command or runtime behavior is verified unless it was checked against source or a working example.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/README.md",
-    "headingId": "docs",
-    "headingTitle": "docs",
-    "text": "docs Hello from Standalone Project",
     "api": false
   },
   {
@@ -1258,7 +1258,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "2-supported-build-artifacts",
     "headingTitle": "2. Supported Build Artifacts",
-    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts Documentation (MkDocs, Storybook, Compodoc) Markdown and Storybook files Documentation sources include files matching **/*.md and **/*.story.ts. A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/CLI.md",
+    "headingId": "documentation",
+    "headingTitle": "Documentation",
+    "text": "Documentation Taon does not have a dedicated release artifact for documentation. However, with taon new my-docs --docs, you can use the baseline documentation template to create your own modern, interactive documentation for isomorphic applications and libraries. MkDocs-style documentation — generated from Markdown (.md) files using taon docs. Compodoc-like API documentation — automatically generated using taon docs. Storybook-like component playground (WORK IN PROGRESS) — will use native Angular *.demo.ts files instead of Storybook's *.stories.ts files, with interactive component previews and copy-ready source code.",
     "api": false
   },
   {
@@ -1307,7 +1314,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "4-running-applications",
     "headingTitle": "4. Running Applications",
-    "text": "4. Running Applications Taon provides commands for running applications in different development environments. The interactive application menu is available through: taon app",
+    "text": "4. Running Applications Taon provides commands for running applications in different development environments. The interactive application menu is available through: taon app Usually, you should have two terminals open (using a split terminal is a good idea). Run taon bw in one terminal and, for example, taon an in the other.",
     "api": false
   },
   {
@@ -1406,6 +1413,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "cloudflare-production-release",
     "headingTitle": "Cloudflare Production Release",
     "text": "Cloudflare Production Release For projects configured for Cloudflare deployment: taon ar cloudflare:prod Taon executes the corresponding configured release task.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/CLI.md",
+    "headingId": "auto-release-and-watch-build-at-the-same-time",
+    "headingTitle": "Auto-release and watch build at the same time",
+    "text": "Auto-release and watch build at the same time Normally, starting a release stops your watch build and creates Git tags, release commits, etc. This is useful in CI environments, but not ideal when you simply want to quickly deploy a new version of your application to a server or Cloudflare Workers. For example, use the following command: taon proxy ar cloudflare:prod Or its shorter alias: taon p ar cloudflare:prod This runs the release process inside a temporary project created from your current project. This way, you can deploy your application without interrupting your watch build or modifying your original project's Git history with release commits and tags.",
     "api": false
   },
   {
@@ -1574,6 +1588,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "smart-conventional-commits-branching",
     "headingTitle": "Smart Conventional Commits Branching",
     "text": "Smart Conventional Commits Branching Checkout branch + add changes + commit message + push branch Create special branches (with metadata inside name) that can be use later with command taon push to \"re-push\" changes and use matadata from branch name as commit message. fix Quick commit and push bugfix taon pfix JIRA-379089 JIRA-380320 proper counter message [my-lib] <=> git checkout -b bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message + git add + git commit -m \"fix(my-lib): proper counter message JIRA-379089 JIRA-380320\" + git push origin bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message taon pfix <=> taon pushfix <=> taon push:fix feature Quick commit and push feature taon pf JIRA-379089 JIRA-380320 admin notification [my-lib] <>=> git checkout -b feature/JIRA-379089-JIRA-380320--my-lib--admin-notification + git add + git commit -m \"feat(my-lib): admin notification JIRA-379089 JIRA-380320\" + git push origin feature/JIRA-379089-JIRA-380320--my-lib--admin-notification taon pf <=> taon pushfeature <=> taon push:feature chore Quick commit and push chore taon pc JIRA-379089 update deps <=> git checkout -b chore/JIRA-379089-update-deps + git add + git commit -m \"chore: update deps JIRA-379089\" + git push origin chore/JIRA-379089-update-deps taon pc <=> taon chore <=> taon pchore docs Quick commit and push docs update taon pd explained installation <=> git checkout -b docs/explained-installation + git add + git commit -m \"docs:explained installation\" + git push origin docs/explained-installation taon pd <=> taon pdocs test Quick commit and push tests update taon ptest admin permission new use case <=> git checkout -b test/admin-permission-new-use-case + git add + git commit -m \"test: admin permission new use case\" + git push origin test/admin-permission-new-use-case taon push:test <=> taon ptest <=> taon ptests styl Quick commit and push style update (formatting, linting etc.) taon pstyle proper project methods <=> git checkout -b style/proper-project-methods + git add + git commit -m \"style: proper project methods\" + git push origin style/proper-project-methods taon pstyl <=> taon pstyle refactor Quick commit and push code refactor taon pref new permission module <=> git checkout -b refactor/new-permission-module + git add + git commit -m \"refactor: new permission module\" + git push origin refactor/new-permission-module taon pref <=> taon prefactor release Quick commit and push release commit taon prelease <=> git checkout -b release/version-v1-2-3 + git add + git commit -m \"release: version v1.2.3\" + git push origin release/version-1-2-3 taon prel <=> taon prelase",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/README.md",
+    "headingId": "docs",
+    "headingTitle": "docs",
+    "text": "docs Hello from Standalone Project",
     "api": false
   },
   {
@@ -1766,13 +1787,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "@taon-dev/session/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
-    "api": false
-  },
-  {
     "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
     "headingId": "session-account-linking-and-backoffice",
     "headingTitle": "Session account linking and backoffice",
@@ -1805,6 +1819,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "backoffice",
     "headingTitle": "Backoffice",
     "text": "Backoffice The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed. The entity changes include nullable Session identity/provider columns, a larger user-agent column, and a unique provider/provider-user-ID identity index. Apply these through the application's normal Taon schema management before deployment. Existing duplicate provider identities must be resolved before applying the unique index. Older sessions are not backfilled with request metadata that is no longer available.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
     "api": false
   },
   {
@@ -2669,13 +2690,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "isomorphic-lib-v21/.ai/examples/my-entity.worker.README.md",
-    "headingId": "taon-worker-microservice",
-    "headingTitle": "Taon Worker/Microservice",
-    "text": "Taon Worker/Microservice How to start worker/service // your app app/cli function async startWorker() { const worker = new MyEntityWorker( 'unique-for-the-whole-os-id-for-service', 'command for starting this service. ex: my-entity-cli startWorker' ); const ctrl = await worker.cliStartProcedure(); // by default started as child_process // }",
-    "api": false
-  },
-  {
     "filePath": "isomorphic-lib-v21/.ai/rules/angular.md",
     "headingId": "angular-syntax-and-state",
     "headingTitle": "Angular Syntax and State",
@@ -2966,7 +2980,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "project-and-artifact-management",
     "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies run project setup commands except taon init run project initialization commands except taon init Your responsibility normally ends after making the requested production source-code changes inside the appropriate /src directories.",
+    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes.",
     "api": false
   },
   {
@@ -2980,7 +2994,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "task-boundaries",
     "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task project maintenance dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
+    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
     "api": false
   },
   {
@@ -2991,10 +3005,17 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "taon-cli-permissions",
+    "headingTitle": "Taon CLI Permissions",
+    "text": "Taon CLI Permissions AI agents are encouraged to use the Taon CLI as their primary development tool. Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task. Allowed operations include: Project initialization Local application builds Library builds Local development servers Unit tests Angular integration and component tests Code formatting Linting Project and library linking Translation extraction and updating .po files. Translating new and modified user-visible text into all languages supported by the affected project. Updating existing translations when the original text changes. Documentation generation Regeneration of framework-managed files Non-destructive diagnostics Common commands include: taon init taon build taon test taon spec taon prettier taon link taon lang:extract taon docs This list is not exhaustive. Consult the official documentation at https://taon.dev for available commands and their intended usage. Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions. Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation. Explicit user authorization is still required for: Publishing packages Releasing applications or libraries Production deployments Destructive database operations Installing or updating dependencies Encrypting or decrypting environment secrets Destructive Git operations Do not assume that every documented Taon command is safe merely because it is available through the CLI.",
+    "api": false
+  },
+  {
     "filePath": "isomorphic-lib-v21/.ai/rules/npm-yarn-packages.md",
     "headingId": "npm-yarn-install-packages",
     "headingTitle": "npm yarn install/packages",
-    "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change package.json or any files except from /src folder don't change node_modules",
+    "text": "npm yarn install/packages do NOT install ANYTHING from package.json do NOT install new npm/yarn packages do not use npm install or yarn add don't change node_modules",
     "api": false
   },
   {
@@ -3044,48 +3065,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "typescript-rules",
     "headingTitle": "TypeScript rules",
     "text": "TypeScript rules Never use any unless absolutely necessary. Prefer const. Prefer assigned tp const arrow function over standard function() with function keyword . Prefer early returns. Do not create interfaces that are used only once. Do not add comments explaining obvious code. Preserve existing //#region structure.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/AGENTS.md",
-    "headingId": "taon-project-instructions",
-    "headingTitle": "Taon project instructions",
-    "text": "Taon project instructions This project uses Taon. Read the applicable reference before changing code, and verify framework behavior against the implementation when a guide does not cover it.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/AGENTS.md",
-    "headingId": "core-rules",
-    "headingTitle": "Core rules",
-    "text": "Core rules Before starting work on a project, run taon init in its root directory to get the latest updates to its .ai folder Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first. Keep code changes surgical. Do not modify sibling projects.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/AGENTS.md",
-    "headingId": "references",
-    "headingTitle": "References",
-    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/AGENTS.md",
-    "headingId": "existing-code-and-verification",
-    "headingTitle": "Existing code and verification",
-    "text": "Existing code and verification Before creating an abstraction, search /src for an equivalent implementation. For Taon CLI workflows, see the CLI command guide. The project's tests and the Taon Testbench are useful for runtime-specific examples; do not assume that Node.js, WebSQL, and Cloudflare Worker support are interchangeable. After code changes, run the smallest relevant test or build available in the project. Do not claim a command or runtime behavior is verified unless it was checked against source or a working example.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/README.md",
-    "headingId": "isomorphic-lib-v2",
-    "headingTitle": "isomorphic-lib v2",
-    "text": "isomorphic-lib v2",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO",
     "api": false
   },
   {
@@ -3491,7 +3470,42 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "taon/README.md",
     "headingId": "taon-framework-cli-cloud",
     "headingTitle": "Taon Framework/CLI/Cloud",
-    "text": "Taon Framework/CLI/Cloud TAON Typescript Angular Orm Node ) ( BETA VERSION - For early testing. ) Taon 🔥🔥🔥 is a: CLI Framework Cloud + TypesScript isomorphic libraries/backends/frontends ✅ + Angular libraries and PWA apps ✅ + Databases with Orm (TypeORM) - sql.js -> local development mode ✅ -> local development with backend in browser mode (WEBSQL) ✅ -> production dockerized mode ✅ -> production backend in browser mode (WEBSQL) ✅ - mysql -> production dockerized mode (NOT READY YET) - D1 -> production read sql db ✅ + NodeJS backends deployable on any server with on command (Taon Cloud - PROOF OF CONCEPT READY) + NodeJS backends deployable Cloudflare Wokers® on command ✅ + Electron desktop apps ✅ + Capacitor mobile apps (NOT READY YET) + Visual Studio Code/ VScodium plugins ✅ READ DOCUMENTATION Initial requirements of taon Installed git Increased watchers limit (only on linux): echo fs.inotify.max_user_watches=524288 | sudo tee -a /etc/sysctl.conf && sudo sysctl -p",
+    "text": "Taon Framework/CLI/Cloud TAON Typescript Angular Orm Node ) ( RC VERSION )",
+    "api": false
+  },
+  {
+    "filePath": "taon/README.md",
+    "headingId": "what-is-taon",
+    "headingTitle": "What is Taon?",
+    "text": "What is Taon? Taon 🔥🔥🔥 combines three essential tools into one ecosystem: CLI – development, automation, building, testing and releasing. Framework – full-stack, isomorphic TypeScript development. Cloud – application hosting, deployment and management. Taon provides a unified development experience for building, testing and deploying modern applications and libraries.",
+    "api": false
+  },
+  {
+    "filePath": "taon/README.md",
+    "headingId": "supported-application-and-library-types",
+    "headingTitle": "Supported application and library types",
+    "text": "Supported application and library types Technology Supported artifacts / capabilities Status TypeScript Isomorphic libraries, backends and frontends, CLI-s ✅ Ready Angular Angular libraries, web applications and PWAs ✅ Ready Node.js Backends deployable to any server with a single command (Taon Cloud) 🧪 Local proof of concept Cloudflare Workers Serverless backends deployable with a single command ✅ Ready Electron Cross-platform desktop applications ✅ Ready Capacitor Cross-platform mobile applications 🚧 Not ready yet Visual Studio Code / VSCodium Editor extensions ✅ Ready",
+    "api": false
+  },
+  {
+    "filePath": "taon/README.md",
+    "headingId": "database-support",
+    "headingTitle": "Database support",
+    "text": "Database support Taon provides database integration through TypeORM, supporting both server-side and browser-based database environments. Database Environment Mode Status sql.js Development Local backend ✅ Ready sql.js Development Backend in the browser (WEBSQL) ✅ Ready sql.js Production Dockerized backend ✅ Ready sql.js Production Backend in the browser (WEBSQL) ✅ Ready MySQL Production Dockerized backend 🚧 Not ready yet Cloudflare D1 Development Managed serverless SQL database ✅ Ready Cloudflare D1 Production Managed serverless SQL database ✅ Ready",
+    "api": false
+  },
+  {
+    "filePath": "taon/README.md",
+    "headingId": "status-legend",
+    "headingTitle": "Status legend",
+    "text": "Status legend ✅ Ready – implemented and available. 🧪 Proof of concept – experimental implementation available. 🚧 Not ready yet – planned or under development. READ DOCUMENTATION",
+    "api": false
+  },
+  {
+    "filePath": "taon/README.md",
+    "headingId": "initial-requirements-for-taon",
+    "headingTitle": "Initial requirements for Taon",
+    "text": "Initial requirements for Taon Before using Taon, make sure you have the following: Git installed. Node.js installed through NVM (Node Version Manager). An increased file watcher limit (Linux only). Taon recommends increasing the Linux file watcher limit to 1,048,576 (1 million) to avoid issues when working with large projects, monorepos, and multiple watch builds. echo fs.inotify.max_user_watches=1048576 | sudo tee /etc/sysctl.d/99-taon.conf sudo sysctl --system To verify the current file watcher limit, run: sysctl fs.inotify.max_user_watches",
     "api": false
   },
   {
@@ -3538,16 +3552,16 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "taon/README.md",
-    "headingId": "projects-that-are-part-of-taon-dev",
-    "headingTitle": "Projects that are part of taon.dev:",
-    "text": "Projects that are part of taon.dev: ( I am slowly moving taon projects to https://github.com/orgs/taon-dev) taon https://github.com/darekf77/taon framework library tnp https://github.com/darekf77/tnp main cli / code structuring tool taon-core https://github.com/darekf77/tnp-core essential/core helpers for all projects taon-helpers https://github.com/darekf77/tnp-helpers extended core helpers taon-rest https://github.com/darekf77/ng2-rest easy rest api taon-json https://github.com/darekf77/json10 handle JSON in better way taon-logger https://github.com/darekf77/ng2-logger logging in isomorphic apps taon-typeorm https://github.com/darekf77/taon-typeorm TypeOrm fork taon-type-sql https://github.com/darekf77/taon-type-sql strongly type sql taon-incremental-watcher https://github.com/darekf77/incremental-compiler abstraction for incremental builders NodeJS based taon-storage https://github.com/darekf77/taon-storage ts decorators based storage solution taon-walk-object https://github.com/darekf77/lodash-walk-object iterate over deep properties in object taon-class-helpers https://github.com/darekf77/typescript-class-helpers helpers for OOP class names based",
+    "headingId": "taon-ecosystem-repositories",
+    "headingTitle": "Taon Ecosystem Repositories",
+    "text": "Taon Ecosystem Repositories The Taon ecosystem consists of the core framework, development tools, utility libraries, and reusable full-stack modules. Repository Link Purpose Notes taon Core isomorphic full-stack TypeScript framework tnp Main CLI, project management, and code structuring tool tnp-core Essential core utilities shared across Taon projects tnp-helpers Extended utilities for project automation and development ng2-rest Simplified, strongly typed REST API communication json10 Extended JSON serialization and manipulation ng2-logger Isomorphic logging for browser and backend environments taon-typeorm Taon-compatible fork of TypeORM taon-type-sql Strongly typed SQL queries in TypeScript incremental-compiler Node.js abstraction for incremental compilation and file watching taon-storage TypeScript decorator-based storage solution lodash-walk-object Deep object traversal and nested property manipulation typescript-class-helpers Class-based utilities for object-oriented TypeScript manager Management tools for the Taon ecosystem marketing Marketing tools and campaign management analytics Website analytics and user activity tracking seo Search engine optimization and website metadata management e-commerce Product management, payments, and online commerce cms Content management system for Taon applications sudo Privileged administration, database migrations, and application state management cloud Cloud infrastructure, application hosting, and deployment management session Authentication, authorization, and user session management emails Email delivery and email management ui Reusable UI components and shared design utilities i18n Internationalization, localization, and translation management messenger Messaging, conversations, attachments, and notifications docs Markdown-based documentation generation and presentation testbench Framework testing and integration experiments baseline Baseline app/lib for --baseline project baseline-docs Baseline app/lib for --docs project",
     "api": false
   },
   {
     "filePath": "taon/README.md",
     "headingId": "global-npm-dependencies-installed-with-taon",
     "headingTitle": "Global npm dependencies installed with taon",
-    "text": "Global npm dependencies installed with taon Installation happens when you first time use taon [ // alternative to npx ( it wil not download package from npm if is not installed ) { name: 'npm-run', version: '4.1.2' }, //handy for removing files { name: 'rimraf', version: '3.0.2' }, //handy for recreating catalogs { name: 'mkdirp' }, // package manager { name: 'yarn' }, // https server with --base-href { name: 'taon-http-server' }, // code formatter { name: 'prettier' }, // process killer { name: 'fkill', installName: 'fkill-cli' }, // for unit tests runner { name: 'mocha' }, // for unit tests runner { name: 'jest' }, // run ts like js { name: 'ts-node' }, // fork of vsce package without npm dependencies restrictions { name: 'taon-vsce' }, // analyze you final bundle { name: 'webpack-bundle-analyzer' } ]",
+    "text": "Global npm dependencies installed with taon The following global npm dependencies are automatically installed when you run Taon for the first time. Dependencies with a specific version are pinned to ensure compatibility with the Taon development environment. Package Name Specific Version Purpose Notes npm-run 4.1.2 Alternative to npx that runs locally installed npm binaries without automatically downloading missing packages rimraf 3.0.2 Cross-platform recursive file and directory removal @deprecarted - I am removing this from global deps soon mkdirp — Recursive directory creation @deprecated - I am removing this from global deps soon yarn — Package and dependency management taon-http-server — HTTP/HTTPS development server with base href support this thing have additional --basename param prettier — Consistent, automated source code formatting fkill-cli — Cross-platform process termination ts-node — Direct execution of TypeScript files in Node.js taon-vsce — Fork of VSCE without the original npm dependency restrictions webpack-bundle-analyzer — Interactive visualization and analysis of application bundle sizes",
     "api": false
   },
   {
@@ -3751,27 +3765,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "important-avoid-conflicting-extensions",
     "headingTitle": "Important: Avoid Conflicting Extensions",
     "text": "Important: Avoid Conflicting Extensions Do not use taon-dev.taon and taon-dev.tnp simultaneously. When developing Taon itself, use the taon-dev.tnp extension instead of taon-dev.taon to avoid potential conflicts.",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "tnp-cli-part-of-taon-framework",
-    "headingTitle": "tnp -> CLI part of taon framework",
-    "text": "tnp -> CLI part of taon framework",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "purpose-of-this-project",
-    "headingTitle": "Purpose of this project",
-    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
-    "api": false
-  },
-  {
-    "filePath": "tnp/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO",
     "api": false
   },
   {
@@ -4317,7 +4310,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "2-supported-build-artifacts",
     "headingTitle": "2. Supported Build Artifacts",
-    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts Documentation (MkDocs, Storybook, Compodoc) Markdown and Storybook files Documentation sources include files matching **/*.md and **/*.story.ts. A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/COMMANDS.md",
+    "headingId": "documentation",
+    "headingTitle": "Documentation",
+    "text": "Documentation Taon does not have a dedicated release artifact for documentation. However, with taon new my-docs --docs, you can use the baseline documentation template to create your own modern, interactive documentation for isomorphic applications and libraries. MkDocs-style documentation — generated from Markdown (.md) files using taon docs. Compodoc-like API documentation — automatically generated using taon docs. Storybook-like component playground (WORK IN PROGRESS) — will use native Angular *.demo.ts files instead of Storybook's *.stories.ts files, with interactive component previews and copy-ready source code.",
     "api": false
   },
   {
@@ -4366,7 +4366,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "4-running-applications",
     "headingTitle": "4. Running Applications",
-    "text": "4. Running Applications Taon provides commands for running applications in different development environments. The interactive application menu is available through: taon app",
+    "text": "4. Running Applications Taon provides commands for running applications in different development environments. The interactive application menu is available through: taon app Usually, you should have two terminals open (using a split terminal is a good idea). Run taon bw in one terminal and, for example, taon an in the other.",
     "api": false
   },
   {
@@ -4465,6 +4465,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "cloudflare-production-release",
     "headingTitle": "Cloudflare Production Release",
     "text": "Cloudflare Production Release For projects configured for Cloudflare deployment: taon ar cloudflare:prod Taon executes the corresponding configured release task.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/COMMANDS.md",
+    "headingId": "auto-release-and-watch-build-at-the-same-time",
+    "headingTitle": "Auto-release and watch build at the same time",
+    "text": "Auto-release and watch build at the same time Normally, starting a release stops your watch build and creates Git tags, release commits, etc. This is useful in CI environments, but not ideal when you simply want to quickly deploy a new version of your application to a server or Cloudflare Workers. For example, use the following command: taon proxy ar cloudflare:prod Or its shorter alias: taon p ar cloudflare:prod This runs the release process inside a temporary project created from your current project. This way, you can deploy your application without interrupting your watch build or modifying your original project's Git history with release commits and tags.",
     "api": false
   },
   {
@@ -4804,6 +4811,20 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "tnp/README.md",
+    "headingId": "tnp-cli-part-of-taon-framework",
+    "headingTitle": "tnp -> CLI part of taon framework",
+    "text": "tnp -> CLI part of taon framework",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "purpose-of-this-project",
+    "headingTitle": "Purpose of this project",
+    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
+    "api": false
+  },
+  {
     "filePath": "tnp/src/lib/project/abstract/artifacts/npm-lib-and-cli-tool/tools/build-isomorphic-lib/build-isomorphic-lib.md",
     "headingId": "build-isomorphi-lib",
     "headingTitle": "Build isomorphi lib:",
@@ -4836,6 +4857,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "taon-worker-microservice",
     "headingTitle": "Taon Worker/Microservice",
     "text": "Taon Worker/Microservice How to start worker/service // your app app/cli function async startWorker() { const worker = new DevModeWorker( 'unique-for-the-whole-os-id-for-service', 'command for starting this service. ex: dev-mode-cli startWorker' ); const ctrl = await worker.cliStartProcedure(); // by default started as child_process // }",
+    "api": false
+  },
+  {
+    "filePath": "tnp/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO",
     "api": false
   },
   {

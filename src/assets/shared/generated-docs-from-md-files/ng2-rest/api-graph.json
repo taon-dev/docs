@@ -25,6 +25,12 @@
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
       ]
     },
+    "src/lib/index._auto-generated_.ts": {
+      "id": "src/lib/index._auto-generated_.ts",
+      "imports": [],
+      "exports": [],
+      "symbolIds": []
+    },
     "src/lib/new-mapping.ts": {
       "id": "src/lib/new-mapping.ts",
       "imports": [
@@ -385,12 +391,6 @@
       ],
       "symbolIds": []
     },
-    "src/lib/index._auto-generated_.ts": {
-      "id": "src/lib/index._auto-generated_.ts",
-      "imports": [],
-      "exports": [],
-      "symbolIds": []
-    },
     "src/lib/migrations/migrations_index._auto-generated_.ts": {
       "id": "src/lib/migrations/migrations_index._auto-generated_.ts",
       "imports": [],
@@ -690,7 +690,7 @@
           "src/lib/new-mapping.ts#__type"
         ]
       },
-      "value": "new WeakMap<\r\n  Function,\r\n  { mapping?: () => EncodeSchema<any> }\r\n>()",
+      "value": "new WeakMap<\n  Function,\n  { mapping?: () => EncodeSchema<any> }\n>()",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#defaultValueStore": {
@@ -723,7 +723,7 @@
           "src/lib/new-mapping.ts#__type"
         ]
       },
-      "value": "new WeakMap<\r\n  Function,\r\n  { defaults?: () => ModelValue<any> }\r\n>()",
+      "value": "new WeakMap<\n  Function,\n  { defaults?: () => ModelValue<any> }\n>()",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#DeepPartial": {
@@ -776,7 +776,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "Checks whether assigning to a property would override\r\na getter-only property somewhere in the prototype chain.",
+        "description": "Checks whether assigning to a property would override\na getter-only property somewhere in the prototype chain.",
         "tags": []
       },
       "decorators": [],
@@ -791,7 +791,7 @@
           "src/lib/new-mapping.ts#canAssignProperty"
         ]
       },
-      "value": "(target: any, key: string): boolean => {\r\n  let current = target;\r\n\r\n  while (current) {\r\n    const descriptor = Object.getOwnPropertyDescriptor(current, key);\r\n\r\n    if (descriptor) {\r\n      // Accessor property\r\n      if ('get' in descriptor || 'set' in descriptor) {\r\n        return typeof descriptor.set === 'function';\r\n      }\r\n\r\n      // Normal property\r\n      return descriptor.writable !== false;\r\n    }\r\n\r\n    current = Object.getPrototypeOf(current);\r\n  }\r\n\r\n  // Property doesn't exist yet -> safe to create\r\n  return true;\r\n}",
+      "value": "(target: any, key: string): boolean => {\n  let current = target;\n\n  while (current) {\n    const descriptor = Object.getOwnPropertyDescriptor(current, key);\n\n    if (descriptor) {\n      // Accessor property\n      if ('get' in descriptor || 'set' in descriptor) {\n        return typeof descriptor.set === 'function';\n      }\n\n      // Normal property\n      return descriptor.writable !== false;\n    }\n\n    current = Object.getPrototypeOf(current);\n  }\n\n  // Property doesn't exist yet -> safe to create\n  return true;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#current": {
@@ -1028,7 +1028,7 @@
         "tags": [
           {
             "name": "DefaultMapping",
-            "text": "(() => ({\r\n'': User,\r\n'book': Book,\r\n'book.author': Author,\r\n}))\r\nclass User { }"
+            "text": "(() => ({\n'': User,\n'book': Book,\n'book.author': Author,\n}))\nclass User { }"
           }
         ]
       },
@@ -1281,7 +1281,7 @@
           "src/lib/new-mapping.ts#isPlainObject"
         ]
       },
-      "value": "(v: any) =>\r\n  !!v && typeof v === 'object' && !Array.isArray(v) && !(v instanceof Date)",
+      "value": "(v: any) =>\n  !!v && typeof v === 'object' && !Array.isArray(v) && !(v instanceof Date)",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#deepClone": {
@@ -1314,7 +1314,7 @@
           "src/lib/new-mapping.ts#deepClone"
         ]
       },
-      "value": "<T>(v: T): T => {\r\n  if (Array.isArray(v)) return v.map(deepClone) as any;\r\n  if (isPlainObject(v)) {\r\n    const out: any = {};\r\n    for (const k of Object.keys(v)) out[k] = deepClone((v as any)[k]);\r\n    return out;\r\n  }\r\n  return v;\r\n}",
+      "value": "<T>(v: T): T => {\n  if (Array.isArray(v)) return v.map(deepClone) as any;\n  if (isPlainObject(v)) {\n    const out: any = {};\n    for (const k of Object.keys(v)) out[k] = deepClone((v as any)[k]);\n    return out;\n  }\n  return v;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#out": {
@@ -1423,7 +1423,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "Merge defaults into target, but only when target value is undefined.\r\n(Does not overwrite defined values.)",
+        "description": "Merge defaults into target, but only when target value is undefined.\n(Does not overwrite defined values.)",
         "tags": []
       },
       "decorators": [],
@@ -1438,7 +1438,7 @@
           "src/lib/new-mapping.ts#deepMergeIfUndefined"
         ]
       },
-      "value": "(target: any, defaults: any) => {\r\n  if (!isPlainObject(defaults)) return;\r\n\r\n  for (const k of Object.keys(defaults)) {\r\n    const dv = defaults[k];\r\n    const tv = target[k];\r\n\r\n    if (tv === undefined) {\r\n      target[k] = deepClone(dv);\r\n      continue;\r\n    }\r\n\r\n    if (isPlainObject(tv) && isPlainObject(dv)) {\r\n      deepMergeIfUndefined(tv, dv);\r\n    }\r\n  }\r\n}",
+      "value": "(target: any, defaults: any) => {\n  if (!isPlainObject(defaults)) return;\n\n  for (const k of Object.keys(defaults)) {\n    const dv = defaults[k];\n    const tv = target[k];\n\n    if (tv === undefined) {\n      target[k] = deepClone(dv);\n      continue;\n    }\n\n    if (isPlainObject(tv) && isPlainObject(dv)) {\n      deepMergeIfUndefined(tv, dv);\n    }\n  }\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#dv": {
@@ -1533,7 +1533,7 @@
           "src/lib/new-mapping.ts#applyDefaultsToInstance"
         ]
       },
-      "value": "(instance: any, defaults?: any) => {\r\n  if (!defaults) return;\r\n\r\n  // Path-based defaults (keys containing '.')\r\n  for (const k of Object.keys(defaults)) {\r\n    if (k.includes('.')) {\r\n      const value = defaults[k];\r\n      const current = _.get(instance, k);\r\n      if (current === undefined) {\r\n        _.set(instance, k, deepClone(value));\r\n      }\r\n    }\r\n  }\r\n\r\n  // Object-based defaults (no dots) -> deep merge (only if undefined)\r\n  const objDefaults: any = {};\r\n  for (const k of Object.keys(defaults)) {\r\n    if (!k.includes('.')) objDefaults[k] = defaults[k];\r\n  }\r\n  deepMergeIfUndefined(instance, objDefaults);\r\n}",
+      "value": "(instance: any, defaults?: any) => {\n  if (!defaults) return;\n\n  // Path-based defaults (keys containing '.')\n  for (const k of Object.keys(defaults)) {\n    if (k.includes('.')) {\n      const value = defaults[k];\n      const current = _.get(instance, k);\n      if (current === undefined) {\n        _.set(instance, k, deepClone(value));\n      }\n    }\n  }\n\n  // Object-based defaults (no dots) -> deep merge (only if undefined)\n  const objDefaults: any = {};\n  for (const k of Object.keys(defaults)) {\n    if (!k.includes('.')) objDefaults[k] = defaults[k];\n  }\n  deepMergeIfUndefined(instance, objDefaults);\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#value": {
@@ -1633,7 +1633,7 @@
           "src/lib/new-mapping.ts#getClassNameTokenFromItem"
         ]
       },
-      "value": "(item: any): string => {\r\n  if (item == null) return '';\r\n  if (item == undefined) return '';\r\n\r\n  // If already constructor\r\n  if (typeof item === 'function') {\r\n    return CLASS.getName(item) || '';\r\n  }\r\n\r\n  if (typeof item !== 'object') {\r\n    return '';\r\n  }\r\n\r\n  // If instance\r\n  const classFn = item.constructor;\r\n  if (typeof classFn === 'function') {\r\n    return CLASS.getName(classFn) || '';\r\n  }\r\n\r\n  return '';\r\n}",
+      "value": "(item: any): string => {\n  if (item == null) return '';\n  if (item == undefined) return '';\n\n  // If already constructor\n  if (typeof item === 'function') {\n    return CLASS.getName(item) || '';\n  }\n\n  if (typeof item !== 'object') {\n    return '';\n  }\n\n  // If instance\n  const classFn = item.constructor;\n  if (typeof classFn === 'function') {\n    return CLASS.getName(classFn) || '';\n  }\n\n  return '';\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#classFn": {
@@ -1674,7 +1674,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "typeof instanceOrClass === 'function'\r\n      ? instanceOrClass\r\n      : (instanceOrClass as any)?.constructor",
+      "value": "typeof instanceOrClass === 'function'\n      ? instanceOrClass\n      : (instanceOrClass as any)?.constructor",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#rleEncodeTokens": {
@@ -1692,7 +1692,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "Encode consecutive equal tokens using # run-length.\r\n\r\nExamples:\r\n- ['User','User','Author','User'] -> ['User#2','Author','User']\r\n- ['User','User','User','User'] -> ['User#4']\r\n- ['User', '', '', '', 'Author', ''] -> ['User', '#3', 'Author', '']",
+        "description": "Encode consecutive equal tokens using # run-length.\n\nExamples:\n- ['User','User','Author','User'] -> ['User#2','Author','User']\n- ['User','User','User','User'] -> ['User#4']\n- ['User', '', '', '', 'Author', ''] -> ['User', '#3', 'Author', '']",
         "tags": []
       },
       "decorators": [],
@@ -1707,7 +1707,7 @@
           "src/lib/new-mapping.ts#rleEncodeTokens"
         ]
       },
-      "value": "(tokens: string[]): string[] => {\r\n  const out: string[] = [];\r\n  let i = 0;\r\n\r\n  while (i < tokens.length) {\r\n    const token = tokens[i];\r\n    let j = i + 1;\r\n    while (j < tokens.length && tokens[j] === token) j++;\r\n    const count = j - i;\r\n\r\n    if (token === '') {\r\n      // null/undefined run\r\n      out.push(count >= 2 ? `#${count}` : '');\r\n    } else {\r\n      out.push(count >= 2 ? `${token}#${count}` : token);\r\n    }\r\n\r\n    i = j;\r\n  }\r\n\r\n  return out;\r\n}",
+      "value": "(tokens: string[]): string[] => {\n  const out: string[] = [];\n  let i = 0;\n\n  while (i < tokens.length) {\n    const token = tokens[i];\n    let j = i + 1;\n    while (j < tokens.length && tokens[j] === token) j++;\n    const count = j - i;\n\n    if (token === '') {\n      // null/undefined run\n      out.push(count >= 2 ? `#${count}` : '');\n    } else {\n      out.push(count >= 2 ? `${token}#${count}` : token);\n    }\n\n    i = j;\n  }\n\n  return out;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#i": {
@@ -1916,7 +1916,7 @@
           "src/lib/new-mapping.ts#parseRleToken"
         ]
       },
-      "value": "(token: string): ParsedToken => {\r\n  // '' => no mapping for 1\r\n  if (token === '') return { name: '', count: 1 };\r\n\r\n  // '#N' => no mapping for next N\r\n  if (token.startsWith('#')) {\r\n    const count = Number(token.slice(1));\r\n    return { name: '', count: Number.isFinite(count) && count > 0 ? count : 1 };\r\n  }\r\n\r\n  // 'Name#N' => Name for next N\r\n  const idx = token.lastIndexOf('#');\r\n  if (idx > 0) {\r\n    const name = token.slice(0, idx);\r\n    const count = Number(token.slice(idx + 1));\r\n    if (name && Number.isFinite(count) && count > 0) {\r\n      return { name, count };\r\n    }\r\n  }\r\n\r\n  // 'Name' => Name for 1\r\n  return { name: token, count: 1 };\r\n}",
+      "value": "(token: string): ParsedToken => {\n  // '' => no mapping for 1\n  if (token === '') return { name: '', count: 1 };\n\n  // '#N' => no mapping for next N\n  if (token.startsWith('#')) {\n    const count = Number(token.slice(1));\n    return { name: '', count: Number.isFinite(count) && count > 0 ? count : 1 };\n  }\n\n  // 'Name#N' => Name for next N\n  const idx = token.lastIndexOf('#');\n  if (idx > 0) {\n    const name = token.slice(0, idx);\n    const count = Number(token.slice(idx + 1));\n    if (name && Number.isFinite(count) && count > 0) {\n      return { name, count };\n    }\n  }\n\n  // 'Name' => Name for 1\n  return { name: token, count: 1 };\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#idx": {
@@ -2011,7 +2011,7 @@
           "src/lib/new-mapping.ts#expandRleTokens"
         ]
       },
-      "value": "(tokens: string[]): string[] => {\r\n  const out: string[] = [];\r\n  for (const t of tokens) {\r\n    const { name, count } = parseRleToken(t);\r\n    for (let i = 0; i < count; i++) out.push(name);\r\n  }\r\n  return out;\r\n}",
+      "value": "(tokens: string[]): string[] => {\n  const out: string[] = [];\n  for (const t of tokens) {\n    const { name, count } = parseRleToken(t);\n    for (let i = 0; i < count; i++) out.push(name);\n  }\n  return out;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#t": {
@@ -2298,7 +2298,7 @@
         "tags": [
           {
             "name": "param",
-            "text": "instanceOrClass class instance or class object\r\nOR array of class instancess or class objects"
+            "text": "instanceOrClass class instance or class object\nOR array of class instancess or class objects"
           },
           {
             "name": "returns",
@@ -2331,11 +2331,11 @@
               "optional": false,
               "rest": false,
               "docs": {
-                "description": "class instance or class object\r\nOR array of class instancess or class objects",
+                "description": "class instance or class object\nOR array of class instancess or class objects",
                 "tags": [
                   {
                     "name": "param",
-                    "text": "instanceOrClass class instance or class object\r\nOR array of class instancess or class objects"
+                    "text": "instanceOrClass class instance or class object\nOR array of class instancess or class objects"
                   }
                 ]
               }
@@ -2635,7 +2635,7 @@
           "src/lib/new-mapping.ts#encodeMapping"
         ]
       },
-      "value": "<T>(\r\n  input: any,\r\n  schema: EncodeSchema | EncodeSchemaString,\r\n  circular: Circ[] = [],\r\n): T => {\r\n  const mapped = encodeMappingFn<{}>(input, schema as any, circular);\r\n  JSON10.applyCircularMapping(mapped, circular);\r\n  return mapped as any;\r\n}",
+      "value": "<T>(\n  input: any,\n  schema: EncodeSchema | EncodeSchemaString,\n  circular: Circ[] = [],\n): T => {\n  const mapped = encodeMappingFn<{}>(input, schema as any, circular);\n  JSON10.applyCircularMapping(mapped, circular);\n  return mapped as any;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#mapped": {
@@ -2699,7 +2699,7 @@
           "src/lib/new-mapping.ts#encodeMappingFn"
         ]
       },
-      "value": "<T>(\r\n  input: any,\r\n  schema: EncodeSchema<T> | EncodeSchemaString<T>,\r\n  circular: Circ[],\r\n  parentPath: string = '',\r\n): T => {\r\n  /**\r\n   * HANDLE ARRAYS IN SCHEMA (header-only protocol)\r\n   *\r\n   * {\r\n   *   '[]': ['User#1000'], // input should be in this case array...\r\n   * }                      // 1000 objects ready to be changed to User class instances\r\n   */\r\n  if (Array.isArray(input) && (schema as any)['[]']) {\r\n    const rle = (schema as any)['[]'] as string[];\r\n    const expanded = expandRleTokens(rle);\r\n\r\n    const out: any[] = [];\r\n    const max = input.length;\r\n\r\n    for (let i = 0; i < max; i++) {\r\n      const className = expanded[i] ?? '';\r\n      const raw = input[i];\r\n\r\n      // keep null/undefined and \"no mapping\" items as-is\r\n      if (!className || raw == null) {\r\n        out.push(raw);\r\n        continue;\r\n      }\r\n\r\n      const ClassFn = CLASS.getBy(className);\r\n\r\n      if (!ClassFn) {\r\n        out.push(raw);\r\n        continue;\r\n      }\r\n\r\n      out.push(\r\n        encodeMappingFn(\r\n          raw,\r\n          { ...(schema as any), '': ClassFn },\r\n          circular,\r\n          parentPath,\r\n        ),\r\n      );\r\n    }\r\n\r\n    return out as any;\r\n  }\r\n\r\n  // Normal array (no header array schema) -> map items using same schema\r\n  if (Array.isArray(input)) {\r\n    return input.map(item =>\r\n      encodeMappingFn(item, schema, circular, parentPath),\r\n    ) as any;\r\n  }\r\n\r\n  if (!input || typeof input !== 'object') {\r\n    return input;\r\n  }\r\n\r\n  const classNameOrFunctionInSchema: string | Constructor = (schema as any)[''];\r\n\r\n  let RootClass = (\r\n    _.isString(classNameOrFunctionInSchema) &&\r\n    classNameOrFunctionInSchema !== ''\r\n      ? CLASS.getBy(classNameOrFunctionInSchema)\r\n      : classNameOrFunctionInSchema\r\n  ) as Constructor | undefined;\r\n\r\n  const classNameOfRootClass =\r\n    CLASS.getClassNameFromObjInstanceOrClassFn(RootClass);\r\n  if (classNameOfRootClass === '' || !classNameOfRootClass) {\r\n    RootClass = undefined;\r\n  }\r\n\r\n  const instance = RootClass ? new RootClass() : {};\r\n\r\n  // Apply defaults from decorator (if RootClass is known)\r\n  if (RootClass) {\r\n    const defaults = getDefaultModel(RootClass);\r\n    applyDefaultsToInstance(instance, defaults);\r\n  }\r\n\r\n  for (const key of Object.keys(input)) {\r\n    const value = (input as any)[key];\r\n\r\n    // Don't try to overwrite getter-only / readonly properties.\r\n    if (!canAssignProperty(instance, key)) {\r\n      // console.log({keyNot:key})\r\n      continue;\r\n    }\r\n\r\n    const fullPath = parentPath ? `${parentPath}.${key}` : key;\r\n    const rule: any = (schema as any)[fullPath];\r\n\r\n    if (!rule) {\r\n      // still recurse so nested objects/arrays also get mapped when they have deep rules\r\n      (instance as any)[key] = encodeMappingFn(\r\n        value,\r\n        schema,\r\n        circular,\r\n        fullPath,\r\n      );\r\n      continue;\r\n    }\r\n\r\n    // Array rule (value is expected to be array)\r\n    if (Array.isArray(rule)) {\r\n      const ItemClass =\r\n        typeof rule[0] === 'string' ? CLASS.getBy(rule[0]) : rule[0];\r\n\r\n      (instance as any)[key] = Array.isArray(value)\r\n        ? value.map(v =>\r\n            encodeMappingFn(\r\n              v,\r\n              { ...(schema as any), '': ItemClass },\r\n              circular,\r\n              fullPath,\r\n            ),\r\n          )\r\n        : [];\r\n\r\n      continue;\r\n    }\r\n\r\n    // Object rule\r\n    const NestedClass = typeof rule === 'string' ? CLASS.getBy(rule) : rule;\r\n\r\n    (instance as any)[key] = encodeMappingFn(\r\n      value,\r\n      { ...(schema as any), '': NestedClass },\r\n      circular,\r\n      fullPath,\r\n    );\r\n  }\r\n\r\n  return instance as any;\r\n}",
+      "value": "<T>(\n  input: any,\n  schema: EncodeSchema<T> | EncodeSchemaString<T>,\n  circular: Circ[],\n  parentPath: string = '',\n): T => {\n  /**\n   * HANDLE ARRAYS IN SCHEMA (header-only protocol)\n   *\n   * {\n   *   '[]': ['User#1000'], // input should be in this case array...\n   * }                      // 1000 objects ready to be changed to User class instances\n   */\n  if (Array.isArray(input) && (schema as any)['[]']) {\n    const rle = (schema as any)['[]'] as string[];\n    const expanded = expandRleTokens(rle);\n\n    const out: any[] = [];\n    const max = input.length;\n\n    for (let i = 0; i < max; i++) {\n      const className = expanded[i] ?? '';\n      const raw = input[i];\n\n      // keep null/undefined and \"no mapping\" items as-is\n      if (!className || raw == null) {\n        out.push(raw);\n        continue;\n      }\n\n      const ClassFn = CLASS.getBy(className);\n\n      if (!ClassFn) {\n        out.push(raw);\n        continue;\n      }\n\n      out.push(\n        encodeMappingFn(\n          raw,\n          { ...(schema as any), '': ClassFn },\n          circular,\n          parentPath,\n        ),\n      );\n    }\n\n    return out as any;\n  }\n\n  // Normal array (no header array schema) -> map items using same schema\n  if (Array.isArray(input)) {\n    return input.map(item =>\n      encodeMappingFn(item, schema, circular, parentPath),\n    ) as any;\n  }\n\n  if (!input || typeof input !== 'object') {\n    return input;\n  }\n\n  const classNameOrFunctionInSchema: string | Constructor = (schema as any)[''];\n\n  let RootClass = (\n    _.isString(classNameOrFunctionInSchema) &&\n    classNameOrFunctionInSchema !== ''\n      ? CLASS.getBy(classNameOrFunctionInSchema)\n      : classNameOrFunctionInSchema\n  ) as Constructor | undefined;\n\n  const classNameOfRootClass =\n    CLASS.getClassNameFromObjInstanceOrClassFn(RootClass);\n  if (classNameOfRootClass === '' || !classNameOfRootClass) {\n    RootClass = undefined;\n  }\n\n  const instance = RootClass ? new RootClass() : {};\n\n  // Apply defaults from decorator (if RootClass is known)\n  if (RootClass) {\n    const defaults = getDefaultModel(RootClass);\n    applyDefaultsToInstance(instance, defaults);\n  }\n\n  for (const key of Object.keys(input)) {\n    const value = (input as any)[key];\n\n    // Don't try to overwrite getter-only / readonly properties.\n    if (!canAssignProperty(instance, key)) {\n      // console.log({keyNot:key})\n      continue;\n    }\n\n    const fullPath = parentPath ? `${parentPath}.${key}` : key;\n    const rule: any = (schema as any)[fullPath];\n\n    if (!rule) {\n      // still recurse so nested objects/arrays also get mapped when they have deep rules\n      (instance as any)[key] = encodeMappingFn(\n        value,\n        schema,\n        circular,\n        fullPath,\n      );\n      continue;\n    }\n\n    // Array rule (value is expected to be array)\n    if (Array.isArray(rule)) {\n      const ItemClass =\n        typeof rule[0] === 'string' ? CLASS.getBy(rule[0]) : rule[0];\n\n      (instance as any)[key] = Array.isArray(value)\n        ? value.map(v =>\n            encodeMappingFn(\n              v,\n              { ...(schema as any), '': ItemClass },\n              circular,\n              fullPath,\n            ),\n          )\n        : [];\n\n      continue;\n    }\n\n    // Object rule\n    const NestedClass = typeof rule === 'string' ? CLASS.getBy(rule) : rule;\n\n    (instance as any)[key] = encodeMappingFn(\n      value,\n      { ...(schema as any), '': NestedClass },\n      circular,\n      fullPath,\n    );\n  }\n\n  return instance as any;\n}",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#rle": {
@@ -2920,7 +2920,7 @@
           "src/lib/new-mapping.ts#Constructor"
         ]
       },
-      "value": "(\r\n    _.isString(classNameOrFunctionInSchema) &&\r\n    classNameOrFunctionInSchema !== ''\r\n      ? CLASS.getBy(classNameOrFunctionInSchema)\r\n      : classNameOrFunctionInSchema\r\n  ) as Constructor | undefined",
+      "value": "(\n    _.isString(classNameOrFunctionInSchema) &&\n    classNameOrFunctionInSchema !== ''\n      ? CLASS.getBy(classNameOrFunctionInSchema)\n      : classNameOrFunctionInSchema\n  ) as Constructor | undefined",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.ts#classNameOfRootClass": {
@@ -4172,7 +4172,7 @@
           "src/lib/ng2-rest.ts#cutUrlModel"
         ]
       },
-      "value": "(params: Object, models: string[], output: string[]) => {\r\n  if (models.length === 0) return output.join('\\/');\r\n  let m = models.pop();\r\n\r\n  let param = m.match(/:[a-zA-Z0-9\\.]+/)[0].replace(':', '');\r\n  const paramIsPath = regexisPath.test(param);\r\n  // log.i('cut param', param)\r\n  let model = m.match(/[a-zA-Z0-9]+\\//)[0].replace('\\/', '');\r\n  if (\r\n    params === void 0 ||\r\n    (paramIsPath\r\n      ? _.get(params, param) === void 0\r\n      : params[param] === void 0) ||\r\n    param === 'undefined'\r\n  ) {\r\n    output.length = 0;\r\n    output.unshift(model);\r\n    return cutUrlModel(params, models, output);\r\n  } else {\r\n    if (paramIsPath) {\r\n      // log.i('param is path', param)\r\n      let mrep = m.replace(\r\n        new RegExp(`:${param}`, 'g'),\r\n        `${_.get(params, param)}`,\r\n      );\r\n      output.unshift(mrep);\r\n      return cutUrlModel(params, models, output);\r\n    } else {\r\n      // log.i('param is normal', param)\r\n      let mrep = m.replace(new RegExp(`:${param}`, 'g'), `${params[param]}`);\r\n      output.unshift(mrep);\r\n      return cutUrlModel(params, models, output);\r\n    }\r\n  }\r\n}",
+      "value": "(params: Object, models: string[], output: string[]) => {\n  if (models.length === 0) return output.join('\\/');\n  let m = models.pop();\n\n  let param = m.match(/:[a-zA-Z0-9\\.]+/)[0].replace(':', '');\n  const paramIsPath = regexisPath.test(param);\n  // log.i('cut param', param)\n  let model = m.match(/[a-zA-Z0-9]+\\//)[0].replace('\\/', '');\n  if (\n    params === void 0 ||\n    (paramIsPath\n      ? _.get(params, param) === void 0\n      : params[param] === void 0) ||\n    param === 'undefined'\n  ) {\n    output.length = 0;\n    output.unshift(model);\n    return cutUrlModel(params, models, output);\n  } else {\n    if (paramIsPath) {\n      // log.i('param is path', param)\n      let mrep = m.replace(\n        new RegExp(`:${param}`, 'g'),\n        `${_.get(params, param)}`,\n      );\n      output.unshift(mrep);\n      return cutUrlModel(params, models, output);\n    } else {\n      // log.i('param is normal', param)\n      let mrep = m.replace(new RegExp(`:${param}`, 'g'), `${params[param]}`);\n      output.unshift(mrep);\n      return cutUrlModel(params, models, output);\n    }\n  }\n}",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#m": {
@@ -4358,7 +4358,7 @@
         "src/lib/index.ts"
       ],
       "docs": {
-        "description": "let pattern = '/books/:bookid';\r\nlet url = `/books/34`;",
+        "description": "let pattern = '/books/:bookid';\nlet url = `/books/34`;",
         "tags": []
       },
       "decorators": [],
@@ -4531,7 +4531,7 @@
           "src/lib/ng2-rest.ts#slash"
         ]
       },
-      "value": "{\r\n    start: url.charAt(0) === '\\/',\r\n    end: url.charAt(url.length - 1) === '\\/',\r\n  }",
+      "value": "{\n    start: url.charAt(0) === '\\/',\n    end: url.charAt(url.length - 1) === '\\/',\n  }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#morePramsOnEnd": {
@@ -4717,7 +4717,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "(nestedParams.length > 1 ? nestedParams.join('\\/') : nestedParams[0]) +\r\n    (addUndefinedForAlone ? '\\/' + url.match(/[a-zA-Z0-9]+\\/$/g)[0] : '\\/')",
+      "value": "(nestedParams.length > 1 ? nestedParams.join('\\/') : nestedParams[0]) +\n    (addUndefinedForAlone ? '\\/' + url.match(/[a-zA-Z0-9]+\\/$/g)[0] : '\\/')",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#beginHref": {
@@ -5159,7 +5159,7 @@
           "src/lib/ng2-rest.ts#__type"
         ]
       },
-      "value": "response.headers as Headers & {\r\n            getSetCookie?: () => string[];\r\n          }",
+      "value": "response.headers as Headers & {\n            getSetCookie?: () => string[];\n          }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#setCookies": {
@@ -5190,7 +5190,7 @@
         "text": "string[]",
         "symbolIds": []
       },
-      "value": "typeof responseHeaders.getSetCookie === 'function'\r\n              ? responseHeaders.getSetCookie()\r\n              : []",
+      "value": "typeof responseHeaders.getSetCookie === 'function'\n              ? responseHeaders.getSetCookie()\n              : []",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#cookie": {
@@ -5256,7 +5256,7 @@
           "src/lib/ng2-rest.ts#buildInterceptorChain"
         ]
       },
-      "value": "<T = any>(\r\n  globalInterceptors: Array<TaonFetchClientInterceptor<T>>,\r\n\r\n  backend: FetchTaonHttpHandler<T>,\r\n): FetchTaonHttpHandler<T> => {\r\n  return globalInterceptors.reduceRight<FetchTaonHttpHandler<T>>(\r\n    (next, interceptor) => ({\r\n      handle: req => interceptor.intercept({ req, next }),\r\n    }),\r\n    backend,\r\n  );\r\n}",
+      "value": "<T = any>(\n  globalInterceptors: Array<TaonFetchClientInterceptor<T>>,\n\n  backend: FetchTaonHttpHandler<T>,\n): FetchTaonHttpHandler<T> => {\n  return globalInterceptors.reduceRight<FetchTaonHttpHandler<T>>(\n    (next, interceptor) => ({\n      handle: req => interceptor.intercept({ req, next }),\n    }),\n    backend,\n  );\n}",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#FetchResponseType": {
@@ -5830,7 +5830,7 @@
         "text": "string[]",
         "symbolIds": []
       },
-      "value": "this.headers?.getAll(\r\n        this.options.responseMapping?.entity,\r\n      )",
+      "value": "this.headers?.getAll(\n        this.options.responseMapping?.entity,\n      )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#entityAsResolvableFn": {
@@ -5863,7 +5863,7 @@
           "src/lib/ng2-rest.ts#__type"
         ]
       },
-      "value": "this.options?.responseMapping?.entity as () =>\r\n      | EncodeSchema\r\n      | EncodeSchemaString",
+      "value": "this.options?.responseMapping?.entity as () =>\n      | EncodeSchema\n      | EncodeSchemaString",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#mappingFromFunction": {
@@ -5929,7 +5929,7 @@
         "text": "string[]",
         "symbolIds": []
       },
-      "value": "this.headers?.getAll(\r\n        this.options.responseMapping.circular,\r\n      )",
+      "value": "this.headers?.getAll(\n        this.options.responseMapping.circular,\n      )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#res": {
@@ -5972,7 +5972,7 @@
           "src/lib/ng2-rest.ts#res"
         ]
       },
-      "value": "{\r\n          get array() {\r\n            return methodsArrayRes;\r\n          },\r\n          ...methodsRes,\r\n        }",
+      "value": "{\n          get array() {\n            return methodsArrayRes;\n          },\n          ...methodsRes,\n        }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#isBlob": {
@@ -6034,7 +6034,7 @@
         "text": "object",
         "symbolIds": []
       },
-      "value": "this.toJSON(this.responseText, {\r\n        isJSONArray: this.isArray,\r\n      })",
+      "value": "this.toJSON(this.responseText, {\n        isJSONArray: this.isArray,\n      })",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#resEntityMapping": {
@@ -6065,7 +6065,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "encodeMapping(\r\n        json,\r\n        this.entity,\r\n        this.circular,\r\n      ) as any",
+      "value": "encodeMapping(\n        json,\n        this.entity,\n        this.circular,\n      ) as any",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#ErrorBody": {
@@ -6358,7 +6358,7 @@
           "src/lib/ng2-rest.ts#__object"
         ]
       },
-      "value": "{\r\n  // JSON (most APIs)\r\n  APPLICATION_JSON: RestHeaders.from({\r\n    [HeaderKeyContentType]: 'application/json',\r\n    [HeaderKeyAccept]: 'application/json',\r\n  }),\r\n\r\n  // JSON:API (you already have)\r\n  APPLICATION_VND_API_JSON: RestHeaders.from({\r\n    [HeaderKeyContentType]: 'application/vnd.api+json',\r\n    [HeaderKeyAccept]: 'application/vnd.api+json',\r\n  }),\r\n\r\n  // Form URL encoded (old APIs, OAuth token endpoints)\r\n  APPLICATION_X_WWW_FORM_URLENCODED: RestHeaders.from({\r\n    [HeaderKeyContentType]: 'application/x-www-form-urlencoded',\r\n    [HeaderKeyAccept]: 'application/json',\r\n  }),\r\n\r\n  // Multipart form-data (file uploads) — note: boundary will be set by FormData in Node\r\n  MULTIPART_FORM_DATA: RestHeaders.from({\r\n    [HeaderKeyContentType]: 'multipart/form-data',\r\n    [HeaderKeyAccept]: 'application/json',\r\n  }),\r\n\r\n  // Plain text request/response (health checks, simple endpoints)\r\n  TEXT_PLAIN: RestHeaders.from({\r\n    [HeaderKeyContentType]: 'text/plain; charset=utf-8',\r\n    [HeaderKeyAccept]: 'text/plain',\r\n  }),\r\n\r\n  // Accept anything (downloads, weird backends)\r\n  ACCEPT_ANY: RestHeaders.from({\r\n    [HeaderKeyAccept]: '*/*',\r\n  }),\r\n\r\n  // Binary download (headers only; Taon response handling controls body consumption)\r\n  OCTET_STREAM: RestHeaders.from({\r\n    [HeaderKeyAccept]: 'application/octet-stream',\r\n  }),\r\n} as const",
+      "value": "{\n  // JSON (most APIs)\n  APPLICATION_JSON: RestHeaders.from({\n    [HeaderKeyContentType]: 'application/json',\n    [HeaderKeyAccept]: 'application/json',\n  }),\n\n  // JSON:API (you already have)\n  APPLICATION_VND_API_JSON: RestHeaders.from({\n    [HeaderKeyContentType]: 'application/vnd.api+json',\n    [HeaderKeyAccept]: 'application/vnd.api+json',\n  }),\n\n  // Form URL encoded (old APIs, OAuth token endpoints)\n  APPLICATION_X_WWW_FORM_URLENCODED: RestHeaders.from({\n    [HeaderKeyContentType]: 'application/x-www-form-urlencoded',\n    [HeaderKeyAccept]: 'application/json',\n  }),\n\n  // Multipart form-data (file uploads) — note: boundary will be set by FormData in Node\n  MULTIPART_FORM_DATA: RestHeaders.from({\n    [HeaderKeyContentType]: 'multipart/form-data',\n    [HeaderKeyAccept]: 'application/json',\n  }),\n\n  // Plain text request/response (health checks, simple endpoints)\n  TEXT_PLAIN: RestHeaders.from({\n    [HeaderKeyContentType]: 'text/plain; charset=utf-8',\n    [HeaderKeyAccept]: 'text/plain',\n  }),\n\n  // Accept anything (downloads, weird backends)\n  ACCEPT_ANY: RestHeaders.from({\n    [HeaderKeyAccept]: '*/*',\n  }),\n\n  // Binary download (headers only; Taon response handling controls body consumption)\n  OCTET_STREAM: RestHeaders.from({\n    [HeaderKeyAccept]: 'application/octet-stream',\n  }),\n} as const",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#ResourceResponse": {
@@ -6483,7 +6483,7 @@
         "text": "boolean",
         "symbolIds": []
       },
-      "value": "abortSignal.aborted &&\r\n        abortSignal.reason === RxjsUnsubscribeAbortReason",
+      "value": "abortSignal.aborted &&\n        abortSignal.reason === RxjsUnsubscribeAbortReason",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#ac": {
@@ -6684,7 +6684,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "this.creatUrl(\r\n      this.urlParams,\r\n      !!this.fetchOptions?.doNotSerializeParams,\r\n    )",
+      "value": "this.creatUrl(\n      this.urlParams,\n      !!this.fetchOptions?.doNotSerializeParams,\n    )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#method": {
@@ -6712,7 +6712,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"C:/Users/darek/projects/npm/taon-dev/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
+        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
         "symbolIds": []
       },
       "value": "this.httpMethodName",
@@ -6848,7 +6848,7 @@
           "src/lib/ng2-rest.ts#FetchResponseType.FormData"
         ]
       },
-      "value": "(this.headers.get(ResponseTypeFetchHeaderKey)?.toString() as any) ||\r\n      'text'",
+      "value": "(this.headers.get(ResponseTypeFetchHeaderKey)?.toString() as any) ||\n      'text'",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#headersObj": {
@@ -6879,7 +6879,7 @@
         "text": "{ [k: string]: string; }",
         "symbolIds": []
       },
-      "value": "Object.fromEntries(\r\n      Object.entries(this.headers.toJSON()).map(([k, v]) => [\r\n        k,\r\n        Array.isArray(v) ? v.join(',') : v,\r\n      ]),\r\n    )",
+      "value": "Object.fromEntries(\n      Object.entries(this.headers.toJSON()).map(([k, v]) => [\n        k,\n        Array.isArray(v) ? v.join(',') : v,\n      ]),\n    )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#methodUpperCase": {
@@ -6943,7 +6943,7 @@
           "src/lib/ng2-rest.ts#TaonFetchRequestConfig"
         ]
       },
-      "value": "{\r\n      url,\r\n      method,\r\n      body: requestBody,\r\n      headers: headersObj,\r\n      signal: abortSignal,\r\n      credentials: 'include',\r\n      ...requestInit,\r\n    }",
+      "value": "{\n      url,\n      method,\n      body: requestBody,\n      headers: headersObj,\n      signal: abortSignal,\n      credentials: 'include',\n      ...requestInit,\n    }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#reauthenticated": {
@@ -6974,7 +6974,7 @@
         "text": "boolean",
         "symbolIds": []
       },
-      "value": "await Reauthenticate401Manager.run(async () => {\r\n          // console.log('[401] callback START');\r\n\r\n          const result = await fetchConfig.reauthenticateOn401();\r\n\r\n          // console.log('[401] callback END', result);\r\n\r\n          return result;\r\n        })",
+      "value": "await Reauthenticate401Manager.run(async () => {\n          // console.log('[401] callback START');\n\n          const result = await fetchConfig.reauthenticateOn401();\n\n          // console.log('[401] callback END', result);\n\n          return result;\n        })",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#responseText": {
@@ -7010,7 +7010,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "typeof catchedError?.message === 'string'\r\n          ? catchedError.message\r\n          : JSON.stringify(catchedError)",
+      "value": "typeof catchedError?.message === 'string'\n          ? catchedError.message\n          : JSON.stringify(catchedError)",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#catchedError": {
@@ -7201,7 +7201,7 @@
           "src/lib/ng2-rest.ts#TaonFetchClientInterceptor"
         ]
       },
-      "value": "Array.from(this.methodsInterceptors.entries())\r\n      .filter(([key]) =>\r\n        key.endsWith(`-${fetchConfig.method?.toUpperCase()}-${uri.pathname}`),\r\n      )\r\n      .map(([_, interceptor]) => interceptor)",
+      "value": "Array.from(this.methodsInterceptors.entries())\n      .filter(([key]) =>\n        key.endsWith(`-${fetchConfig.method?.toUpperCase()}-${uri.pathname}`),\n      )\n      .map(([_, interceptor]) => interceptor)",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#handler": {
@@ -7234,7 +7234,7 @@
           "src/lib/ng2-rest.ts#FetchTaonHttpHandler"
         ]
       },
-      "value": "buildInterceptorChain(\r\n      [...globalInterceptors, ...methodInterceptors],\r\n      backend,\r\n    )",
+      "value": "buildInterceptorChain(\n      [...globalInterceptors, ...methodInterceptors],\n      backend,\n    )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#headerMaxRetries": {
@@ -7265,7 +7265,7 @@
         "text": "number",
         "symbolIds": []
       },
-      "value": "Number(\r\n      response.headers.get(CoreModels.TaonMaxRetriesLogicHeader),\r\n    )",
+      "value": "Number(\n      response.headers.get(CoreModels.TaonMaxRetriesLogicHeader),\n    )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#MAX_RETRIES": {
@@ -7296,7 +7296,7 @@
         "text": "number",
         "symbolIds": []
       },
-      "value": "_.isNumber(headerMaxRetries) &&\r\n      headerMaxRetries > 0 &&\r\n      headerMaxRetries < 1000\r\n        ? headerMaxRetries\r\n        : 5",
+      "value": "_.isNumber(headerMaxRetries) &&\n      headerMaxRetries > 0 &&\n      headerMaxRetries < 1000\n        ? headerMaxRetries\n        : 5",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#DEFAULT_RETRY_MS": {
@@ -7420,7 +7420,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "response.headers.get(\r\n        CoreModels.TaonRetryLogicHeader,\r\n      )",
+      "value": "response.headers.get(\n        CoreModels.TaonRetryLogicHeader,\n      )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#delayMs": {
@@ -7575,7 +7575,7 @@
         "text": "NodeJS.Timeout",
         "symbolIds": []
       },
-      "value": "setTimeout(() => {\r\n          abortSignal.removeEventListener('abort', onAbort);\r\n          resolve();\r\n        }, delayMs)",
+      "value": "setTimeout(() => {\n          abortSignal.removeEventListener('abort', onAbort);\n          resolve();\n        }, delayMs)",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#onAbort": {
@@ -7608,7 +7608,7 @@
           "src/lib/ng2-rest.ts#onAbort"
         ]
       },
-      "value": "() => {\r\n          clearTimeout(timeoutId);\r\n          abortSignal.removeEventListener('abort', onAbort);\r\n          reject(abortSignal.reason);\r\n        }",
+      "value": "() => {\n          clearTimeout(timeoutId);\n          abortSignal.removeEventListener('abort', onAbort);\n          reject(abortSignal.reason);\n        }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#UrlParams": {
@@ -7772,7 +7772,7 @@
           "src/lib/ng2-rest.ts#TaonFetchClientInterceptor"
         ]
       },
-      "value": "new Map<\r\n    string,\r\n    TaonFetchClientInterceptor\r\n  >()",
+      "value": "new Map<\n    string,\n    TaonFetchClientInterceptor\n  >()",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#Resource.methodsInterceptors": {
@@ -7805,7 +7805,7 @@
           "src/lib/ng2-rest.ts#TaonFetchClientInterceptor"
         ]
       },
-      "value": "new Map<\r\n    string,\r\n    TaonFetchClientInterceptor\r\n  >()",
+      "value": "new Map<\n    string,\n    TaonFetchClientInterceptor\n  >()",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#Resource.listenErrors": {
@@ -7988,7 +7988,7 @@
           "src/lib/ng2-rest.ts#methods"
         ]
       },
-      "value": "<T>(\r\n          isArray = false,\r\n        ): {\r\n          [method in CoreModels.HttpMethod]: (\r\n            item?: T,\r\n            urlParams?: UrlParams[],\r\n            fetchOptions?: Ng2RestFetchRequestConfig,\r\n          ) => ResourceResponse<T>;\r\n        } => {\r\n          const methodsObj = {};\r\n          for (const methodName of CoreModels.HttpMethodArr) {\r\n            methodsObj[methodName] = (\r\n              body?: MODEL,\r\n              urlParams?: UrlParams[],\r\n              fetchOptions?: Ng2RestFetchRequestConfig,\r\n            ) => {\r\n              let localPathname = pathnameModel;\r\n              if (!localPathname.startsWith('/')) {\r\n                localPathname = `/${localPathname}`;\r\n              }\r\n              let localOriginUrl = originUrl;\r\n              if (localOriginUrl.endsWith('/')) {\r\n                localOriginUrl = localOriginUrl.replace(/\\/$/, '');\r\n              }\r\n\r\n              let localUrl: URL = new URL(`${localOriginUrl}${localPathname}`);\r\n\r\n              //#region validate pathname model\r\n              const badRestRegEX = new RegExp('((\\/:)[a-z]+)+', 'g');\r\n              const matchArr = localPathname.match(badRestRegEX) || [];\r\n              const badModelsNextToEachOther = matchArr.join();\r\n              const atleas2DoubleDots =\r\n                (badModelsNextToEachOther.match(new RegExp(':', 'g')) || [])\r\n                  .length >= 2;\r\n              if (\r\n                atleas2DoubleDots &&\r\n                localPathname.search(badModelsNextToEachOther) !== -1\r\n              ) {\r\n                throw new Error(`\r\n\r\nBad rest model: ${localPathname}\r\n\r\nDo not create rest models like this:    /book/author/:bookid/:authorid\r\nInstead use nested approach:            /book/:bookid/author/:authorid\r\n            `);\r\n              }\r\n              //#endregion\r\n\r\n              let options: ResourceOptions = resourceOptions;\r\n              options = options || {};\r\n\r\n              options.responseMapping = options.responseMapping || {};\r\n\r\n              options = {\r\n                ...options,\r\n                ...(_.isFunction(overrideOptions)\r\n                  ? overrideOptions(options)\r\n                  : overrideOptions || {}),\r\n              };\r\n\r\n              if (interpolateParams) {\r\n                // console.log({ interpolateParams });\r\n                // interpolate args\r\n                let pathNameInterpolated = interpolateParamsToUrl(\r\n                  interpolateParams,\r\n                  localUrl.pathname,\r\n                );\r\n                // console.log(\r\n                //   `interpolated ${pathNameInterpolated}, url ${url.toString()}`,\r\n                // );\r\n                localUrl = new URL(\r\n                  `${localUrl.origin}/${pathNameInterpolated}`,\r\n                );\r\n              }\r\n\r\n              const headers: RestHeaders = RestHeaders.from(options.headers);\r\n\r\n              options.strategy = options.strategy || 'http';\r\n\r\n              options.defaultHeadersProfile =\r\n                options.defaultHeadersProfile || 'APPLICATION_JSON';\r\n\r\n              if (options.defaultHeadersProfile) {\r\n                DEFAULT_HEADERS[options.defaultHeadersProfile].forEach(\r\n                  (values, name) => {\r\n                    values.forEach(headerValue =>\r\n                      headers.set(name, headerValue),\r\n                    );\r\n                  },\r\n                );\r\n              }\r\n\r\n              if (options.strategy === 'http') {\r\n                return new ResourceResponseHttp(\r\n                  methodName,\r\n                  localUrl.origin,\r\n                  localUrl.pathname,\r\n                  options,\r\n                  body,\r\n                  urlParams,\r\n                  fetchOptions,\r\n                  isArray,\r\n                  headers,\r\n                  globalInterceptors,\r\n                  methodsInterceptors,\r\n                );\r\n              } else if (options.strategy === 'ipc-electron') {\r\n                // TODO later\r\n              } else if (options.strategy === 'js-mock') {\r\n                // TODO later\r\n              }\r\n            };\r\n          }\r\n          return methodsObj as any;\r\n        }",
+      "value": "<T>(\n          isArray = false,\n        ): {\n          [method in CoreModels.HttpMethod]: (\n            item?: T,\n            urlParams?: UrlParams[],\n            fetchOptions?: Ng2RestFetchRequestConfig,\n          ) => ResourceResponse<T>;\n        } => {\n          const methodsObj = {};\n          for (const methodName of CoreModels.HttpMethodArr) {\n            methodsObj[methodName] = (\n              body?: MODEL,\n              urlParams?: UrlParams[],\n              fetchOptions?: Ng2RestFetchRequestConfig,\n            ) => {\n              let localPathname = pathnameModel;\n              if (!localPathname.startsWith('/')) {\n                localPathname = `/${localPathname}`;\n              }\n              let localOriginUrl = originUrl;\n              if (localOriginUrl.endsWith('/')) {\n                localOriginUrl = localOriginUrl.replace(/\\/$/, '');\n              }\n\n              let localUrl: URL = new URL(`${localOriginUrl}${localPathname}`);\n\n              //#region validate pathname model\n              const badRestRegEX = new RegExp('((\\/:)[a-z]+)+', 'g');\n              const matchArr = localPathname.match(badRestRegEX) || [];\n              const badModelsNextToEachOther = matchArr.join();\n              const atleas2DoubleDots =\n                (badModelsNextToEachOther.match(new RegExp(':', 'g')) || [])\n                  .length >= 2;\n              if (\n                atleas2DoubleDots &&\n                localPathname.search(badModelsNextToEachOther) !== -1\n              ) {\n                throw new Error(`\n\nBad rest model: ${localPathname}\n\nDo not create rest models like this:    /book/author/:bookid/:authorid\nInstead use nested approach:            /book/:bookid/author/:authorid\n            `);\n              }\n              //#endregion\n\n              let options: ResourceOptions = resourceOptions;\n              options = options || {};\n\n              options.responseMapping = options.responseMapping || {};\n\n              options = {\n                ...options,\n                ...(_.isFunction(overrideOptions)\n                  ? overrideOptions(options)\n                  : overrideOptions || {}),\n              };\n\n              if (interpolateParams) {\n                // console.log({ interpolateParams });\n                // interpolate args\n                let pathNameInterpolated = interpolateParamsToUrl(\n                  interpolateParams,\n                  localUrl.pathname,\n                );\n                // console.log(\n                //   `interpolated ${pathNameInterpolated}, url ${url.toString()}`,\n                // );\n                localUrl = new URL(\n                  `${localUrl.origin}/${pathNameInterpolated}`,\n                );\n              }\n\n              const headers: RestHeaders = RestHeaders.from(options.headers);\n\n              options.strategy = options.strategy || 'http';\n\n              options.defaultHeadersProfile =\n                options.defaultHeadersProfile || 'APPLICATION_JSON';\n\n              if (options.defaultHeadersProfile) {\n                DEFAULT_HEADERS[options.defaultHeadersProfile].forEach(\n                  (values, name) => {\n                    values.forEach(headerValue =>\n                      headers.set(name, headerValue),\n                    );\n                  },\n                );\n              }\n\n              if (options.strategy === 'http') {\n                return new ResourceResponseHttp(\n                  methodName,\n                  localUrl.origin,\n                  localUrl.pathname,\n                  options,\n                  body,\n                  urlParams,\n                  fetchOptions,\n                  isArray,\n                  headers,\n                  globalInterceptors,\n                  methodsInterceptors,\n                );\n              } else if (options.strategy === 'ipc-electron') {\n                // TODO later\n              } else if (options.strategy === 'js-mock') {\n                // TODO later\n              }\n            };\n          }\n          return methodsObj as any;\n        }",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#methodsObj": {
@@ -8049,7 +8049,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"C:/Users/darek/projects/npm/taon-dev/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
+        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
         "symbolIds": []
       },
       "taonCategory": "other"
@@ -8268,7 +8268,7 @@
         "text": "boolean",
         "symbolIds": []
       },
-      "value": "(badModelsNextToEachOther.match(new RegExp(':', 'g')) || [])\r\n                  .length >= 2",
+      "value": "(badModelsNextToEachOther.match(new RegExp(':', 'g')) || [])\n                  .length >= 2",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#options": {
@@ -8332,7 +8332,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "interpolateParamsToUrl(\r\n                  interpolateParams,\r\n                  localUrl.pathname,\r\n                )",
+      "value": "interpolateParamsToUrl(\n                  interpolateParams,\n                  localUrl.pathname,\n                )",
       "taonCategory": "other"
     },
     "src/lib/ng2-rest.ts#methodsRes": {
@@ -8495,12 +8495,12 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
+        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
         "symbolIds": [
           "src/lib/ng2-rest.ts#__object"
         ]
       },
-      "value": "Resource.create(\r\n    'https://api.restful-api.dev',\r\n    '/user/:user/:author',\r\n  )",
+      "value": "Resource.create(\n    'https://api.restful-api.dev',\n    '/user/:user/:author',\n  )",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#arrRest": {
@@ -8528,7 +8528,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
+        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
         "symbolIds": [
           "src/lib/ng2-rest.ts#__object"
         ]
@@ -8561,12 +8561,12 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
+        "text": "{ model: <INTERPOLATE_ARGS = {}>(interpolateParams?: INTERPOLATE_ARGS, overrideOptions?: ResourceOptions | ((options: ResourceOptions) => ResourceOptions)) => { get: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; post: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; put: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; delete: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; patch: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; head: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; jsonp: (item?: any, urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any, any>; array: { get: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; post: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; put: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; delete: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; patch: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; head: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; jsonp: (item?: any[], urlParams?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").UrlParams[], fetchOptions?: import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").Ng2RestFetchRequestConfig) => import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").ResourceResponse<any[], any>; }; }; }",
         "symbolIds": [
           "src/lib/ng2-rest.ts#__object"
         ]
       },
-      "value": "Resource.create(\r\n    'https://api.restful-api.dev',\r\n    '/objects/:id',\r\n  )",
+      "value": "Resource.create(\n    'https://api.restful-api.dev',\n    '/objects/:id',\n  )",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#respArr": {
@@ -8594,7 +8594,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").HttpResponse<any[]>",
+        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").HttpResponse<any[]>",
         "symbolIds": [
           "src/lib/ng2-rest.ts#HttpResponse"
         ]
@@ -8627,7 +8627,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").HttpResponse<any>",
+        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/ng2-rest\").HttpResponse<any>",
         "symbolIds": [
           "src/lib/ng2-rest.ts#HttpResponse"
         ]
@@ -8690,7 +8690,7 @@
       "decorators": [
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping<AuthorNested>(() => ({\r\n  '': AuthorNested,\r\n  friend: AuthorNested,\r\n  friendOther: AuthorNested,\r\n}))"
+          "expression": "DefaultMapping<AuthorNested>(() => ({\n  '': AuthorNested,\n  friend: AuthorNested,\n  friendOther: AuthorNested,\n}))"
         },
         {
           "name": "CLASS.NAME",
@@ -8733,7 +8733,7 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': DecoratedAuthor,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': DecoratedAuthor,\n}))"
         }
       ],
       "modifiers": [],
@@ -8813,7 +8813,7 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': Book,\r\n  author: Author,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': Book,\n  author: Author,\n}))"
         }
       ],
       "modifiers": [],
@@ -8893,11 +8893,11 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': DecoratedUser,\r\n  book: Book,\r\n  'book.author': Author,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': DecoratedUser,\n  book: Book,\n  'book.author': Author,\n}))"
         },
         {
           "name": "DefaultModel",
-          "expression": "DefaultModel<DecoratedUser>(() => ({\r\n  age: 18,\r\n  'book.author.name': 'Unknown',\r\n}))"
+          "expression": "DefaultModel<DecoratedUser>(() => ({\n  age: 18,\n  'book.author.name': 'Unknown',\n}))"
         }
       ],
       "modifiers": [],
@@ -9036,13 +9036,13 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"c:/Users/darek/projects/npm/taon-dev/ng2-rest/src/lib/new-mapping\").EncodeSchemaString<any>",
+        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/ng2-rest/src/lib/new-mapping\").EncodeSchemaString<any>",
         "symbolIds": [
           "src/lib/new-mapping.ts#EncodeSchemaString",
           "src/lib/new-mapping.ts#__type"
         ]
       },
-      "value": "decodeMappingForHeaderJson(array as any, {\r\n      useFirstArrayItemClassNameForAllElements: true,\r\n    })",
+      "value": "decodeMappingForHeaderJson(array as any, {\n      useFirstArrayItemClassNameForAllElements: true,\n    })",
       "taonCategory": "other"
     },
     "src/lib/new-mapping-decode.test.ts#array": {
@@ -9238,7 +9238,7 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': Author,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': Author,\n}))"
         }
       ],
       "modifiers": [],
@@ -9318,7 +9318,7 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': Book,\r\n  author: Author,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': Book,\n  author: Author,\n}))"
         }
       ],
       "modifiers": [],
@@ -9398,11 +9398,11 @@
         },
         {
           "name": "DefaultMapping",
-          "expression": "DefaultMapping(() => ({\r\n  '': DecoratedUser,\r\n  book: Book,\r\n  'book.author': Author,\r\n}))"
+          "expression": "DefaultMapping(() => ({\n  '': DecoratedUser,\n  book: Book,\n  'book.author': Author,\n}))"
         },
         {
           "name": "DefaultModel",
-          "expression": "DefaultModel<DecoratedUser>(() => ({\r\n  age: 18,\r\n  'book.author.name': 'Unknown',\r\n}))"
+          "expression": "DefaultModel<DecoratedUser>(() => ({\n  age: 18,\n  'book.author.name': 'Unknown',\n}))"
         }
       ],
       "modifiers": [],
@@ -9515,7 +9515,7 @@
           "src/lib/new-mapping-encode.test.ts#raw"
         ]
       },
-      "value": "{\r\n      book: {\r\n        author: {\r\n          name: 'X',\r\n        },\r\n      },\r\n    }",
+      "value": "{\n      book: {\n        author: {\n          name: 'X',\n        },\n      },\n    }",
       "taonCategory": "other"
     },
     "src/lib/new-mapping-encode.test.ts#result": {
@@ -9608,7 +9608,7 @@
           "src/lib/new-mapping-encode.test.ts#User"
         ]
       },
-      "value": "encodeMapping<User>(raw, {\r\n      '': 'DecoratedUser',\r\n      'book.author': 'Author',\r\n    })",
+      "value": "encodeMapping<User>(raw, {\n      '': 'DecoratedUser',\n      'book.author': 'Author',\n    })",
       "taonCategory": "other"
     },
     "src/lib/new-mapping-encode.test.ts#headerSchema": {
@@ -9651,7 +9651,7 @@
           "src/lib/new-mapping-encode.test.ts#headerSchema"
         ]
       },
-      "value": "{\r\n      '': 'DecoratedUser',\r\n    }",
+      "value": "{\n      '': 'DecoratedUser',\n    }",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.test.ts#User": {
@@ -9744,7 +9744,7 @@
           "src/lib/new-mapping.test.ts#input"
         ]
       },
-      "value": "{\r\n      firstName: 'Dariusz',\r\n      fullName: 'THIS SHOULD NOT OVERRIDE GETTER',\r\n    }",
+      "value": "{\n      firstName: 'Dariusz',\n      fullName: 'THIS SHOULD NOT OVERRIDE GETTER',\n    }",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.test.ts#result": {
@@ -9797,7 +9797,7 @@
           "src/lib/new-mapping.test.ts#User"
         ]
       },
-      "value": "encodeMapping<User>(\r\n      {\r\n        name: 'Dariusz',\r\n        displayName: 'serialized-display-name',\r\n      },\r\n      {\r\n        '': User,\r\n      },\r\n    )",
+      "value": "encodeMapping<User>(\n      {\n        name: 'Dariusz',\n        displayName: 'serialized-display-name',\n      },\n      {\n        '': User,\n      },\n    )",
       "taonCategory": "other"
     },
     "src/lib/new-mapping.test.ts#BaseEntity": {
@@ -10488,7 +10488,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "express.Request<import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/@types/express-serve-static-core/index\").ParamsDictionary, any, any, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/@types/qs/index\").ParsedQs, Record<string, any>>",
+        "text": "express.Request<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/express-serve-static-core/index\").ParamsDictionary, any, any, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/qs/index\").ParsedQs, Record<string, any>>",
         "symbolIds": []
       }
     },
@@ -10708,7 +10708,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "Can be used with `Taon.Response<T>`.\r\n\r\nJSON response is parsed and mapped to the expected Taon response type.",
+        "description": "Can be used with `Taon.Response<T>`.\n\nJSON response is parsed and mapped to the expected Taon response type.",
         "tags": []
       },
       "decorators": [],
@@ -10764,7 +10764,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "Can be used with `Taon.Response<Document>`.\r\n\r\nMainly useful in browser environments.",
+        "description": "Can be used with `Taon.Response<Document>`.\n\nMainly useful in browser environments.",
         "tags": []
       },
       "decorators": [],
@@ -10792,7 +10792,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "Can be used with `Taon.Response<ReadableStream<Uint8Array>>`.\r\n\r\nUseful for large files, videos, downloads, and other responses\r\nthat should not be fully buffered in memory.",
+        "description": "Can be used with `Taon.Response<ReadableStream<Uint8Array>>`.\n\nUseful for large files, videos, downloads, and other responses\nthat should not be fully buffered in memory.",
         "tags": []
       },
       "decorators": [],
@@ -12534,7 +12534,7 @@
             {
               "name": "method",
               "type": {
-                "text": "import(\"C:/Users/darek/projects/npm/taon-dev/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
+                "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
                 "symbolIds": []
               },
               "optional": false,
@@ -12709,7 +12709,7 @@
             {
               "name": "method",
               "type": {
-                "text": "import(\"C:/Users/darek/projects/npm/taon-dev/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
+                "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
                 "symbolIds": []
               },
               "optional": false,
@@ -13088,7 +13088,7 @@
             {
               "name": "httpMethodName",
               "type": {
-                "text": "import(\"C:/Users/darek/projects/npm/taon-dev/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
+                "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").UtilsHttp.Method",
                 "symbolIds": []
               },
               "optional": false,
@@ -13669,7 +13669,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "✅ Observable owns AbortController:\r\n- subscribe starts request\r\n- unsubscribe aborts request\r\n- shareReplay shares the same in-flight request among subscribers",
+        "description": "✅ Observable owns AbortController:\n- subscribe starts request\n- unsubscribe aborts request\n- shareReplay shares the same in-flight request among subscribers",
         "tags": []
       },
       "decorators": [],

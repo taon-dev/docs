@@ -52,37 +52,39 @@ codeblock13: "charge.dispute.closed",
 // @taonSkipNextLineCut
 codeblock14: "invoice.payment_succeeded",
 // @taonSkipNextLineCut
-codeblock15: "cancel_url",
+codeblock15: "invoice.payment_succeeded",
 // @taonSkipNextLineCut
-codeblock16: "past_due",
+codeblock16: "cancel_url",
 // @taonSkipNextLineCut
-codeblock17: "purchaseEligibility: { canAdd, reason }",
+codeblock17: "past_due",
 // @taonSkipNextLineCut
-codeblock18: "node --test src/tests/e-commerce-lifecycle.test.cjs\n",
+codeblock18: "purchaseEligibility: { canAdd, reason }",
 // @taonSkipNextLineCut
-codeblock18Html: "node --<span class=\"hljs-built_in\">test</span> src/tests/e-commerce-lifecycle.test.cjs\n",
+codeblock19: "node --test src/tests/e-commerce-lifecycle.test.cjs\n",
 // @taonSkipNextLineCut
-codeblock19: "TaonCourseComponent",
+codeblock19Html: "node --<span class=\"hljs-built_in\">test</span> src/tests/e-commerce-lifecycle.test.cjs\n",
 // @taonSkipNextLineCut
-codeblock20: "TaonCourseTabsComponent",
+codeblock20: "TaonCourseComponent",
 // @taonSkipNextLineCut
-codeblock21: "<taon-course-tabs>\n  <taon-course\n    publicCoursePostSlug=\"bachatap1public\"\n    privateCoursePostSlug=\"bachatap1private\"\n    [context]=\"context\" />\n  <taon-course\n    publicCoursePostSlug=\"bachatap2public\"\n    privateCoursePostSlug=\"bachatap2private\"\n    [context]=\"context\" />\n</taon-course-tabs>\n",
+codeblock21: "TaonCourseTabsComponent",
 // @taonSkipNextLineCut
-codeblock21Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course-tabs</span>&gt;</span>\n  <span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course</span>\n    <span class=\"hljs-attr\">publicCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap1public&quot;</span>\n    <span class=\"hljs-attr\">privateCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap1private&quot;</span>\n    [<span class=\"hljs-attr\">context</span>]=<span class=\"hljs-string\">&quot;context&quot;</span> /&gt;</span>\n  <span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course</span>\n    <span class=\"hljs-attr\">publicCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap2public&quot;</span>\n    <span class=\"hljs-attr\">privateCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap2private&quot;</span>\n    [<span class=\"hljs-attr\">context</span>]=<span class=\"hljs-string\">&quot;context&quot;</span> /&gt;</span>\n<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">taon-course-tabs</span>&gt;</span>\n",
+codeblock22: "<taon-course-tabs>\n  <taon-course\n    publicCoursePostSlug=\"bachatap1public\"\n    privateCoursePostSlug=\"bachatap1private\"\n    [context]=\"context\" />\n  <taon-course\n    publicCoursePostSlug=\"bachatap2public\"\n    privateCoursePostSlug=\"bachatap2private\"\n    [context]=\"context\" />\n</taon-course-tabs>\n",
 // @taonSkipNextLineCut
-codeblock22: "taon-course",
+codeblock22Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course-tabs</span>&gt;</span>\n  <span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course</span>\n    <span class=\"hljs-attr\">publicCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap1public&quot;</span>\n    <span class=\"hljs-attr\">privateCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap1private&quot;</span>\n    [<span class=\"hljs-attr\">context</span>]=<span class=\"hljs-string\">&quot;context&quot;</span> /&gt;</span>\n  <span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">taon-course</span>\n    <span class=\"hljs-attr\">publicCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap2public&quot;</span>\n    <span class=\"hljs-attr\">privateCoursePostSlug</span>=<span class=\"hljs-string\">&quot;bachatap2private&quot;</span>\n    [<span class=\"hljs-attr\">context</span>]=<span class=\"hljs-string\">&quot;context&quot;</span> /&gt;</span>\n<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">taon-course-tabs</span>&gt;</span>\n",
 // @taonSkipNextLineCut
-codeblock23: "context",
+codeblock23: "taon-course",
 // @taonSkipNextLineCut
-codeblock24: "refreshContext()",
+codeblock24: "context",
 // @taonSkipNextLineCut
-codeblock25: "TaonAuthContextRepository",
+codeblock25: "refreshContext()",
 // @taonSkipNextLineCut
-codeblock26: "TaonCourseController",
+codeblock26: "TaonAuthContextRepository",
 // @taonSkipNextLineCut
-codeblock27: "TaonECommerceAbstractContext",
+codeblock27: "TaonCourseController",
 // @taonSkipNextLineCut
-codeblock28: "preload=\"none\""
+codeblock28: "TaonECommerceAbstractContext",
+// @taonSkipNextLineCut
+codeblock29: "preload=\"none\""
   };
 
   headings: DocsHeading[] = [

@@ -1,26 +1,56 @@
-<article  class="taon-md-doc"><h1 id="taon-project-instructions" translate="" [translate-t]="t">Taon project instructions</h1>
-<p translate="" [translate-t]="t">This project uses Taon. Read the applicable reference before changing code, and
-verify framework behavior against the implementation when a guide does not
-cover it.</p>
-<h2 id="core-rules" translate="" [translate-t]="t">Core rules</h2>
+<article  class="taon-md-doc"><h1 id="taon-project-instructions" translate="" [translate-t]="t">Taon Project Instructions</h1>
+<p translate="" [translate-t]="t">This workspace uses Taon, an isomorphic TypeScript framework and CLI supporting standalone projects and multi-project containers.</p>
+<p translate="" [translate-t]="t">Before making any changes, read the <a [href]="baseHref + &quot;/.ai/rules/general.md&quot;">General rules</a>. These rules define project discovery, search boundaries, modification permissions, and allowed Taon CLI operations.</p>
+<p translate="" [translate-t]="t">Read the applicable framework references before implementing functionality, and verify framework behavior against the actual implementation when the documentation does not cover it.</p>
+<h2 id="project-discovery" translate="" [translate-t]="t">Project Discovery</h2>
+<p><span translate="" [translate-t]="t">Before starting implementation, identify the current Taon project type by reading its root </span><code>{{ context.codeblock0 }}</code><span translate="" [translate-t]="t">.</span></p>
+<h3 id="container-project-container"><span translate="" [translate-t]="t">Container project (</span><code>{{ context.codeblock1 }}</code><span translate="" [translate-t]="t">)</span></h3>
 <ul>
-<li>Run <code>{{ context.codeblock0 }}</code> in the root directory of each affected standalone
-Taon project before making source-code changes.</li>
-<li>Run it only once per project during the current task.</li>
-<li>Do not repeat initialization unless required to resolve a build,
-configuration, or project initialization issue.</li>
-<li>After initialization, read the updated <code>{{ context.codeblock1 }}</code> instructions before
-proceeding with implementation.</li>
-<li>Do not install dependencies with <code>{{ context.codeblock2 }}</code> or <code>{{ context.codeblock3 }}</code>; use the
-Taon project workflow.</li>
-<li>Make application changes in <code>{{ context.codeblock4 }}</code>, preserve Taon patterns and generated
-files, and do not reformat unrelated code.</li>
-<li>Reuse existing classes and helpers. Do not replace Taon conventions with
-conventional Angular, Express, or TypeORM patterns without checking the
-project guidance first.</li>
+<li>Read <code>{{ context.codeblock2 }}</code> to discover declared child projects.</li>
+<li>Resolve child projects using their <code>{{ context.codeblock3 }}</code>.</li>
+<li>Recursively discover nested containers when necessary.</li>
+<li>Identify all standalone projects relevant to the requested task.</li>
+<li>Search across relevant standalone projects when investigating shared functionality, dependencies, architecture, or existing implementations.</li>
+<li>Do not assume that the task is limited to a single Git repository.</li>
+<li>Do not treat the container itself as a standalone application or library.</li>
 </ul>
-<h2 id="references" translate="" [translate-t]="t">References</h2>
+<h3 id="standalone-project-isomorphic-lib"><span translate="" [translate-t]="t">Standalone project (</span><code>{{ context.codeblock4 }}</code><span translate="" [translate-t]="t">)</span></h3>
 <ul>
+<li>Treat <code>{{ context.codeblock5 }}</code> as the source-code root.</li>
+<li>Restrict recursive source-code searches to <code>{{ context.codeblock6 }}</code>.</li>
+<li>Read known metadata, configuration, and <code>{{ context.codeblock7 }}</code> reference files directly when necessary.</li>
+<li>Do not recursively search the entire project directory.</li>
+<li>Do not search generated output, dependency trees, or unrelated repositories.</li>
+</ul>
+<p translate="" [translate-t]="t">Follow the <a [href]="baseHref + &quot;/.ai/rules/general.md&quot;">General rules</a> for the complete project discovery and search policy.</p>
+<h2 id="project-initialization" translate="" [translate-t]="t">Project Initialization</h2>
+<p translate="" [translate-t]="t">Before making source-code changes:</p>
+<ul>
+<li>Run <code>{{ context.codeblock8 }}</code> in the root directory of each affected standalone Taon project.</li>
+<li>Run initialization only once per project during the current task.</li>
+<li>Do not initialize unrelated projects that are only being inspected as references.</li>
+<li>Do not repeat initialization unless required to resolve a build, configuration, or project initialization issue.</li>
+<li>After initialization, read the updated <code>{{ context.codeblock9 }}</code> instructions of the affected project before proceeding with implementation.</li>
+</ul>
+<p translate="" [translate-t]="t">Projects discovered or added to the implementation scope later in the task must follow the same initialization procedure.</p>
+<h2 id="core-development-rules" translate="" [translate-t]="t">Core Development Rules</h2>
+<ul>
+<li>Follow the search and modification boundaries defined in the <a [href]="baseHref + &quot;/.ai/rules/general.md&quot;">General rules</a>.</li>
+<li>Restrict manual file modifications to <code>{{ context.codeblock10 }}</code> of the affected standalone projects unless explicitly authorized otherwise.</li>
+<li>Preserve Taon architecture, conventions, and framework-managed files.</li>
+<li>Reuse existing classes, components, services, types, and helpers.</li>
+<li>Do not duplicate reusable functionality across projects.</li>
+<li>Keep shared functionality in the appropriate reusable project and application-specific functionality in the consuming application.</li>
+<li>Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the applicable Taon guidance first.</li>
+<li>Do not reformat, refactor, or modify unrelated code.</li>
+<li>Do not install or update dependencies using npm, Yarn, pnpm, Bun, or other package managers without explicit user authorization.</li>
+<li>Use the Taon CLI as the primary tool for development, formatting, testing, building, linking, translation extraction, and other supported development workflows.</li>
+</ul>
+<p translate="" [translate-t]="t">Framework-managed changes performed by authorized Taon CLI commands are governed by the exceptions defined in the General rules.</p>
+<h2 id="references" translate="" [translate-t]="t">References</h2>
+<p translate="" [translate-t]="t">Read the references relevant to the current task.</p>
+<ul>
+<li><a [href]="baseHref + &quot;/.ai/rules/general.md&quot;">General rules</a></li>
 <li><a [href]="baseHref + &quot;/.ai/docs/architecture.md&quot;">Architecture and runtime targets</a></li>
 <li><a [href]="baseHref + &quot;/.ai/docs/taon-building-blocks/contexts.md&quot;">Taon contexts</a></li>
 <li><a [href]="baseHref + &quot;/.ai/docs/isomorphic-code-regions.md&quot;">Isomorphic code regions</a></li>
@@ -28,15 +58,59 @@ project guidance first.</li>
 <li><a [href]="baseHref + &quot;/.ai/rules/&quot;">Coding rules</a></li>
 <li><a [href]="baseHref + &quot;/.ai/rules/testing.md&quot;">Testing</a></li>
 <li><a [href]="baseHref + &quot;/.ai/examples/&quot;">Canonical examples</a></li>
+<li><a href="https://taon.dev">Official Taon documentation</a></li>
+<li><a href="https://github.com/darekf77/tnp/blob/master/docs/COMMANDS.md">Taon CLI command reference</a></li>
 </ul>
-<h2 id="existing-code-and-verification" translate="" [translate-t]="t">Existing code and verification</h2>
-<p><span translate="" [translate-t]="t">Before creating an abstraction, search </span><code>{{ context.codeblock5 }}</code><span translate="" [translate-t]="t"> for an equivalent implementation.
-For Taon CLI workflows, see the
-<a href="https://github.com/darekf77/tnp/blob/master/docs/COMMANDS.md">CLI command guide</a>.</span></p>
-<p translate="" [translate-t]="t">The project's tests and the Taon Testbench are useful for runtime-specific
-examples; do not assume that Node.js, WebSQL, and Cloudflare Worker support are
-interchangeable.</p>
-<p translate="" [translate-t]="t">After code changes, run the smallest relevant test or build available in the
-project. Do not claim a command or runtime behavior is verified unless it was
-checked against source or a working example.</p>
+<p><span translate="" [translate-t]="t">When working across multiple standalone projects, also consult their project-specific </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> instructions.</span></p>
+<p translate="" [translate-t]="t">Do not assume that instructions from one standalone project necessarily apply to every other project in the container.</p>
+<h2 id="existing-code-and-reusable-functionality" translate="" [translate-t]="t">Existing Code and Reusable Functionality</h2>
+<p translate="" [translate-t]="t">Before introducing a new abstraction, component, service, helper, or architectural pattern, search for an equivalent implementation within the permitted search scope.</p>
+<p><span translate="" [translate-t]="t">When operating inside a standalone project, search its </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> directory.</span></p>
+<p><span translate="" [translate-t]="t">When operating inside a container, search the </span><code>{{ context.codeblock13 }}</code><span translate="" [translate-t]="t"> directories of relevant standalone projects discovered through the </span><code>{{ context.codeblock14 }}</code><span translate="" [translate-t]="t"> hierarchy.</span></p>
+<p translate="" [translate-t]="t">Prefer existing Taon implementations over introducing new solutions to problems that have already been solved elsewhere in the workspace.</p>
+<p translate="" [translate-t]="t">When a reusable implementation exists in another project, determine whether it should be reused, extended, or referenced rather than duplicated.</p>
+<p translate="" [translate-t]="t">Always verify that the existing implementation is compatible with the intended runtime target.</p>
+<h2 id="runtime-compatibility" translate="" [translate-t]="t">Runtime Compatibility</h2>
+<p translate="" [translate-t]="t">Taon supports multiple runtime environments, including:</p>
+<ul>
+<li>Node.js</li>
+<li>Angular and browser environments</li>
+<li>Browser-hosted backend and WebSQL environments</li>
+<li>Cloudflare Workers</li>
+</ul>
+<p translate="" [translate-t]="t">Do not assume that APIs, database capabilities, filesystem access, or runtime behavior are interchangeable between these environments.</p>
+<p translate="" [translate-t]="t">Respect Taon's isomorphic code regions and runtime-specific implementations.</p>
+<p translate="" [translate-t]="t">Use existing project tests, canonical examples, and the Taon Testbench as references when investigating runtime-specific behavior.</p>
+<p translate="" [translate-t]="t">When documentation is incomplete, verify the behavior against the actual framework implementation within the permitted search scope.</p>
+<h2 id="translation-maintenance" translate="" [translate-t]="t">Translation Maintenance</h2>
+<p translate="" [translate-t]="t">When introducing or modifying user-visible text:</p>
+<ul>
+<li>Follow the project's existing translation conventions.</li>
+<li>Extract translations using the appropriate Taon CLI command.</li>
+<li>Update translations for all languages supported by the affected project.</li>
+<li>Apply translation rules regardless of the original text's language.</li>
+<li>Preserve placeholders, interpolation expressions, and formatting.</li>
+</ul>
+<p translate="" [translate-t]="t">Follow the translation and file modification permissions defined in the General rules.</p>
+<h2 id="implementation-verification" translate="" [translate-t]="t">Implementation Verification</h2>
+<p translate="" [translate-t]="t">After making source-code changes:</p>
+<ul>
+<li>Format the affected code using the appropriate Taon CLI command.</li>
+<li>Run the smallest relevant test or build that provides meaningful verification.</li>
+<li>Verify affected consuming projects when changing shared functionality or public APIs.</li>
+<li>Resolve errors introduced by your implementation.</li>
+<li>Distinguish pre-existing failures from newly introduced failures.</li>
+<li>Verify that all manual modifications remain within the permitted source directories.</li>
+</ul>
+<p translate="" [translate-t]="t">Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked.</p>
+<p translate="" [translate-t]="t">Source-code inspection alone does not constitute successful runtime verification.</p>
+<p translate="" [translate-t]="t">Report any verification that could not be completed, including the reason.</p>
+<h2 id="working-principle" translate="" [translate-t]="t">Working Principle</h2>
+<p><span translate="" [translate-t]="t">Discover projects structurally through </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock16 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">Search selectively within the source directories of relevant standalone projects.</p>
+<p translate="" [translate-t]="t">Read applicable documentation and project-specific instructions.</p>
+<p translate="" [translate-t]="t">Reuse existing Taon functionality.</p>
+<p translate="" [translate-t]="t">Modify narrowly within the permitted source directories.</p>
+<p translate="" [translate-t]="t">Verify thoroughly using the Taon CLI.</p>
+<p translate="" [translate-t]="t">The <a [href]="baseHref + &quot;/.ai/rules/general.md&quot;">General rules</a> remain the authoritative source for search boundaries, modification permissions, and operational restrictions.</p>
 </article>

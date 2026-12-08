@@ -22,28 +22,70 @@ export class TaonDevDocsAgentsMdComponent extends TaonDocsPageComponent {
   public baseHref: string = '/';
   public context: any = {
 // @taonSkipNextLineCut
-codeblock0: "taon init",
+codeblock0: "taon.jsonc",
 // @taonSkipNextLineCut
-codeblock1: ".ai",
+codeblock1: "container",
 // @taonSkipNextLineCut
-codeblock2: "npm install",
+codeblock2: "linked-projects.json",
 // @taonSkipNextLineCut
-codeblock3: "yarn install",
+codeblock3: "relativeClonePath",
 // @taonSkipNextLineCut
-codeblock4: "/src",
+codeblock4: "isomorphic-lib",
 // @taonSkipNextLineCut
-codeblock5: "/src"
+codeblock5: "src/",
+// @taonSkipNextLineCut
+codeblock6: "src/",
+// @taonSkipNextLineCut
+codeblock7: ".ai",
+// @taonSkipNextLineCut
+codeblock8: "taon init",
+// @taonSkipNextLineCut
+codeblock9: ".ai",
+// @taonSkipNextLineCut
+codeblock10: "src/",
+// @taonSkipNextLineCut
+codeblock11: ".ai",
+// @taonSkipNextLineCut
+codeblock12: "src/",
+// @taonSkipNextLineCut
+codeblock13: "src/",
+// @taonSkipNextLineCut
+codeblock14: "linked-projects.json",
+// @taonSkipNextLineCut
+codeblock15: "taon.jsonc",
+// @taonSkipNextLineCut
+codeblock16: "linked-projects.json"
   };
 
   headings: DocsHeading[] = [
   {
     "id": "taon-project-instructions",
-    "title": "Taon project instructions",
+    "title": "Taon Project Instructions",
     "level": 1
   },
   {
-    "id": "core-rules",
-    "title": "Core rules",
+    "id": "project-discovery",
+    "title": "Project Discovery",
+    "level": 2
+  },
+  {
+    "id": "container-project-container",
+    "title": "Container project (container)",
+    "level": 3
+  },
+  {
+    "id": "standalone-project-isomorphic-lib",
+    "title": "Standalone project (isomorphic-lib)",
+    "level": 3
+  },
+  {
+    "id": "project-initialization",
+    "title": "Project Initialization",
+    "level": 2
+  },
+  {
+    "id": "core-development-rules",
+    "title": "Core Development Rules",
     "level": 2
   },
   {
@@ -52,8 +94,28 @@ codeblock5: "/src"
     "level": 2
   },
   {
-    "id": "existing-code-and-verification",
-    "title": "Existing code and verification",
+    "id": "existing-code-and-reusable-functionality",
+    "title": "Existing Code and Reusable Functionality",
+    "level": 2
+  },
+  {
+    "id": "runtime-compatibility",
+    "title": "Runtime Compatibility",
+    "level": 2
+  },
+  {
+    "id": "translation-maintenance",
+    "title": "Translation Maintenance",
+    "level": 2
+  },
+  {
+    "id": "implementation-verification",
+    "title": "Implementation Verification",
+    "level": 2
+  },
+  {
+    "id": "working-principle",
+    "title": "Working Principle",
     "level": 2
   }
 ];

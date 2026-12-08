@@ -25,6 +25,36 @@
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
       ]
     },
+    "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts": {
+      "id": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts",
+      "imports": [],
+      "exports": [
+        "EnUsTraslationOverrideSrcLibMyOrganizationProjTs"
+      ],
+      "symbolIds": [
+        "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs"
+      ]
+    },
+    "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts": {
+      "id": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts",
+      "imports": [],
+      "exports": [
+        "PlPlTraslationOverrideSrcLibMyOrganizationProjTs"
+      ],
+      "symbolIds": [
+        "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs"
+      ]
+    },
+    "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts": {
+      "id": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts",
+      "imports": [],
+      "exports": [
+        "DeDeTraslationOverrideSrcLibMyOrganizationProjTs"
+      ],
+      "symbolIds": [
+        "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs"
+      ]
+    },
     "src/lib/i18n/lib.translation.ts": {
       "id": "src/lib/i18n/lib.translation.ts",
       "imports": [
@@ -39,6 +69,12 @@
       "symbolIds": [
         "src/lib/i18n/lib.translation.ts#LibOverride"
       ]
+    },
+    "src/lib/index._auto-generated_.ts": {
+      "id": "src/lib/index._auto-generated_.ts",
+      "imports": [],
+      "exports": [],
+      "symbolIds": []
     },
     "src/lib/start-cli.ts": {
       "id": "src/lib/start-cli.ts",
@@ -64,12 +100,6 @@
       "exports": [
         "startCli"
       ],
-      "symbolIds": []
-    },
-    "src/lib/index._auto-generated_.ts": {
-      "id": "src/lib/index._auto-generated_.ts",
-      "imports": [],
-      "exports": [],
       "symbolIds": []
     },
     "src/lib/migrations/migrations_index._auto-generated_.ts": {
@@ -298,10 +328,106 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.2\"",
+        "text": "\"21.0.3\"",
         "symbolIds": []
       },
-      "value": "'21.0.2'",
+      "value": "'21.0.3'",
+      "taonCategory": "other"
+    },
+    "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs": {
+      "id": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "interface",
+      "fileId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts"
+      ],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [
+        "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs::property:\"en-US\""
+      ],
+      "signatures": [],
+      "taonCategory": "other"
+    },
+    "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs": {
+      "id": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "interface",
+      "fileId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts"
+      ],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [
+        "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs::property:\"pl-PL\""
+      ],
+      "signatures": [],
+      "taonCategory": "other"
+    },
+    "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs": {
+      "id": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "DeDeTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "interface",
+      "fileId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts",
+          "line": 3,
+          "column": 1
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts"
+      ],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [
+        "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs::property:\"de-DE\""
+      ],
+      "signatures": [],
       "taonCategory": "other"
     },
     "src/lib/i18n/lib.translation.ts#LibOverride": {
@@ -333,8 +459,13 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "any",
-        "symbolIds": []
+        "text": "LibOverride",
+        "symbolIds": [
+          "src/lib/i18n/lib.translation.ts#LibOverride",
+          "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+          "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+          "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs"
+        ]
       },
       "taonCategory": "other"
     },
@@ -353,7 +484,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "This class is for handling global arguments. *\r\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\r\n(lower case, camel case) .. so you don't need to worry about misspelling\r\narguments",
+        "description": "This class is for handling global arguments. *\nCli engine will parse: hello:world:from:global:arg to helloWorldFromGlobalArg\n(lower case, camel case) .. so you don't need to worry about misspelling\narguments",
         "tags": []
       },
       "decorators": [],
@@ -363,7 +494,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#$Global"
             ]
@@ -402,7 +533,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#__type",
               "src/lib/start-cli.ts#$Version"
@@ -445,7 +576,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "UtilsJson.getValue(\r\n      this.project.pathFor('package.json'),\r\n      'version',\r\n      {\r\n        defaultValue: '<not defined>',\r\n      },\r\n    )",
+      "value": "UtilsJson.getValue(\n      this.project.pathFor('package.json'),\n      'version',\n      {\n        defaultValue: '<not defined>',\n      },\n    )",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#startCli": {
@@ -645,6 +776,90 @@
     }
   },
   "members": {
+    "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs::property:\"en-US\"": {
+      "id": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs::property:\"en-US\"",
+      "ownerId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "\"en-US\"",
+      "kind": "property",
+      "visibility": "public",
+      "static": false,
+      "readonly": false,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts",
+        "line": 4,
+        "column": 3
+      },
+      "signatures": [],
+      "type": {
+        "text": "{ \"\": { \"My Translated Company Name!\"?: string; }; }",
+        "symbolIds": [
+          "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#__type"
+        ]
+      }
+    },
+    "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs::property:\"pl-PL\"": {
+      "id": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs::property:\"pl-PL\"",
+      "ownerId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "\"pl-PL\"",
+      "kind": "property",
+      "visibility": "public",
+      "static": false,
+      "readonly": false,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts",
+        "line": 4,
+        "column": 3
+      },
+      "signatures": [],
+      "type": {
+        "text": "{ \"\": { \"My Translated Company Name!\"?: string; }; }",
+        "symbolIds": [
+          "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#__type"
+        ]
+      }
+    },
+    "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs::property:\"de-DE\"": {
+      "id": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs::property:\"de-DE\"",
+      "ownerId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs",
+      "name": "\"de-DE\"",
+      "kind": "property",
+      "visibility": "public",
+      "static": false,
+      "readonly": false,
+      "optional": false,
+      "abstract": false,
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "location": {
+        "fileId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts",
+        "line": 4,
+        "column": 3
+      },
+      "signatures": [],
+      "type": {
+        "text": "{ \"\": { \"My Translated Company Name!\"?: string; }; }",
+        "symbolIds": [
+          "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#__type"
+        ]
+      }
+    },
     "src/lib/start-cli.ts#$Global::method:_": {
       "id": "src/lib/start-cli.ts#$Global::method:_",
       "ownerId": "src/lib/start-cli.ts#$Global",
@@ -688,7 +903,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "When you execute: `$ cli hello:world:from:global:arg`\r\n(or `$ cli helloWorldFromGlobalArg`)",
+        "description": "When you execute: `$ cli hello:world:from:global:arg`\n(or `$ cli helloWorldFromGlobalArg`)",
         "tags": []
       },
       "decorators": [],
@@ -776,6 +991,36 @@
   },
   "relations": [
     {
+      "fromId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs::property:\"en-US\"",
+      "toId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#__type",
+      "kind": "property-type"
+    },
+    {
+      "fromId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs::property:\"pl-PL\"",
+      "toId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#__type",
+      "kind": "property-type"
+    },
+    {
+      "fromId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs::property:\"de-DE\"",
+      "toId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#__type",
+      "kind": "property-type"
+    },
+    {
+      "fromId": "src/lib/i18n/lib.translation.ts#LibOverride",
+      "toId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "references"
+    },
+    {
+      "fromId": "src/lib/i18n/lib.translation.ts#LibOverride",
+      "toId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "references"
+    },
+    {
+      "fromId": "src/lib/i18n/lib.translation.ts#LibOverride",
+      "toId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs",
+      "kind": "references"
+    },
+    {
       "fromId": "src/lib/start-cli.ts#$Version",
       "toId": "src/lib/start-cli.ts#__type",
       "kind": "extends"
@@ -811,6 +1056,21 @@
       "moduleId": "src/lib/build-info._auto-generated_.ts",
       "name": "CURRENT_PACKAGE_VERSION",
       "symbolId": "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
+    },
+    {
+      "moduleId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts",
+      "name": "EnUsTraslationOverrideSrcLibMyOrganizationProjTs",
+      "symbolId": "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs"
+    },
+    {
+      "moduleId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts",
+      "name": "PlPlTraslationOverrideSrcLibMyOrganizationProjTs",
+      "symbolId": "src/lib/i18n/my-organization-proj.ts.pl-PL.i18n.data.ts#PlPlTraslationOverrideSrcLibMyOrganizationProjTs"
+    },
+    {
+      "moduleId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts",
+      "name": "DeDeTraslationOverrideSrcLibMyOrganizationProjTs",
+      "symbolId": "src/lib/i18n/my-organization-proj.ts.de-DE.i18n.data.ts#DeDeTraslationOverrideSrcLibMyOrganizationProjTs"
     },
     {
       "moduleId": "src/lib/i18n/lib.translation.ts",

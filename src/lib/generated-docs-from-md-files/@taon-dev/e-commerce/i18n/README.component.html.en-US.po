@@ -17,7 +17,7 @@ msgid "Configure Stripe's secret key and webhook signing secret in the server-si
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:6
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:77
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:82
 msgid "and"
 msgstr ""
 
@@ -37,122 +37,122 @@ msgstr ""
 msgid "Register these events on the <strong>same</strong> webhook endpoint:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:26
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:31
 msgid "is also accepted for existing Stripe configurations. Handlers retrieve current Stripe resources rather than trusting an older event's snapshot. Local webhook writes use serializable transactions, so failed processing rolls back and Stripe can retry. Checkout, subscription and invoice IDs identify existing records; replaying a checkout neither consumes a new cart nor extends a fixed-duration entitlement."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:32
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:37
 msgid "Expired checkouts cancel pending orders and release stock/purchase reservations. Cart items remain available for another checkout. Leaving Stripe through"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:34
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:39
 msgid "only displays a message; it does not cancel the order."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:35
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:40
 msgid "Canceling subscription renewal retains access through the paid period end; that deadline is enforced even if the final cancellation webhook is delayed. Actual cancellation, unpaid, paused and expired states remove access."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:38
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:43
 msgid "retains access during Stripe's retry/dunning window; configure Stripe's final failed-payment action to cancel or mark the subscription unpaid when that window ends. Invoices update payment history and reconcile the current subscription period and status, including when delivered before checkout completion."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:43
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:48
 msgid "Full refunds and full-amount lost disputes for normal/lifetime Checkout payments mark the order/payment refunded and revoke that order's entitlements. Partial refunds and partial lost disputes leave access intact. Other purchases and directly assigned permissions are not revoked. A refunded lifetime purchase can be purchased again."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:47
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:52
 msgid "Product presentation and eligibility"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:48
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:53
 msgid "Use the product editor's <strong>Link to post</strong> field to associate a CMS post. Published\npost titles, excerpts, public content and thumbnails enrich the product details\ndialog. Protected post bodies and video/audio/file attachments are not exposed\nby the sales preview. Product thumbnails reuse CMS storage/download tokens,\nincluding for posts whose full content requires purchase."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:53
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:58
 msgid "Product information opens a normal details dialog from Buy, Cart and Checkout; purchase, quantity and remove controls are separate. List thumbnails are bounded to 100px height, checkout thumbnails to 50px, preserving aspect ratio. Neither list downloads full post media attachments."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:57
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:62
 msgid "The backend exposes"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:57
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:62
 msgid "on suggested products. Its shared eligibility check is also used by cart mutations and checkout, enforcing singleton lifetime/subscription purchases, ownership/current subscriptions, pending reservations, stock, per-user limits, currency and recurring-checkout compatibility. Unavailable suggestions remain visible with a reason; cart changes refresh their eligibility. Lifetime and subscription cart quantities are always one."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:64
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:69
 msgid "Regression tests"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:65
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:70
 msgid "With the project's existing TypeScript dependency available:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:66
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock18, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
 #: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:71
-msgid "These tests load the actual isomorphic business methods with in-memory repositories and Stripe API doubles. They cover eligibility, webhook replays, out-of-order invoices/refunds, cancellation timing, retrying payments, refund access revocation and transactional rollback. They do not replace live Stripe or database integration testing."
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:76
+msgid "These tests load the actual isomorphic business methods with in-memory repositories and Stripe API doubles. They cover eligibility, webhook replays, out-of-order invoices/refunds, cancellation timing, retrying payments, refund access revocation and transactional rollback. They do not replace live Stripe or database integration testing."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:81
 msgid "Courses from CMS posts"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:77
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:82
 msgid "Import"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:77
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:82
 msgid "into the consuming Angular component. Both are standalone components exported by this package:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:79
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:84
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:84
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:89
 msgid "Use the same"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:84
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:89
 msgid "without the tabs wrapper for a large parent hero. Inside tabs the parent is the first clickable row. Tab labels follow the authorized parent, using its thumbnail when present and title otherwise. Material handles tab-header pagination on narrow screens."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:88
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:93
 msgid "Each root is an ordinary CMS post. Add lessons through its existing related-post\neditor; the components keep the order returned by CMS. Enable <strong>Apply permissions\nto related posts</strong> on the protected root so lessons inherit its permissions.\nLink the existing product to the protected root and configure its effective\npermissions as usual. No course table, special content types, or additional\npurchase rules are involved. A private slug is optional."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:94
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:99
 msgid "Bind"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:94
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:99
 msgid "to the latest authorization context emitted by the session button or session state service. Every replacement reloads access from the server, including login, logout and"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:96
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:101
 msgid "after authorization changes. The browser context is a refresh trigger, never an authorization credential. The server uses the session and entitlement-aware auth repository; it never trusts permissions supplied by a caller. Applications must use this package's"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:100
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:105
 msgid "override in their concrete Taon context, as for protected purchased CMS media. After a purchase is finalized, refresh the session context through the existing session API/state flow."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:103
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:108
 msgid "is registered by"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:103
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:108
 msgid ". It bridges the CMS's manager-only post/related-post endpoints to read-only course presentation using CMS effective permission inheritance and the CMS media read policy (published and unprotected, superuser, or a matching permission). Each lesson is checked separately, and unchecked nested relations are not returned. Missing/inaccessible previews produce a retryable error; a missing private root falls back to the preview with a notice. Inaccessible lessons are omitted with a notice."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:111
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:116
 msgid "Rows fetch only thumbnails initially. Video/audio rows instantiate the existing clean CMS renderer on demand ("
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:112
+#: src/lib/generated-docs-from-md-files/@taon-dev/e-commerce/README.component.html:117
 msgid "); attachments use CMS download links; text posts open the clean CMS renderer in a Material dialog. Context changes discard stale loads, close course dialogs, and remove old players."
 msgstr ""

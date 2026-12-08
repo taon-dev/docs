@@ -1,197 +1,186 @@
 <article  class="taon-md-doc"><h1 id="general-rules" translate="" [translate-t]="t">General Rules</h1>
-<h2 id="taon-project-structure" translate="" [translate-t]="t">Taon Project Structure</h2>
-<p translate="" [translate-t]="t" translate-html="">You are operating inside a <strong>Taon workspace</strong>. Taon projects do not necessarily follow a standard npm repository structure.</p>
-<p><span translate="" [translate-t]="t">Before making any changes, identify the relevant Taon project(s) and inspect their root </span><code>{{ context.codeblock0 }}</code><span translate="" [translate-t]="t">.</span></p>
-<h3 id="project-types" translate="" [translate-t]="t">Project Types</h3>
-<p translate="" [translate-t]="t">Taon has two project types.</p>
-<h4>Standalone project</h4>
-<p translate="" [translate-t]="t">A standalone project has:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock1, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-json hljs" [innerHTML]="context.codeblock1Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">in its root </span><code>{{ context.codeblock2 }}</code><span translate="" [translate-t]="t">.</span></p>
-<p translate="" [translate-t]="t">Characteristics:</p>
-<ul>
-<li>Application/library source code is located in <code>{{ context.codeblock3 }}</code>.</li>
-<li>It may be an independent Git repository.</li>
-<li>It may also exist inside a Taon container project.</li>
-<li>This is normally where production source-code changes should be made.</li>
-</ul>
-<h4>Container project</h4>
-<p translate="" [translate-t]="t">A container project has:</p>
+<h2 id="taon-workspace-structure" translate="" [translate-t]="t">Taon Workspace Structure</h2>
+<p translate="" [translate-t]="t" translate-html="">You are operating inside a <strong>Taon workspace</strong>. Taon projects do not necessarily follow a conventional npm repository or monorepo structure.</p>
+<p translate="" [translate-t]="t">Before implementing any changes:</p>
+<ol>
+<li>Identify the relevant Taon project or projects.</li>
+<li>Read the root <code>{{ context.codeblock0 }}</code> of each relevant project.</li>
+<li>Determine its project type.</li>
+<li>Discover child projects if the project is a container.</li>
+<li>Establish the allowed search and modification scope.</li>
+</ol>
+<p translate="" [translate-t]="t">Never assume that the current working directory is the standalone project that needs to be modified.</p>
+<h2 id="project-types" translate="" [translate-t]="t">Project Types</h2>
+<p><span translate="" [translate-t]="t">Taon has two project types, identified by the </span><code>{{ context.codeblock1 }}</code><span translate="" [translate-t]="t"> property in the project's root </span><code>{{ context.codeblock2 }}</code><span translate="" [translate-t]="t">.</span></p>
+<h3 id="standalone-project" translate="" [translate-t]="t">Standalone Project</h3>
+<p><span translate="" [translate-t]="t">A standalone project contains the following configuration in its root </span><code>{{ context.codeblock3 }}</code><span translate="" [translate-t]="t">:</span></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock4, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-json hljs" [innerHTML]="context.codeblock4Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">in its root </span><code>{{ context.codeblock5 }}</code><span translate="" [translate-t]="t">.</span></p>
 <p translate="" [translate-t]="t">Characteristics:</p>
 <ul>
-<li>It contains multiple <strong>standalone projects</strong> and/or other <strong>container projects</strong>.</li>
-<li>Treat child projects as separate Taon projects.</li>
-<li>A task may require inspecting or modifying multiple child projects.</li>
-<li><strong>Never create Git branches in a container project.</strong></li>
+<li>Application and library source code is located in <code>{{ context.codeblock5 }}</code>.</li>
+<li>It may be an independent Git repository.</li>
+<li>It may be located inside a Taon container project.</li>
+<li>It is the primary location for implementing application and library functionality.</li>
+<li>It is a leaf node in the Taon project hierarchy.</li>
 </ul>
-<p translate="" [translate-t]="t">When working from a high-level workspace containing multiple Taon projects, do not assume that the workspace root itself is the project being modified. Locate the appropriate standalone project first.</p>
-<hr>
-<h1 id="allowed-modification-scope" translate="" [translate-t]="t">Allowed Modification Scope</h1>
-<h2 id="source-files-only" translate="" [translate-t]="t">Source files only</h2>
-<p><span translate="" [translate-t]="t">Unless the user explicitly instructs otherwise in the current prompt, you may </span><strong></strong><span translate="" [translate-t]="t">.</span></p>
-<p translate="" [translate-t]="t">For example, if a task affects:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock7, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock7Html"></code></pre></div>
-<p translate="" [translate-t]="t">the allowed modification scope is:</p>
+<p><span translate="" [translate-t]="t">When searching for source code, recursively search only within its </span><code>{{ context.codeblock6 }}</code><span translate="" [translate-t]="t"> directory.</span></p>
+<p translate="" [translate-t]="t">Do not recursively search the entire standalone project directory.</p>
+<p translate="" [translate-t]="t">Known project metadata and configuration files may be read directly when necessary to understand the project or execute an appropriate Taon CLI command.</p>
+<h3 id="container-project" translate="" [translate-t]="t">Container Project</h3>
+<p><span translate="" [translate-t]="t">A container project contains the following configuration in its root </span><code>{{ context.codeblock7 }}</code><span translate="" [translate-t]="t">:</span></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock8, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock8Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">You may inspect files outside </span><code>{{ context.codeblock9 }}</code><span translate="" [translate-t]="t"> when necessary to understand the project, dependencies, architecture, configuration, or existing conventions.</span></p>
-<p translate="" [translate-t]="t" translate-html="">However, <strong>inspection does not grant permission to modify those files</strong>.</p>
-<h3 id="allowed" translate="" [translate-t]="t">Allowed</h3>
-<p translate="" [translate-t]="t">You may:</p>
+        </span><pre><code class="language-json hljs" [innerHTML]="context.codeblock8Html"></code></pre></div>
+<p translate="" [translate-t]="t">Characteristics:</p>
 <ul>
-<li>read files anywhere in the relevant workspace when needed for context</li>
-<li>create files inside the relevant project's <code>{{ context.codeblock10 }}</code></li>
-<li>modify files inside the relevant project's <code>{{ context.codeblock11 }}</code></li>
-<li>move files inside the relevant project's <code>{{ context.codeblock12 }}</code></li>
-<li>delete files inside the relevant project's <code>{{ context.codeblock13 }}</code> when required by the task</li>
-<li>inspect sibling projects to understand existing Taon patterns and implementations</li>
+<li>It organizes multiple Taon projects.</li>
+<li>It may contain standalone projects and nested container projects.</li>
+<li>Its child projects are explicitly declared in the root <code>{{ context.codeblock9 }}</code>.</li>
+<li>Each child project must be treated as an independent Taon project.</li>
+<li>A single task may involve multiple child projects.</li>
+<li>A container is an organizational boundary, not a standalone application or library.</li>
 </ul>
-<h3 id="forbidden" translate="" [translate-t]="t">Forbidden</h3>
-<p><span translate="" [translate-t]="t">Do not create, modify, move, or delete files outside the relevant project's </span><code>{{ context.codeblock14 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Never create Git branches in a container project.</strong></p>
+<h2 id="project-discovery-using-linked-projects-json"><span translate="" [translate-t]="t">Project Discovery Using </span><code>{{ context.codeblock10 }}</code></h2>
+<p><span translate="" [translate-t]="t">The root </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> of a container project defines its discoverable child projects.</span></p>
+<p translate="" [translate-t]="t">Example:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock12, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-json hljs" [innerHTML]="context.codeblock12Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Use </span><code>{{ context.codeblock13 }}</code><span translate="" [translate-t]="t"> to locate each child project relative to its containing project.</span></p>
+<p><span translate="" [translate-t]="t">The </span><code>{{ context.codeblock14 }}</code><span translate="" [translate-t]="t"> file is the authoritative source for discovering child projects.</span></p>
+<p translate="" [translate-t]="t">For each relevant child project:</p>
+<ol>
+<li>Resolve its <code>{{ context.codeblock15 }}</code>.</li>
+<li>Read its root <code>{{ context.codeblock16 }}</code>.</li>
+<li>Determine its project type.</li>
+<li>If it is a standalone project, search its <code>{{ context.codeblock17 }}</code> directory.</li>
+<li>If it is a container project, read its <code>{{ context.codeblock18 }}</code> and repeat the discovery process recursively.</li>
+</ol>
+<p translate="" [translate-t]="t">Do not assume that every directory inside a container is a Taon project.</p>
+<p translate="" [translate-t]="t">Do not discover additional projects by indiscriminately scanning the filesystem.</p>
+<p><span translate="" [translate-t]="t">Do not automatically clone missing repositories, switch branches, or synchronize repositories based on the contents of </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">If a required child project is missing or unavailable, report it as a blocker.</p>
+<h3 id="example-project-hierarchy" translate="" [translate-t]="t">Example Project Hierarchy</h3>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock20, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock20Html"></code></pre></div>
+<p translate="" [translate-t]="t">Containers may be nested at multiple levels. Continue project discovery until the relevant standalone projects have been identified.</p>
+<hr>
+<h1 id="search-and-read-access" translate="" [translate-t]="t">Search and Read Access</h1>
+<h2 id="container-search-scope" translate="" [translate-t]="t">Container Search Scope</h2>
+<p translate="" [translate-t]="t">When operating inside a container project, you may:</p>
+<ul>
+<li>Read its <code>{{ context.codeblock21 }}</code>.</li>
+<li>Read its <code>{{ context.codeblock22 }}</code>.</li>
+<li>Discover declared child projects.</li>
+<li>Recursively discover nested containers.</li>
+<li>Search source code inside discovered standalone projects.</li>
+<li>Inspect related sibling projects to understand existing implementations, shared functionality, architecture, and coding conventions.</li>
+</ul>
+<p translate="" [translate-t]="t">You are encouraged to search relevant sibling projects before implementing functionality that may already exist elsewhere in the Taon workspace.</p>
+<p translate="" [translate-t]="t">Searching across multiple projects is permitted, provided those projects belong to the discoverable container hierarchy.</p>
+<p><span translate="" [translate-t]="t">A container's search scope is not restricted to a single </span><code>{{ context.codeblock23 }}</code><span translate="" [translate-t]="t"> directory. Instead, it consists of the source directories of its discovered standalone projects.</span></p>
+<h2 id="standalone-search-scope" translate="" [translate-t]="t">Standalone Search Scope</h2>
+<p translate="" [translate-t]="t">When operating inside a standalone project, restrict recursive file and content searches to:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock24, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock24Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Do not recursively search directories outside </span><code>{{ context.codeblock25 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">In particular, exclude:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock26, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock26Html"></code></pre></div>
+<p translate="" [translate-t]="t">Also exclude framework-generated output, temporary directories, dependency trees, and build artifacts.</p>
+<p><span translate="" [translate-t]="t">Directly reading known files outside </span><code>{{ context.codeblock27 }}</code><span translate="" [translate-t]="t"> is permitted when necessary for understanding project metadata, dependencies, configuration, or CLI execution.</span></p>
+<p translate="" [translate-t]="t">Examples:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock28, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock28Html"></code></pre></div>
+<p translate="" [translate-t]="t">This exception permits targeted inspection, not unrestricted recursive searching.</p>
+<h2 id="workspace-search-boundaries" translate="" [translate-t]="t">Workspace Search Boundaries</h2>
+<p translate="" [translate-t]="t">Never:</p>
+<ul>
+<li>Search the entire filesystem.</li>
+<li>Search the user's home directory.</li>
+<li>Search unrelated repositories.</li>
+<li>Follow symbolic links into unrelated projects or external dependency directories.</li>
+<li>Search dependency trees as a substitute for locating the original Taon source project.</li>
+<li>Treat generated code as the authoritative implementation when the original source is available.</li>
+</ul>
+<p translate="" [translate-t]="t">If a task requires searching outside the current discoverable workspace, obtain explicit user authorization first.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Discover through containers. Search through standalone source directories.</strong></p>
+<hr>
+<h1 id="allowed-modification-scope" translate="" [translate-t]="t">Allowed Modification Scope</h1>
+<h2 id="source-files-only" translate="" [translate-t]="t">Source Files Only</h2>
+<p><span translate="" [translate-t]="t">Unless the user explicitly instructs otherwise in the current prompt, all manual file modifications must be restricted to the </span><code>{{ context.codeblock29 }}</code><span translate="" [translate-t]="t"> directories of the relevant standalone Taon projects.</span></p>
+<p translate="" [translate-t]="t">For example, if a task affects:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock30, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock30Html"></code></pre></div>
+<p translate="" [translate-t]="t">The allowed manual modification scope is:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock31, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock31Html"></code></pre></div>
+<p translate="" [translate-t]="t">You may create, modify, move, or delete files within these directories when required by the task.</p>
+<p translate="" [translate-t]="t">The ability to discover, search, or inspect a project does not automatically grant permission to modify it.</p>
+<p translate="" [translate-t]="t">Only modify projects directly involved in the requested task.</p>
+<h2 id="forbidden-manual-modifications" translate="" [translate-t]="t">Forbidden Manual Modifications</h2>
+<p><span translate="" [translate-t]="t">Do not manually create, modify, move, or delete files outside the relevant standalone project's </span><code>{{ context.codeblock32 }}</code><span translate="" [translate-t]="t"> directory.</span></p>
 <p translate="" [translate-t]="t">This includes, but is not limited to:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock15, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock33, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock15Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">If completing part of the requested task would require changing a file outside </span><code>{{ context.codeblock16 }}</code><span translate="" [translate-t]="t" translate-html="">, <strong>do not make that change</strong>.</span></p>
-<p translate="" [translate-t]="t">Implement everything that can correctly be implemented within the allowed scope and leave the out-of-scope part unchanged.</p>
-<p translate="" [translate-t]="t">Do not silently work around this restriction by modifying another configuration or generated file.</p>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock33Html"></code></pre></div>
+<p translate="" [translate-t]="t">Do not manually modify container-level files.</p>
+<p translate="" [translate-t]="t">Do not modify generated files as a workaround for source-code or configuration restrictions.</p>
+<p translate="" [translate-t]="t">If completing part of the task requires an out-of-scope modification:</p>
+<ol>
+<li>Implement everything that can correctly be implemented within the allowed scope.</li>
+<li>Leave the out-of-scope files unchanged.</li>
+<li>Explain the remaining required changes in your final response.</li>
+</ol>
+<p translate="" [translate-t]="t">Do not silently bypass these restrictions.</p>
+<p translate="" [translate-t]="t">Framework-managed changes performed by authorized Taon CLI commands are governed by the Taon CLI Permissions section.</p>
 <hr>
 <h1 id="multi-project-tasks" translate="" [translate-t]="t">Multi-Project Tasks</h1>
-<p translate="" [translate-t]="t">A single task may involve multiple Taon projects.</p>
+<p translate="" [translate-t]="t">A single task may involve multiple standalone Taon projects, even when those projects belong to different Git repositories.</p>
 <p translate="" [translate-t]="t">For example:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock17, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock34, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock17Html"></code></pre></div>
-<p translate="" [translate-t]="t">When this happens:</p>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock34Html"></code></pre></div>
+<p translate="" [translate-t]="t">When implementing a multi-project task:</p>
 <ol>
-<li>Identify every project involved in the task.</li>
-<li>Determine whether each project is a standalone project or a container.</li>
-<li>Inspect the relevant projects before implementing the change.</li>
-<li>Keep reusable/framework functionality in the appropriate reusable Taon project.</li>
-<li>Keep application-specific functionality in the consuming application.</li>
-<li>Modify only <code>{{ context.codeblock18 }}</code> within each affected standalone project.</li>
-<li>Do not duplicate reusable functionality in consuming projects when it belongs in a shared Taon project.</li>
+<li>Discover the relevant projects using the container hierarchy.</li>
+<li>Verify each project's type using its <code>{{ context.codeblock35 }}</code>.</li>
+<li>Inspect existing implementations before introducing new functionality.</li>
+<li>Identify shared APIs, types, components, services, and utilities.</li>
+<li>Implement reusable functionality in the appropriate reusable Taon project.</li>
+<li>Implement application-specific functionality in the consuming application.</li>
+<li>Update affected consumers when shared functionality changes.</li>
+<li>Keep all manual modifications within the affected standalone projects' <code>{{ context.codeblock36 }}</code> directories</li>
 </ol>
-<p translate="" [translate-t]="t">Do not assume that a task must be contained within a single Git repository merely because the agent was started from a common parent directory.</p>
-<hr>
-<h1 id="project-and-artifact-management" translate="" [translate-t]="t">Project and Artifact Management</h1>
-<p translate="" [translate-t]="t">Project and artifact management is the user's responsibility.</p>
-<p translate="" [translate-t]="t" translate-html="">Do <strong>not</strong>:</p>
-<ul>
-<li>create Git branches in container projects</li>
-<li>publish packages</li>
-<li>release packages or applications</li>
-<li>deploy applications</li>
-<li>install dependencies</li>
-<li>update dependencies</li>
-</ul>
-<p translate="" [translate-t]="t">Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes.</p>
-<hr>
-<h1 id="configuration-and-dependencies" translate="" [translate-t]="t">Configuration and Dependencies</h1>
-<p translate="" [translate-t]="t">Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration.</p>
-<p translate="" [translate-t]="t">In particular, never modify:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock19, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock19Html"></code></pre></div>
-<p translate="" [translate-t]="t">Do not:</p>
-<ul>
-<li>modify <code>{{ context.codeblock20 }}</code></li>
-<li>install packages</li>
-<li>remove packages</li>
-<li>update package versions</li>
-<li>modify dependency declarations</li>
-</ul>
-<p translate="" [translate-t]="t">If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged.</p>
-<hr>
-<h1 id="task-boundaries" translate="" [translate-t]="t">Task Boundaries</h1>
-<p translate="" [translate-t]="t">Implement the requested task and avoid unrelated cleanup.</p>
-<p translate="" [translate-t]="t">Do not perform additional:</p>
-<ul>
-<li>refactoring unrelated to the task</li>
-<li>dependency maintenance</li>
-<li>configuration changes</li>
-<li>publishing</li>
-<li>releasing</li>
-<li>deployment</li>
-<li>repository restructuring</li>
-</ul>
-<p translate="" [translate-t]="t">Existing code in sibling Taon projects may be inspected and reused as a reference when useful.</p>
-<hr>
-<h1 id="highest-priority-working-rule" translate="" [translate-t]="t">Highest-Priority Working Rule</h1>
-<p translate="" [translate-t]="t" translate-html="">Unless the user explicitly overrides these rules in the <strong>current prompt</strong>:</p>
-<blockquote>
-<p><strong></strong></p>
-</blockquote>
-<p translate="" [translate-t]="t">You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations.</p>
-<p translate="" [translate-t]="t" translate-html=""><strong>Read broadly when necessary. Modify narrowly.</strong></p>
-<h2 id="taon-cli-permissions" translate="" [translate-t]="t">Taon CLI Permissions</h2>
-<p translate="" [translate-t]="t">AI agents are encouraged to use the Taon CLI as their primary development tool.</p>
-<p translate="" [translate-t]="t">Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task.</p>
-<p translate="" [translate-t]="t">Allowed operations include:</p>
-<ul>
-<li>Project initialization</li>
-<li>Local application builds</li>
-<li>Library builds</li>
-<li>Local development servers</li>
-<li>Unit tests</li>
-<li>Angular integration and component tests</li>
-<li>Code formatting</li>
-<li>Linting</li>
-<li>Project and library linking</li>
-<li>Translation extraction and updating <code>{{ context.codeblock22 }}</code> files.</li>
-<li>Translating new and modified user-visible text into all languages
-supported by the affected project.</li>
-<li>Updating existing translations when the original text changes.</li>
-<li>Documentation generation</li>
-<li>Regeneration of framework-managed files</li>
-<li>Non-destructive diagnostics</li>
-</ul>
-<p translate="" [translate-t]="t">Common commands include:</p>
-<ul>
-<li><code>{{ context.codeblock23 }}</code></li>
-<li><code>{{ context.codeblock24 }}</code></li>
-<li><code>{{ context.codeblock25 }}</code></li>
-<li><code>{{ context.codeblock26 }}</code></li>
-<li><code>{{ context.codeblock27 }}</code></li>
-<li><code>{{ context.codeblock28 }}</code></li>
-<li><code>{{ context.codeblock29 }}</code></li>
-<li><code>{{ context.codeblock30 }}</code></li>
-</ul>
-<p translate="" [translate-t]="t">This list is not exhaustive. Consult the official documentation at <a href="https://taon.dev">https://taon.dev</a> for available commands and their intended usage.</p>
-<p translate="" [translate-t]="t">Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions.</p>
-<p translate="" [translate-t]="t">Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation.</p>
-<p translate="" [translate-t]="t">Explicit user authorization is still required for:</p>
-<ul>
-<li>Publishing packages</li>
-<li>Releasing applications or libraries</li>
-<li>Production deployments</li>
-<li>Destructive database operations</li>
-<li>Installing or updating dependencies</li>
-<li>Encrypting or decrypting environment secrets</li>
-<li>Destructive Git operations</li>
-</ul>
-<p translate="" [translate-t]="t">Do not assume that every documented Taon command is safe merely because it is available through the CLI.</p>
 </article>

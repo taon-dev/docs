@@ -1039,16 +1039,72 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "taon-project-structure",
-    "headingTitle": "Taon Project Structure",
-    "text": "Taon Project Structure You are operating inside a Taon workspace. Taon projects do not necessarily follow a standard npm repository structure. Before making any changes, identify the relevant Taon project(s) and inspect their root taon.jsonc.",
+    "headingId": "taon-workspace-structure",
+    "headingTitle": "Taon Workspace Structure",
+    "text": "Taon Workspace Structure You are operating inside a Taon workspace. Taon projects do not necessarily follow a conventional npm repository or monorepo structure. Before implementing any changes: Identify the relevant Taon project or projects. Read the root taon.jsonc of each relevant project. Determine its project type. Discover child projects if the project is a container. Establish the allowed search and modification scope. Never assume that the current working directory is the standalone project that needs to be modified.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "project-types",
     "headingTitle": "Project Types",
-    "text": "Project Types Taon has two project types. Standalone project A standalone project has: { \"type\": \"isomorphic-lib\" } in its root /taon.jsonc. Characteristics: Application/library source code is located in /src. It may be an independent Git repository. It may also exist inside a Taon container project. This is normally where production source-code changes should be made. Container project A container project has: { \"type\": \"container\" } in its root /taon.jsonc. Characteristics: It contains multiple standalone projects and/or other container projects. Treat child projects as separate Taon projects. A task may require inspecting or modifying multiple child projects. Never create Git branches in a container project. When working from a high-level workspace containing multiple Taon projects, do not assume that the workspace root itself is the project being modified. Locate the appropriate standalone project first.",
+    "text": "Project Types Taon has two project types, identified by the type property in the project's root taon.jsonc.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "standalone-project",
+    "headingTitle": "Standalone Project",
+    "text": "Standalone Project A standalone project contains the following configuration in its root taon.jsonc: { \"type\": \"isomorphic-lib\" } Characteristics: Application and library source code is located in src/. It may be an independent Git repository. It may be located inside a Taon container project. It is the primary location for implementing application and library functionality. It is a leaf node in the Taon project hierarchy. When searching for source code, recursively search only within its src/ directory. Do not recursively search the entire standalone project directory. Known project metadata and configuration files may be read directly when necessary to understand the project or execute an appropriate Taon CLI command.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "container-project",
+    "headingTitle": "Container Project",
+    "text": "Container Project A container project contains the following configuration in its root taon.jsonc: { \"type\": \"container\" } Characteristics: It organizes multiple Taon projects. It may contain standalone projects and nested container projects. Its child projects are explicitly declared in the root linked-projects.json. Each child project must be treated as an independent Taon project. A single task may involve multiple child projects. A container is an organizational boundary, not a standalone application or library. Never create Git branches in a container project.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "project-discovery-using-linked-projects-json",
+    "headingTitle": "Project Discovery Using linked-projects.json",
+    "text": "Project Discovery Using linked-projects.json The root linked-projects.json of a container project defines its discoverable child projects. Example: { \"projects\": [ { \"repoUrl\": \"https://github.com/github-username/my-cli-tools.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"my-cli-tools\" }, { \"repoUrl\": \"https://github.com/github-username/other-projects-dev.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"other-projects-dev\" }, { \"repoUrl\": \"https://github.com/github-username/dev-projects.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"dev-projects\" }, { \"repoUrl\": \"https://github.com/github-username/dev-apps.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"dev-apps\" } ] } Use relativeClonePath to locate each child project relative to its containing project. The linked-projects.json file is the authoritative source for discovering child projects. For each relevant child project: Resolve its relativeClonePath. Read its root taon.jsonc. Determine its project type. If it is a standalone project, search its src/ directory. If it is a container project, read its linked-projects.json and repeat the discovery process recursively. Do not assume that every directory inside a container is a Taon project. Do not discover additional projects by indiscriminately scanning the filesystem. Do not automatically clone missing repositories, switch branches, or synchronize repositories based on the contents of linked-projects.json. If a required child project is missing or unavailable, report it as a blocker.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "example-project-hierarchy",
+    "headingTitle": "Example Project Hierarchy",
+    "text": "Example Project Hierarchy workspace/ ├── taon.jsonc ├── linked-projects.json │ ├── taon-dev/ │ ├── taon.jsonc │ ├── linked-projects.json │ ├── cms/ │ │ ├── taon.jsonc │ │ └── src/ │ └── session/ │ ├── taon.jsonc │ └── src/ │ └── taon-projects/ ├── taon.jsonc ├── linked-projects.json └── cms/ ├── taon.jsonc └── src/ Containers may be nested at multiple levels. Continue project discovery until the relevant standalone projects have been identified.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "search-and-read-access",
+    "headingTitle": "Search and Read Access",
+    "text": "Search and Read Access",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "container-search-scope",
+    "headingTitle": "Container Search Scope",
+    "text": "Container Search Scope When operating inside a container project, you may: Read its taon.jsonc. Read its linked-projects.json. Discover declared child projects. Recursively discover nested containers. Search source code inside discovered standalone projects. Inspect related sibling projects to understand existing implementations, shared functionality, architecture, and coding conventions. You are encouraged to search relevant sibling projects before implementing functionality that may already exist elsewhere in the Taon workspace. Searching across multiple projects is permitted, provided those projects belong to the discoverable container hierarchy. A container's search scope is not restricted to a single src/ directory. Instead, it consists of the source directories of its discovered standalone projects.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "standalone-search-scope",
+    "headingTitle": "Standalone Search Scope",
+    "text": "Standalone Search Scope When operating inside a standalone project, restrict recursive file and content searches to: <standalone-project>/src/** Do not recursively search directories outside src/. In particular, exclude: node_modules/** dist/** build/** coverage/** .git/** .angular/** .cache/** tmp/** Also exclude framework-generated output, temporary directories, dependency trees, and build artifacts. Directly reading known files outside src/ is permitted when necessary for understanding project metadata, dependencies, configuration, or CLI execution. Examples: taon.jsonc package.json tsconfig.json README.md This exception permits targeted inspection, not unrestricted recursive searching.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/rules/general.md",
+    "headingId": "workspace-search-boundaries",
+    "headingTitle": "Workspace Search Boundaries",
+    "text": "Workspace Search Boundaries Never: Search the entire filesystem. Search the user's home directory. Search unrelated repositories. Follow symbolic links into unrelated projects or external dependency directories. Search dependency trees as a substitute for locating the original Taon source project. Treat generated code as the authoritative implementation when the original source is available. If a task requires searching outside the current discoverable workspace, obtain explicit user authorization first. Discover through containers. Search through standalone source directories.",
     "api": false
   },
   {
@@ -1061,64 +1117,22 @@ export const TaonDev__DocsDocsIndexData = [
   {
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "source-files-only",
-    "headingTitle": "Source files only",
-    "text": "Source files only Unless the user explicitly instructs otherwise in the current prompt, you may only create, modify, move, or delete files inside the /src directory of the relevant standalone project(s). For example, if a task affects: /taon-dev/cms /taon-projects/cms the allowed modification scope is: /taon-dev/cms/src/** /taon-projects/cms/src/** You may inspect files outside /src when necessary to understand the project, dependencies, architecture, configuration, or existing conventions. However, inspection does not grant permission to modify those files.",
+    "headingTitle": "Source Files Only",
+    "text": "Source Files Only Unless the user explicitly instructs otherwise in the current prompt, all manual file modifications must be restricted to the src/ directories of the relevant standalone Taon projects. For example, if a task affects: /taon-dev/cms /taon-projects/cms The allowed manual modification scope is: /taon-dev/cms/src/** /taon-projects/cms/src/** You may create, modify, move, or delete files within these directories when required by the task. The ability to discover, search, or inspect a project does not automatically grant permission to modify it. Only modify projects directly involved in the requested task.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "allowed",
-    "headingTitle": "Allowed",
-    "text": "Allowed You may: read files anywhere in the relevant workspace when needed for context create files inside the relevant project's /src modify files inside the relevant project's /src move files inside the relevant project's /src delete files inside the relevant project's /src when required by the task inspect sibling projects to understand existing Taon patterns and implementations",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "forbidden",
-    "headingTitle": "Forbidden",
-    "text": "Forbidden Do not create, modify, move, or delete files outside the relevant project's /src. This includes, but is not limited to: /package.json /taon.jsonc /tsconfig.json /angular.json /.github/** /.ai/** /node_modules/** /dist/** If completing part of the requested task would require changing a file outside /src, do not make that change. Implement everything that can correctly be implemented within the allowed scope and leave the out-of-scope part unchanged. Do not silently work around this restriction by modifying another configuration or generated file.",
+    "headingId": "forbidden-manual-modifications",
+    "headingTitle": "Forbidden Manual Modifications",
+    "text": "Forbidden Manual Modifications Do not manually create, modify, move, or delete files outside the relevant standalone project's src/ directory. This includes, but is not limited to: package.json taon.jsonc linked-projects.json tsconfig.json angular.json .github/** .ai/** node_modules/** dist/** Do not manually modify container-level files. Do not modify generated files as a workaround for source-code or configuration restrictions. If completing part of the task requires an out-of-scope modification: Implement everything that can correctly be implemented within the allowed scope. Leave the out-of-scope files unchanged. Explain the remaining required changes in your final response. Do not silently bypass these restrictions. Framework-managed changes performed by authorized Taon CLI commands are governed by the Taon CLI Permissions section.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/rules/general.md",
     "headingId": "multi-project-tasks",
     "headingTitle": "Multi-Project Tasks",
-    "text": "Multi-Project Tasks A single task may involve multiple Taon projects. For example: /taon-dev/cms /taon-projects/cms When this happens: Identify every project involved in the task. Determine whether each project is a standalone project or a container. Inspect the relevant projects before implementing the change. Keep reusable/framework functionality in the appropriate reusable Taon project. Keep application-specific functionality in the consuming application. Modify only /src/** within each affected standalone project. Do not duplicate reusable functionality in consuming projects when it belongs in a shared Taon project. Do not assume that a task must be contained within a single Git repository merely because the agent was started from a common parent directory.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "project-and-artifact-management",
-    "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "configuration-and-dependencies",
-    "headingTitle": "Configuration and Dependencies",
-    "text": "Configuration and Dependencies Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration. In particular, never modify: /package.json /taon.jsonc Do not: modify node_modules install packages remove packages update package versions modify dependency declarations If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "task-boundaries",
-    "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "highest-priority-working-rule",
-    "headingTitle": "Highest-Priority Working Rule",
-    "text": "Highest-Priority Working Rule Unless the user explicitly overrides these rules in the current prompt: All modifications must be limited to /src/** of the standalone Taon project or projects involved in the task. You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations. Read broadly when necessary. Modify narrowly.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/docs/.ai/rules/general.md",
-    "headingId": "taon-cli-permissions",
-    "headingTitle": "Taon CLI Permissions",
-    "text": "Taon CLI Permissions AI agents are encouraged to use the Taon CLI as their primary development tool. Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task. Allowed operations include: Project initialization Local application builds Library builds Local development servers Unit tests Angular integration and component tests Code formatting Linting Project and library linking Translation extraction and updating .po files. Translating new and modified user-visible text into all languages supported by the affected project. Updating existing translations when the original text changes. Documentation generation Regeneration of framework-managed files Non-destructive diagnostics Common commands include: taon init taon build taon test taon spec taon prettier taon link taon lang:extract taon docs This list is not exhaustive. Consult the official documentation at https://taon.dev for available commands and their intended usage. Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions. Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation. Explicit user authorization is still required for: Publishing packages Releasing applications or libraries Production deployments Destructive database operations Installing or updating dependencies Encrypting or decrypting environment secrets Destructive Git operations Do not assume that every documented Taon command is safe merely because it is available through the CLI.",
+    "text": "Multi-Project Tasks A single task may involve multiple standalone Taon projects, even when those projects belong to different Git repositories. For example: taon-dev/cms taon-projects/cms taon-dev/ui When implementing a multi-project task: Discover the relevant projects using the container hierarchy. Verify each project's type using its taon.jsonc. Inspect existing implementations before introducing new functionality. Identify shared APIs, types, components, services, and utilities. Implement reusable functionality in the appropriate reusable Taon project. Implement application-specific functionality in the consuming application. Update affected consumers when shared functionality changes. Keep all manual modifications within the affected standalone projects' src/ directories",
     "api": false
   },
   {
@@ -1180,29 +1194,92 @@ export const TaonDev__DocsDocsIndexData = [
   {
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "taon-project-instructions",
-    "headingTitle": "Taon project instructions",
-    "text": "Taon project instructions This project uses Taon. Read the applicable reference before changing code, and verify framework behavior against the implementation when a guide does not cover it.",
+    "headingTitle": "Taon Project Instructions",
+    "text": "Taon Project Instructions This workspace uses Taon, an isomorphic TypeScript framework and CLI supporting standalone projects and multi-project containers. Before making any changes, read the General rules. These rules define project discovery, search boundaries, modification permissions, and allowed Taon CLI operations. Read the applicable framework references before implementing functionality, and verify framework behavior against the actual implementation when the documentation does not cover it.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/AGENTS.md",
-    "headingId": "core-rules",
-    "headingTitle": "Core rules",
-    "text": "Core rules Run taon init in the root directory of each affected standalone Taon project before making source-code changes. Run it only once per project during the current task. Do not repeat initialization unless required to resolve a build, configuration, or project initialization issue. After initialization, read the updated .ai instructions before proceeding with implementation. Do not install dependencies with npm install or yarn install; use the Taon project workflow. Make application changes in /src, preserve Taon patterns and generated files, and do not reformat unrelated code. Reuse existing classes and helpers. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the project guidance first.",
+    "headingId": "project-discovery",
+    "headingTitle": "Project Discovery",
+    "text": "Project Discovery Before starting implementation, identify the current Taon project type by reading its root taon.jsonc.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "container-project-container",
+    "headingTitle": "Container project (container)",
+    "text": "Container project (container) Read linked-projects.json to discover declared child projects. Resolve child projects using their relativeClonePath. Recursively discover nested containers when necessary. Identify all standalone projects relevant to the requested task. Search across relevant standalone projects when investigating shared functionality, dependencies, architecture, or existing implementations. Do not assume that the task is limited to a single Git repository. Do not treat the container itself as a standalone application or library.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "standalone-project-isomorphic-lib",
+    "headingTitle": "Standalone project (isomorphic-lib)",
+    "text": "Standalone project (isomorphic-lib) Treat src/ as the source-code root. Restrict recursive source-code searches to src/. Read known metadata, configuration, and .ai reference files directly when necessary. Do not recursively search the entire project directory. Do not search generated output, dependency trees, or unrelated repositories. Follow the General rules for the complete project discovery and search policy.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "project-initialization",
+    "headingTitle": "Project Initialization",
+    "text": "Project Initialization Before making source-code changes: Run taon init in the root directory of each affected standalone Taon project. Run initialization only once per project during the current task. Do not initialize unrelated projects that are only being inspected as references. Do not repeat initialization unless required to resolve a build, configuration, or project initialization issue. After initialization, read the updated .ai instructions of the affected project before proceeding with implementation. Projects discovered or added to the implementation scope later in the task must follow the same initialization procedure.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "core-development-rules",
+    "headingTitle": "Core Development Rules",
+    "text": "Core Development Rules Follow the search and modification boundaries defined in the General rules. Restrict manual file modifications to src/ of the affected standalone projects unless explicitly authorized otherwise. Preserve Taon architecture, conventions, and framework-managed files. Reuse existing classes, components, services, types, and helpers. Do not duplicate reusable functionality across projects. Keep shared functionality in the appropriate reusable project and application-specific functionality in the consuming application. Do not replace Taon conventions with conventional Angular, Express, or TypeORM patterns without checking the applicable Taon guidance first. Do not reformat, refactor, or modify unrelated code. Do not install or update dependencies using npm, Yarn, pnpm, Bun, or other package managers without explicit user authorization. Use the Taon CLI as the primary tool for development, formatting, testing, building, linking, translation extraction, and other supported development workflows. Framework-managed changes performed by authorized Taon CLI commands are governed by the exceptions defined in the General rules.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "references",
     "headingTitle": "References",
-    "text": "References Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples",
+    "text": "References Read the references relevant to the current task. General rules Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples Official Taon documentation Taon CLI command reference When working across multiple standalone projects, also consult their project-specific .ai instructions. Do not assume that instructions from one standalone project necessarily apply to every other project in the container.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/AGENTS.md",
-    "headingId": "existing-code-and-verification",
-    "headingTitle": "Existing code and verification",
-    "text": "Existing code and verification Before creating an abstraction, search /src for an equivalent implementation. For Taon CLI workflows, see the CLI command guide. The project's tests and the Taon Testbench are useful for runtime-specific examples; do not assume that Node.js, WebSQL, and Cloudflare Worker support are interchangeable. After code changes, run the smallest relevant test or build available in the project. Do not claim a command or runtime behavior is verified unless it was checked against source or a working example.",
+    "headingId": "existing-code-and-reusable-functionality",
+    "headingTitle": "Existing Code and Reusable Functionality",
+    "text": "Existing Code and Reusable Functionality Before introducing a new abstraction, component, service, helper, or architectural pattern, search for an equivalent implementation within the permitted search scope. When operating inside a standalone project, search its src/ directory. When operating inside a container, search the src/ directories of relevant standalone projects discovered through the linked-projects.json hierarchy. Prefer existing Taon implementations over introducing new solutions to problems that have already been solved elsewhere in the workspace. When a reusable implementation exists in another project, determine whether it should be reused, extended, or referenced rather than duplicated. Always verify that the existing implementation is compatible with the intended runtime target.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "runtime-compatibility",
+    "headingTitle": "Runtime Compatibility",
+    "text": "Runtime Compatibility Taon supports multiple runtime environments, including: Node.js Angular and browser environments Browser-hosted backend and WebSQL environments Cloudflare Workers Do not assume that APIs, database capabilities, filesystem access, or runtime behavior are interchangeable between these environments. Respect Taon's isomorphic code regions and runtime-specific implementations. Use existing project tests, canonical examples, and the Taon Testbench as references when investigating runtime-specific behavior. When documentation is incomplete, verify the behavior against the actual framework implementation within the permitted search scope.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "translation-maintenance",
+    "headingTitle": "Translation Maintenance",
+    "text": "Translation Maintenance When introducing or modifying user-visible text: Follow the project's existing translation conventions. Extract translations using the appropriate Taon CLI command. Update translations for all languages supported by the affected project. Apply translation rules regardless of the original text's language. Preserve placeholders, interpolation expressions, and formatting. Follow the translation and file modification permissions defined in the General rules.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "implementation-verification",
+    "headingTitle": "Implementation Verification",
+    "text": "Implementation Verification After making source-code changes: Format the affected code using the appropriate Taon CLI command. Run the smallest relevant test or build that provides meaningful verification. Verify affected consuming projects when changing shared functionality or public APIs. Resolve errors introduced by your implementation. Distinguish pre-existing failures from newly introduced failures. Verify that all manual modifications remain within the permitted source directories. Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked. Source-code inspection alone does not constitute successful runtime verification. Report any verification that could not be completed, including the reason.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/AGENTS.md",
+    "headingId": "working-principle",
+    "headingTitle": "Working Principle",
+    "text": "Working Principle Discover projects structurally through taon.jsonc and linked-projects.json. Search selectively within the source directories of relevant standalone projects. Read applicable documentation and project-specific instructions. Reuse existing Taon functionality. Modify narrowly within the permitted source directories. Verify thoroughly using the Taon CLI. The General rules remain the authoritative source for search boundaries, modification permissions, and operational restrictions.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/README.md",
+    "headingId": "docs",
+    "headingTitle": "docs",
+    "text": "docs Hello from Standalone Project",
     "api": false
   },
   {
@@ -1591,13 +1668,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "@taon-dev/docs/README.md",
-    "headingId": "docs",
-    "headingTitle": "docs",
-    "text": "docs Hello from Standalone Project",
-    "api": false
-  },
-  {
     "filePath": "@taon-dev/e-commerce/README.md",
     "headingId": "taon-dev-e-commerce",
     "headingTitle": "@taon-dev/e-commerce",
@@ -1608,7 +1678,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/e-commerce/README.md",
     "headingId": "checkout-and-stripe-lifecycle",
     "headingTitle": "Checkout and Stripe lifecycle",
-    "text": "Checkout and Stripe lifecycle Register these events on the same webhook endpoint: checkout.session.completed, checkout.session.expired checkout.session.async_payment_succeeded, checkout.session.async_payment_failed (for delayed payment methods) customer.subscription.created, customer.subscription.updated, customer.subscription.deleted invoice.paid, invoice.payment_failed charge.refunded, charge.dispute.closed invoice.payment_succeeded is also accepted for existing Stripe configurations. Handlers retrieve current Stripe resources rather than trusting an older event's snapshot. Local webhook writes use serializable transactions, so failed processing rolls back and Stripe can retry. Checkout, subscription and invoice IDs identify existing records; replaying a checkout neither consumes a new cart nor extends a fixed-duration entitlement. Expired checkouts cancel pending orders and release stock/purchase reservations. Cart items remain available for another checkout. Leaving Stripe through cancel_url only displays a message; it does not cancel the order. Canceling subscription renewal retains access through the paid period end; that deadline is enforced even if the final cancellation webhook is delayed. Actual cancellation, unpaid, paused and expired states remove access. past_due retains access during Stripe's retry/dunning window; configure Stripe's final failed-payment action to cancel or mark the subscription unpaid when that window ends. Invoices update payment history and reconcile the current subscription period and status, including when delivered before checkout completion. Full refunds and full-amount lost disputes for normal/lifetime Checkout payments mark the order/payment refunded and revoke that order's entitlements. Partial refunds and partial lost disputes leave access intact. Other purchases and directly assigned permissions are not revoked. A refunded lifetime purchase can be purchased again.",
+    "text": "Checkout and Stripe lifecycle Register these events on the same webhook endpoint: checkout.session.completed, checkout.session.expired, checkout.session.async_payment_succeeded, checkout.session.async_payment_failed (for delayed payment methods) customer.subscription.created, customer.subscription.updated, customer.subscription.deleted, invoice.paid, invoice.payment_failed, charge.refunded, charge.dispute.closed, invoice.payment_succeeded, invoice.payment_succeeded is also accepted for existing Stripe configurations. Handlers retrieve current Stripe resources rather than trusting an older event's snapshot. Local webhook writes use serializable transactions, so failed processing rolls back and Stripe can retry. Checkout, subscription and invoice IDs identify existing records; replaying a checkout neither consumes a new cart nor extends a fixed-duration entitlement. Expired checkouts cancel pending orders and release stock/purchase reservations. Cart items remain available for another checkout. Leaving Stripe through cancel_url only displays a message; it does not cancel the order. Canceling subscription renewal retains access through the paid period end; that deadline is enforced even if the final cancellation webhook is delayed. Actual cancellation, unpaid, paused and expired states remove access. past_due retains access during Stripe's retry/dunning window; configure Stripe's final failed-payment action to cancel or mark the subscription unpaid when that window ends. Invoices update payment history and reconcile the current subscription period and status, including when delivered before checkout completion. Full refunds and full-amount lost disputes for normal/lifetime Checkout payments mark the order/payment refunded and revoke that order's entitlements. Partial refunds and partial lost disputes leave access intact. Other purchases and directly assigned permissions are not revoked. A refunded lifetime purchase can be purchased again.",
     "api": false
   },
   {
@@ -1787,6 +1857,13 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "@taon-dev/session/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
+    "api": false
+  },
+  {
     "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
     "headingId": "session-account-linking-and-backoffice",
     "headingTitle": "Session account linking and backoffice",
@@ -1819,13 +1896,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "backoffice",
     "headingTitle": "Backoffice",
     "text": "Backoffice The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed. The entity changes include nullable Session identity/provider columns, a larger user-agent column, and a unique provider/provider-user-ID identity index. Apply these through the application's normal Taon schema management before deployment. Existing duplicate provider identities must be resolved before applying the unique index. Older sessions are not backfilled with request metadata that is no longer available.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/session/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
     "api": false
   },
   {
@@ -2929,16 +2999,72 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "taon-project-structure",
-    "headingTitle": "Taon Project Structure",
-    "text": "Taon Project Structure You are operating inside a Taon workspace. Taon projects do not necessarily follow a standard npm repository structure. Before making any changes, identify the relevant Taon project(s) and inspect their root taon.jsonc.",
+    "headingId": "taon-workspace-structure",
+    "headingTitle": "Taon Workspace Structure",
+    "text": "Taon Workspace Structure You are operating inside a Taon workspace. Taon projects do not necessarily follow a conventional npm repository or monorepo structure. Before implementing any changes: Identify the relevant Taon project or projects. Read the root taon.jsonc of each relevant project. Determine its project type. Discover child projects if the project is a container. Establish the allowed search and modification scope. Never assume that the current working directory is the standalone project that needs to be modified.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "project-types",
     "headingTitle": "Project Types",
-    "text": "Project Types Taon has two project types. Standalone project A standalone project has: { \"type\": \"isomorphic-lib\" } in its root /taon.jsonc. Characteristics: Application/library source code is located in /src. It may be an independent Git repository. It may also exist inside a Taon container project. This is normally where production source-code changes should be made. Container project A container project has: { \"type\": \"container\" } in its root /taon.jsonc. Characteristics: It contains multiple standalone projects and/or other container projects. Treat child projects as separate Taon projects. A task may require inspecting or modifying multiple child projects. Never create Git branches in a container project. When working from a high-level workspace containing multiple Taon projects, do not assume that the workspace root itself is the project being modified. Locate the appropriate standalone project first.",
+    "text": "Project Types Taon has two project types, identified by the type property in the project's root taon.jsonc.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "standalone-project",
+    "headingTitle": "Standalone Project",
+    "text": "Standalone Project A standalone project contains the following configuration in its root taon.jsonc: { \"type\": \"isomorphic-lib\" } Characteristics: Application and library source code is located in src/. It may be an independent Git repository. It may be located inside a Taon container project. It is the primary location for implementing application and library functionality. It is a leaf node in the Taon project hierarchy. When searching for source code, recursively search only within its src/ directory. Do not recursively search the entire standalone project directory. Known project metadata and configuration files may be read directly when necessary to understand the project or execute an appropriate Taon CLI command.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "container-project",
+    "headingTitle": "Container Project",
+    "text": "Container Project A container project contains the following configuration in its root taon.jsonc: { \"type\": \"container\" } Characteristics: It organizes multiple Taon projects. It may contain standalone projects and nested container projects. Its child projects are explicitly declared in the root linked-projects.json. Each child project must be treated as an independent Taon project. A single task may involve multiple child projects. A container is an organizational boundary, not a standalone application or library. Never create Git branches in a container project.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "project-discovery-using-linked-projects-json",
+    "headingTitle": "Project Discovery Using linked-projects.json",
+    "text": "Project Discovery Using linked-projects.json The root linked-projects.json of a container project defines its discoverable child projects. Example: { \"projects\": [ { \"repoUrl\": \"https://github.com/github-username/my-cli-tools.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"my-cli-tools\" }, { \"repoUrl\": \"https://github.com/github-username/other-projects-dev.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"other-projects-dev\" }, { \"repoUrl\": \"https://github.com/github-username/dev-projects.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"dev-projects\" }, { \"repoUrl\": \"https://github.com/github-username/dev-apps.git\", \"defaultBranch\": \"master\", \"relativeClonePath\": \"dev-apps\" } ] } Use relativeClonePath to locate each child project relative to its containing project. The linked-projects.json file is the authoritative source for discovering child projects. For each relevant child project: Resolve its relativeClonePath. Read its root taon.jsonc. Determine its project type. If it is a standalone project, search its src/ directory. If it is a container project, read its linked-projects.json and repeat the discovery process recursively. Do not assume that every directory inside a container is a Taon project. Do not discover additional projects by indiscriminately scanning the filesystem. Do not automatically clone missing repositories, switch branches, or synchronize repositories based on the contents of linked-projects.json. If a required child project is missing or unavailable, report it as a blocker.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "example-project-hierarchy",
+    "headingTitle": "Example Project Hierarchy",
+    "text": "Example Project Hierarchy workspace/ ├── taon.jsonc ├── linked-projects.json │ ├── taon-dev/ │ ├── taon.jsonc │ ├── linked-projects.json │ ├── cms/ │ │ ├── taon.jsonc │ │ └── src/ │ └── session/ │ ├── taon.jsonc │ └── src/ │ └── taon-projects/ ├── taon.jsonc ├── linked-projects.json └── cms/ ├── taon.jsonc └── src/ Containers may be nested at multiple levels. Continue project discovery until the relevant standalone projects have been identified.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "search-and-read-access",
+    "headingTitle": "Search and Read Access",
+    "text": "Search and Read Access",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "container-search-scope",
+    "headingTitle": "Container Search Scope",
+    "text": "Container Search Scope When operating inside a container project, you may: Read its taon.jsonc. Read its linked-projects.json. Discover declared child projects. Recursively discover nested containers. Search source code inside discovered standalone projects. Inspect related sibling projects to understand existing implementations, shared functionality, architecture, and coding conventions. You are encouraged to search relevant sibling projects before implementing functionality that may already exist elsewhere in the Taon workspace. Searching across multiple projects is permitted, provided those projects belong to the discoverable container hierarchy. A container's search scope is not restricted to a single src/ directory. Instead, it consists of the source directories of its discovered standalone projects.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "standalone-search-scope",
+    "headingTitle": "Standalone Search Scope",
+    "text": "Standalone Search Scope When operating inside a standalone project, restrict recursive file and content searches to: <standalone-project>/src/** Do not recursively search directories outside src/. In particular, exclude: node_modules/** dist/** build/** coverage/** .git/** .angular/** .cache/** tmp/** Also exclude framework-generated output, temporary directories, dependency trees, and build artifacts. Directly reading known files outside src/ is permitted when necessary for understanding project metadata, dependencies, configuration, or CLI execution. Examples: taon.jsonc package.json tsconfig.json README.md This exception permits targeted inspection, not unrestricted recursive searching.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
+    "headingId": "workspace-search-boundaries",
+    "headingTitle": "Workspace Search Boundaries",
+    "text": "Workspace Search Boundaries Never: Search the entire filesystem. Search the user's home directory. Search unrelated repositories. Follow symbolic links into unrelated projects or external dependency directories. Search dependency trees as a substitute for locating the original Taon source project. Treat generated code as the authoritative implementation when the original source is available. If a task requires searching outside the current discoverable workspace, obtain explicit user authorization first. Discover through containers. Search through standalone source directories.",
     "api": false
   },
   {
@@ -2951,64 +3077,22 @@ export const TaonDev__DocsDocsIndexData = [
   {
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "source-files-only",
-    "headingTitle": "Source files only",
-    "text": "Source files only Unless the user explicitly instructs otherwise in the current prompt, you may only create, modify, move, or delete files inside the /src directory of the relevant standalone project(s). For example, if a task affects: /taon-dev/cms /taon-projects/cms the allowed modification scope is: /taon-dev/cms/src/** /taon-projects/cms/src/** You may inspect files outside /src when necessary to understand the project, dependencies, architecture, configuration, or existing conventions. However, inspection does not grant permission to modify those files.",
+    "headingTitle": "Source Files Only",
+    "text": "Source Files Only Unless the user explicitly instructs otherwise in the current prompt, all manual file modifications must be restricted to the src/ directories of the relevant standalone Taon projects. For example, if a task affects: /taon-dev/cms /taon-projects/cms The allowed manual modification scope is: /taon-dev/cms/src/** /taon-projects/cms/src/** You may create, modify, move, or delete files within these directories when required by the task. The ability to discover, search, or inspect a project does not automatically grant permission to modify it. Only modify projects directly involved in the requested task.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "allowed",
-    "headingTitle": "Allowed",
-    "text": "Allowed You may: read files anywhere in the relevant workspace when needed for context create files inside the relevant project's /src modify files inside the relevant project's /src move files inside the relevant project's /src delete files inside the relevant project's /src when required by the task inspect sibling projects to understand existing Taon patterns and implementations",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "forbidden",
-    "headingTitle": "Forbidden",
-    "text": "Forbidden Do not create, modify, move, or delete files outside the relevant project's /src. This includes, but is not limited to: /package.json /taon.jsonc /tsconfig.json /angular.json /.github/** /.ai/** /node_modules/** /dist/** If completing part of the requested task would require changing a file outside /src, do not make that change. Implement everything that can correctly be implemented within the allowed scope and leave the out-of-scope part unchanged. Do not silently work around this restriction by modifying another configuration or generated file.",
+    "headingId": "forbidden-manual-modifications",
+    "headingTitle": "Forbidden Manual Modifications",
+    "text": "Forbidden Manual Modifications Do not manually create, modify, move, or delete files outside the relevant standalone project's src/ directory. This includes, but is not limited to: package.json taon.jsonc linked-projects.json tsconfig.json angular.json .github/** .ai/** node_modules/** dist/** Do not manually modify container-level files. Do not modify generated files as a workaround for source-code or configuration restrictions. If completing part of the task requires an out-of-scope modification: Implement everything that can correctly be implemented within the allowed scope. Leave the out-of-scope files unchanged. Explain the remaining required changes in your final response. Do not silently bypass these restrictions. Framework-managed changes performed by authorized Taon CLI commands are governed by the Taon CLI Permissions section.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
     "headingId": "multi-project-tasks",
     "headingTitle": "Multi-Project Tasks",
-    "text": "Multi-Project Tasks A single task may involve multiple Taon projects. For example: /taon-dev/cms /taon-projects/cms When this happens: Identify every project involved in the task. Determine whether each project is a standalone project or a container. Inspect the relevant projects before implementing the change. Keep reusable/framework functionality in the appropriate reusable Taon project. Keep application-specific functionality in the consuming application. Modify only /src/** within each affected standalone project. Do not duplicate reusable functionality in consuming projects when it belongs in a shared Taon project. Do not assume that a task must be contained within a single Git repository merely because the agent was started from a common parent directory.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "project-and-artifact-management",
-    "headingTitle": "Project and Artifact Management",
-    "text": "Project and Artifact Management Project and artifact management is the user's responsibility. Do not: create Git branches in container projects publish packages release packages or applications deploy applications install dependencies update dependencies Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "configuration-and-dependencies",
-    "headingTitle": "Configuration and Dependencies",
-    "text": "Configuration and Dependencies Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration. In particular, never modify: /package.json /taon.jsonc Do not: modify node_modules install packages remove packages update package versions modify dependency declarations If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "task-boundaries",
-    "headingTitle": "Task Boundaries",
-    "text": "Task Boundaries Implement the requested task and avoid unrelated cleanup. Do not perform additional: refactoring unrelated to the task dependency maintenance configuration changes publishing releasing deployment repository restructuring Existing code in sibling Taon projects may be inspected and reused as a reference when useful.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "highest-priority-working-rule",
-    "headingTitle": "Highest-Priority Working Rule",
-    "text": "Highest-Priority Working Rule Unless the user explicitly overrides these rules in the current prompt: All modifications must be limited to /src/** of the standalone Taon project or projects involved in the task. You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations. Read broadly when necessary. Modify narrowly.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/.ai/rules/general.md",
-    "headingId": "taon-cli-permissions",
-    "headingTitle": "Taon CLI Permissions",
-    "text": "Taon CLI Permissions AI agents are encouraged to use the Taon CLI as their primary development tool. Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task. Allowed operations include: Project initialization Local application builds Library builds Local development servers Unit tests Angular integration and component tests Code formatting Linting Project and library linking Translation extraction and updating .po files. Translating new and modified user-visible text into all languages supported by the affected project. Updating existing translations when the original text changes. Documentation generation Regeneration of framework-managed files Non-destructive diagnostics Common commands include: taon init taon build taon test taon spec taon prettier taon link taon lang:extract taon docs This list is not exhaustive. Consult the official documentation at https://taon.dev for available commands and their intended usage. Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions. Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation. Explicit user authorization is still required for: Publishing packages Releasing applications or libraries Production deployments Destructive database operations Installing or updating dependencies Encrypting or decrypting environment secrets Destructive Git operations Do not assume that every documented Taon command is safe merely because it is available through the CLI.",
+    "text": "Multi-Project Tasks A single task may involve multiple standalone Taon projects, even when those projects belong to different Git repositories. For example: taon-dev/cms taon-projects/cms taon-dev/ui When implementing a multi-project task: Discover the relevant projects using the container hierarchy. Verify each project's type using its taon.jsonc. Inspect existing implementations before introducing new functionality. Identify shared APIs, types, components, services, and utilities. Implement reusable functionality in the appropriate reusable Taon project. Implement application-specific functionality in the consuming application. Update affected consumers when shared functionality changes. Keep all manual modifications within the affected standalone projects' src/ directories",
     "api": false
   },
   {
@@ -3614,6 +3698,13 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "taon/src/lib/taon-migrations/taon-migrations.md",
+    "headingId": "taon-migration-engine",
+    "headingTitle": "Taon Migration Engine",
+    "text": "Taon Migration Engine",
+    "api": false
+  },
+  {
     "filePath": "tnp/DEVELOPER_GUIDE.md",
     "headingId": "developer-guide",
     "headingTitle": "Developer Guide",
@@ -3765,6 +3856,27 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "important-avoid-conflicting-extensions",
     "headingTitle": "Important: Avoid Conflicting Extensions",
     "text": "Important: Avoid Conflicting Extensions Do not use taon-dev.taon and taon-dev.tnp simultaneously. When developing Taon itself, use the taon-dev.tnp extension instead of taon-dev.taon to avoid potential conflicts.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "tnp-cli-part-of-taon-framework",
+    "headingTitle": "tnp -> CLI part of taon framework",
+    "text": "tnp -> CLI part of taon framework",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "purpose-of-this-project",
+    "headingTitle": "Purpose of this project",
+    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
+    "api": false
+  },
+  {
+    "filePath": "tnp/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO",
     "api": false
   },
   {
@@ -4811,20 +4923,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "tnp/README.md",
-    "headingId": "tnp-cli-part-of-taon-framework",
-    "headingTitle": "tnp -> CLI part of taon framework",
-    "text": "tnp -> CLI part of taon framework",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "purpose-of-this-project",
-    "headingTitle": "Purpose of this project",
-    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
-    "api": false
-  },
-  {
     "filePath": "tnp/src/lib/project/abstract/artifacts/npm-lib-and-cli-tool/tools/build-isomorphic-lib/build-isomorphic-lib.md",
     "headingId": "build-isomorphi-lib",
     "headingTitle": "Build isomorphi lib:",
@@ -4857,13 +4955,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "taon-worker-microservice",
     "headingTitle": "Taon Worker/Microservice",
     "text": "Taon Worker/Microservice How to start worker/service // your app app/cli function async startWorker() { const worker = new DevModeWorker( 'unique-for-the-whole-os-id-for-service', 'command for starting this service. ex: dev-mode-cli startWorker' ); const ctrl = await worker.cliStartProcedure(); // by default started as child_process // }",
-    "api": false
-  },
-  {
-    "filePath": "tnp/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO",
     "api": false
   },
   {

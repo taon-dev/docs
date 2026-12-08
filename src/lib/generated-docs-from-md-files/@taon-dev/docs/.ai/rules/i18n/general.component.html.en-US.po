@@ -9,275 +9,350 @@ msgid "General Rules"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:2
-msgid "Taon Project Structure"
+msgid "Taon Workspace Structure"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:3
-msgid "You are operating inside a <strong>Taon workspace</strong>. Taon projects do not necessarily follow a standard npm repository structure."
+msgid "You are operating inside a <strong>Taon workspace</strong>. Taon projects do not necessarily follow a conventional npm repository or monorepo structure."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:4
-msgid "Before making any changes, identify the relevant Taon project(s) and inspect their root"
+msgid "Before implementing any changes:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:4
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:14
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:29
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:41
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:67
-msgid "."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:12
+msgid "Never assume that the current working directory is the standalone project that needs to be modified."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:5
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:13
 msgid "Project Types"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:6
-msgid "Taon has two project types."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:8
-msgid "A standalone project has:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:9
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock1, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:14
+msgid "Taon has two project types, identified by the"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:14
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:29
-msgid "in its root"
+msgid "property in the project's root"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:14
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:70
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:101
+msgid "."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:15
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:30
-msgid "Characteristics:"
+msgid "Standalone Project"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:23
-msgid "A container project has:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:16
+msgid "A standalone project contains the following configuration in its root"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:24
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:16
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:34
+msgid ":"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:17
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock4, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:37
-msgid "When working from a high-level workspace containing multiple Taon projects, do not assume that the workspace root itself is the project being modified. Locate the appropriate standalone project first."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:39
-msgid "Allowed Modification Scope"
-msgstr ""
-
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:22
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:40
-msgid "Source files only"
+msgid "Characteristics:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:41
-msgid "Unless the user explicitly instructs otherwise in the current prompt, you may"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:30
+msgid "When searching for source code, recursively search only within its"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:42
-msgid "For example, if a task affects:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:30
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:149
+msgid "directory."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:43
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock7, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:31
+msgid "Do not recursively search the entire standalone project directory."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:48
-msgid "the allowed modification scope is:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:32
+msgid "Known project metadata and configuration files may be read directly when necessary to understand the project or execute an appropriate Taon CLI command."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:49
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:33
+msgid "Container Project"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:34
+msgid "A container project contains the following configuration in its root"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:35
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock8, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:54
-msgid "You may inspect files outside"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:49
+msgid "<strong>Never create Git branches in a container project.</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:54
-msgid "when necessary to understand the project, dependencies, architecture, configuration, or existing conventions."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:50
+msgid "Project Discovery Using"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:55
-msgid "However, <strong>inspection does not grant permission to modify those files</strong>."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:51
+msgid "The root"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:56
-msgid "Allowed"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:51
+msgid "of a container project defines its discoverable child projects."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:57
-msgid "You may:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:52
+msgid "Example:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:66
-msgid "Forbidden"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:53
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock12, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:67
-msgid "Do not create, modify, move, or delete files outside the relevant project's"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:58
+msgid "Use"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:58
+msgid "to locate each child project relative to its containing project."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:59
+msgid "The"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:59
+msgid "file is the authoritative source for discovering child projects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:60
+msgid "For each relevant child project:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:68
-msgid "This includes, but is not limited to:"
+msgid "Do not assume that every directory inside a container is a Taon project."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:69
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock15, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "Do not discover additional projects by indiscriminately scanning the filesystem."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:74
-msgid "If completing part of the requested task would require changing a file outside"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:70
+msgid "Do not automatically clone missing repositories, switch branches, or synchronize repositories based on the contents of"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:74
-msgid ", <strong>do not make that change</strong>."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:71
+msgid "If a required child project is missing or unavailable, report it as a blocker."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:75
-msgid "Implement everything that can correctly be implemented within the allowed scope and leave the out-of-scope part unchanged."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:72
+msgid "Example Project Hierarchy"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:76
-msgid "Do not silently work around this restriction by modifying another configuration or generated file."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:73
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock20, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:78
-msgid "Multi-Project Tasks"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:79
-msgid "A single task may involve multiple Taon projects."
+msgid "Containers may be nested at multiple levels. Continue project discovery until the relevant standalone projects have been identified."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:80
-msgid "For example:"
+msgid "Search and Read Access"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:81
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock17, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "Container Search Scope"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:86
-msgid "When this happens:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:82
+msgid "When operating inside a container project, you may:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:91
+msgid "You are encouraged to search relevant sibling projects before implementing functionality that may already exist elsewhere in the Taon workspace."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:92
+msgid "Searching across multiple projects is permitted, provided those projects belong to the discoverable container hierarchy."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:93
+msgid "A container's search scope is not restricted to a single"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:93
+msgid "directory. Instead, it consists of the source directories of its discovered standalone projects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:94
+msgid "Standalone Search Scope"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:95
+msgid "When operating inside a standalone project, restrict recursive file and content searches to:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:96
-msgid "Do not assume that a task must be contained within a single Git repository merely because the agent was started from a common parent directory."
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:98
-msgid "Project and Artifact Management"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:101
+msgid "Do not recursively search directories outside"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:99
-msgid "Project and artifact management is the user's responsibility."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:102
+msgid "In particular, exclude:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:100
-msgid "Do <strong>not</strong>:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:103
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock26, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:108
+msgid "Also exclude framework-generated output, temporary directories, dependency trees, and build artifacts."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:109
-msgid "Your responsibility includes implementation, formatting, relevant testing, build verification, and resolving errors introduced by your changes."
+msgid "Directly reading known files outside"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:109
+msgid "is permitted when necessary for understanding project metadata, dependencies, configuration, or CLI execution."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:110
+msgid "Examples:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:111
-msgid "Configuration and Dependencies"
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock28, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:112
-msgid "Unless explicitly requested otherwise, never modify project, package, build, or workspace configuration."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:116
+msgid "This exception permits targeted inspection, not unrestricted recursive searching."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:113
-msgid "In particular, never modify:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:117
+msgid "Workspace Search Boundaries"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:114
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:119
-msgid "Do not:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:118
+msgid "Never:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:127
-msgid "If a requested implementation appears to require a new dependency, do not install or add it automatically. Prefer functionality already available in the workspace when appropriate, or leave the dependency/configuration portion unchanged."
+msgid "If a task requires searching outside the current discoverable workspace, obtain explicit user authorization first."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:129
-msgid "Task Boundaries"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:128
+msgid "<strong>Discover through containers. Search through standalone source directories.</strong>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:130
-msgid "Implement the requested task and avoid unrelated cleanup."
+msgid "Allowed Modification Scope"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:131
-msgid "Do not perform additional:"
+msgid "Source Files Only"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:141
-msgid "Existing code in sibling Taon projects may be inspected and reused as a reference when useful."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:132
+msgid "Unless the user explicitly instructs otherwise in the current prompt, all manual file modifications must be restricted to the"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:143
-msgid "Highest-Priority Working Rule"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:132
+msgid "directories of the relevant standalone Taon projects."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:144
-msgid "Unless the user explicitly overrides these rules in the <strong>current prompt</strong>:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:133
+msgid "For example, if a task affects:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:134
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock30, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:139
+msgid "The allowed manual modification scope is:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:140
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock31, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:145
+msgid "You may create, modify, move, or delete files within these directories when required by the task."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:146
+msgid "The ability to discover, search, or inspect a project does not automatically grant permission to modify it."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:147
+msgid "Only modify projects directly involved in the requested task."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:148
-msgid "You may inspect the wider Taon workspace, including containers and sibling projects, to understand architecture and existing implementations."
+msgid "Forbidden Manual Modifications"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:149
-msgid "<strong>Read broadly when necessary. Modify narrowly.</strong>"
+msgid "Do not manually create, modify, move, or delete files outside the relevant standalone project's"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:150
-msgid "Taon CLI Permissions"
+msgid "This includes, but is not limited to:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:151
-msgid "AI agents are encouraged to use the Taon CLI as their primary development tool."
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock33, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:152
-msgid "Agents may execute documented Taon CLI commands without requesting additional permission when required to complete the current task."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:156
+msgid "Do not manually modify container-level files."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:153
-msgid "Allowed operations include:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:157
+msgid "Do not modify generated files as a workaround for source-code or configuration restrictions."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:172
-msgid "Common commands include:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:158
+msgid "If completing part of the task requires an out-of-scope modification:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:183
-msgid "This list is not exhaustive. Consult the official documentation at <a href=\"https://taon.dev\">https://taon.dev</a> for available commands and their intended usage."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:164
+msgid "Do not silently bypass these restrictions."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:184
-msgid "Files automatically generated or modified by the Taon CLI are exempt from the manual source-file modification restrictions."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:165
+msgid "Framework-managed changes performed by authorized Taon CLI commands are governed by the Taon CLI Permissions section."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:185
-msgid "Agents should select the appropriate commands, inspect their output, and resolve problems introduced by their implementation."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:167
+msgid "Multi-Project Tasks"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:186
-msgid "Explicit user authorization is still required for:"
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:168
+msgid "A single task may involve multiple standalone Taon projects, even when those projects belong to different Git repositories."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:196
-msgid "Do not assume that every documented Taon command is safe merely because it is available through the CLI."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:169
+msgid "For example:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:170
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock34, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/.ai/rules/general.component.html:175
+msgid "When implementing a multi-project task:"
 msgstr ""

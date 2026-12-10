@@ -2,6 +2,9 @@
 import { CoreModels } from 'tnp-core/src';
 
 // join interface type here
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml } from './CHANGELOG.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml } from './CHANGELOG.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml } from './CHANGELOG.component.html.de-DE.i18n.data';
@@ -19,11 +22,11 @@ import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentHt
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentHtml } from './TODO.component.html.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs } from './TODO.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs } from './TODO.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs } from './api.component.ts.de-DE.i18n.data';;
-export type TaonOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml 
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';;
+export type TaonOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonChangelogComponentTs 
@@ -40,10 +43,7 @@ export type TaonOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonApiComponentTs>;
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonTodoComponentTs>;
 
  // THIS FILE IS GENERATED - DO NOT MODIFY
         

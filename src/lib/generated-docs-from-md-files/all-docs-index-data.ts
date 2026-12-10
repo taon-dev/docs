@@ -1276,13 +1276,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "@taon-dev/docs/README.md",
-    "headingId": "docs",
-    "headingTitle": "docs",
-    "text": "docs Hello from Standalone Project",
-    "api": false
-  },
-  {
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "taon-cli-developer-guide",
     "headingTitle": "Taon CLI — Developer Guide",
@@ -1668,6 +1661,13 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "@taon-dev/docs/README.md",
+    "headingId": "docs",
+    "headingTitle": "docs",
+    "text": "docs Hello from Standalone Project",
+    "api": false
+  },
+  {
     "filePath": "@taon-dev/e-commerce/README.md",
     "headingId": "taon-dev-e-commerce",
     "headingTitle": "@taon-dev/e-commerce",
@@ -1857,13 +1857,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "@taon-dev/session/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
-    "api": false
-  },
-  {
     "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
     "headingId": "session-account-linking-and-backoffice",
     "headingTitle": "Session account linking and backoffice",
@@ -1896,6 +1889,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "backoffice",
     "headingTitle": "Backoffice",
     "text": "Backoffice The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed. The entity changes include nullable Session identity/provider columns, a larger user-agent column, and a unique provider/provider-user-ID identity index. Apply these through the application's normal Taon schema management before deployment. Existing duplicate provider identities must be resolved before applying the unique index. Older sessions are not backfilled with request metadata that is no longer available.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
     "api": false
   },
   {
@@ -3649,6 +3649,13 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "taon/src/lib/taon-migrations/taon-migrations.md",
+    "headingId": "taon-migration-engine",
+    "headingTitle": "Taon Migration Engine",
+    "text": "Taon Migration Engine",
+    "api": false
+  },
+  {
     "filePath": "taon/TODO.md",
     "headingId": "taon-v22-x-x",
     "headingTitle": "Taon v22.X.X",
@@ -3695,13 +3702,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "taon-firedev-v16-x-x",
     "headingTitle": "Taon (Firedev) v16.X.X",
     "text": "Taon (Firedev) v16.X.X ✅ angular v16 support ✅ global packages container isomorphic library build ✅ normal and websql app build ✅ release/build/deploy websql or normal app to github pages ✅ electron app build ✅ prettier, eslint ✅ taon git commands ✅ global sources linked inside import src/ ✅ auto impors fix from 'isomorphic-lib/lib' to 'isomorphic-lib/src'",
-    "api": false
-  },
-  {
-    "filePath": "taon/src/lib/taon-migrations/taon-migrations.md",
-    "headingId": "taon-migration-engine",
-    "headingTitle": "Taon Migration Engine",
-    "text": "Taon Migration Engine",
     "api": false
   },
   {
@@ -3856,27 +3856,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "important-avoid-conflicting-extensions",
     "headingTitle": "Important: Avoid Conflicting Extensions",
     "text": "Important: Avoid Conflicting Extensions Do not use taon-dev.taon and taon-dev.tnp simultaneously. When developing Taon itself, use the taon-dev.tnp extension instead of taon-dev.taon to avoid potential conflicts.",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "tnp-cli-part-of-taon-framework",
-    "headingTitle": "tnp -> CLI part of taon framework",
-    "text": "tnp -> CLI part of taon framework",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "purpose-of-this-project",
-    "headingTitle": "Purpose of this project",
-    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
-    "api": false
-  },
-  {
-    "filePath": "tnp/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO",
     "api": false
   },
   {
@@ -4923,6 +4902,20 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "tnp/README.md",
+    "headingId": "tnp-cli-part-of-taon-framework",
+    "headingTitle": "tnp -> CLI part of taon framework",
+    "text": "tnp -> CLI part of taon framework",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "purpose-of-this-project",
+    "headingTitle": "Purpose of this project",
+    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
+    "api": false
+  },
+  {
     "filePath": "tnp/src/lib/project/abstract/artifacts/npm-lib-and-cli-tool/tools/build-isomorphic-lib/build-isomorphic-lib.md",
     "headingId": "build-isomorphi-lib",
     "headingTitle": "Build isomorphi lib:",
@@ -4955,6 +4948,48 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "taon-worker-microservice",
     "headingTitle": "Taon Worker/Microservice",
     "text": "Taon Worker/Microservice How to start worker/service // your app app/cli function async startWorker() { const worker = new DevModeWorker( 'unique-for-the-whole-os-id-for-service', 'command for starting this service. ex: dev-mode-cli startWorker' ); const ctrl = await worker.cliStartProcedure(); // by default started as child_process // }",
+    "api": false
+  },
+  {
+    "filePath": "tnp/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/docs/START.md",
+    "headingId": "tnp-core-docs",
+    "headingTitle": "tnp-core docs",
+    "text": "tnp-core docs",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/README.md",
+    "headingId": "taon-core-tnp-core",
+    "headingTitle": "taon-core ( tnp-core )",
+    "text": "taon-core ( tnp-core ) Part of taon.dev JavasScript/Typescript most essential helpers Basic taon releated helpers Purpose: lightweight most essential helpers library crossplatform helpers for NodeJs/Browser",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/README.md",
+    "headingId": "usage",
+    "headingTitle": "Usage",
+    "text": "Usage in taon isomorphic libs/apps or any NodeJS apps/libs: import { Helpers } from 'tnp-core'; in any frontend browser apps (except taon libs/apps) import { Helpers } from 'tnp-core/browser';",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/src/lib/lowdb/examples/README.md",
+    "headingId": "examples",
+    "headingTitle": "Examples",
+    "text": "Examples cli.ts - Simple CLI using JSONFileSync adapter server.ts - Express example using JSONFile adapter browser.ts - LocalStorage adapter example in-memory.ts - Example showing how to use in-memory adapter to write fast tests",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO 🔲 helpers refactor to docs 🔲 additional docs",
     "api": false
   },
   {

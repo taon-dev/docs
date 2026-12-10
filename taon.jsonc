@@ -12,6 +12,7 @@
   "genTsDocsInclude": [
     "taon",
     "tnp",
+    "tnp-core",
     "tnp-helpers",
     "isomorphic-lib-v21",
     "ng2-rest",
@@ -37,6 +38,9 @@
 
     "tnp-helpers/.ai",
     "tnp-helpers/AGENTS.md",
+
+    "tnp-core/.ai",
+    "tnp-core/AGENTS.md",
 
     "@taon-dev/ui/.ai",
     "@taon-dev/ui/AGENTS.md",

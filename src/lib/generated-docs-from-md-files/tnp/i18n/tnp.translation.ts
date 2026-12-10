@@ -2,6 +2,9 @@
 import { CoreModels } from 'tnp-core/src';
 
 // join interface type here
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml } from './DEVELOPER_GUIDE.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml } from './DEVELOPER_GUIDE.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml } from './DEVELOPER_GUIDE.component.html.de-DE.i18n.data';
@@ -19,11 +22,11 @@ import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentHtm
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentHtml } from './TODO.component.html.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs } from './TODO.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs } from './TODO.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs } from './api.component.ts.de-DE.i18n.data';;
-export type TnpOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml 
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';;
+export type TnpOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDeveloperGuideComponentTs 
@@ -40,10 +43,7 @@ export type TnpOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGen
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpApiComponentTs>;
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpTodoComponentTs>;
 
  // THIS FILE IS GENERATED - DO NOT MODIFY
         

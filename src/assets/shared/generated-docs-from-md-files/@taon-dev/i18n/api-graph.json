@@ -937,7 +937,7 @@
         "text": "Partial<Record<\"pl-PL\" | \"en-US\" | \"en-GB\" | \"de-DE\" | \"fr-FR\" | \"es-ES\" | \"zh-CN\", string>>",
         "symbolIds": []
       },
-      "value": "{\n  'en-US': 'eng_Latn',\n  'pl-PL': 'pol_Latn',\n  'de-DE': 'deu_Latn',\n}",
+      "value": "{\r\n  'en-US': 'eng_Latn',\r\n  'pl-PL': 'pol_Latn',\r\n  'de-DE': 'deu_Latn',\r\n}",
       "taonCategory": "other"
     },
     "src/lib/local-translation.ts#CONTEXT_SEPARATOR": {
@@ -1230,7 +1230,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "Context is included so NLLB can use it while translating,\nbut only content after CONTEXT_SEPARATOR is returned.",
+        "description": "Context is included so NLLB can use it while translating,\r\nbut only content after CONTEXT_SEPARATOR is returned.",
         "tags": []
       },
       "decorators": [],
@@ -1274,7 +1274,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "hasContext\n      ? `${context!.trim()}\\n\\n${CONTEXT_SEPARATOR}\\n\\n${text.trim()}`\n      : text",
+      "value": "hasContext\r\n      ? `${context!.trim()}\\n\\n${CONTEXT_SEPARATOR}\\n\\n${text.trim()}`\r\n      : text",
       "taonCategory": "other"
     },
     "src/lib/local-translation.ts#protectedInterpolation": {
@@ -1292,7 +1292,7 @@
       "exported": false,
       "exportPaths": [],
       "docs": {
-        "description": "Protect [[ ... ]] before doing glossary substitutions.\n\nThis is intentionally first so glossary entries can never\naccidentally modify interpolation expressions.",
+        "description": "Protect [[ ... ]] before doing glossary substitutions.\r\n\r\nThis is intentionally first so glossary entries can never\r\naccidentally modify interpolation expressions.",
         "tags": []
       },
       "decorators": [],
@@ -1340,7 +1340,7 @@
           "src/lib/local-translation.ts#__type"
         ]
       },
-      "value": "this.protectGlossary(\n      protectedInterpolation.preparedText,\n      glossary,\n    )",
+      "value": "this.protectGlossary(\r\n      protectedInterpolation.preparedText,\r\n      glossary,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/local-translation.ts#result": {
@@ -1517,7 +1517,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "text.replace(/\\[\\[[\\s\\S]*?\\]\\]/g, originalValue => {\n      const placeholder = `TAONINTERPOLATION${replacements.length}PLACEHOLDER`;\n\n      replacements.push({\n        placeholder,\n        originalValue,\n      });\n\n      return placeholder;\n    })",
+      "value": "text.replace(/\\[\\[[\\s\\S]*?\\]\\]/g, originalValue => {\r\n      const placeholder = `TAONINTERPOLATION${replacements.length}PLACEHOLDER`;\r\n\r\n      replacements.push({\r\n        placeholder,\r\n        originalValue,\r\n      });\r\n\r\n      return placeholder;\r\n    })",
       "taonCategory": "other"
     },
     "src/lib/local-translation.ts#placeholder": {
@@ -1621,7 +1621,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "crossPlatformPath([\n      UtilsOs.getRealHomeDir(),\n      dotTaonFolder,\n      'ai-models-cache',\n    ])",
+      "value": "crossPlatformPath([\r\n      UtilsOs.getRealHomeDir(),\r\n      dotTaonFolder,\r\n      'ai-models-cache',\r\n    ])",
       "taonCategory": "other"
     },
     "src/lib/start-cli.ts#startCli": {
@@ -1755,7 +1755,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "await s.translate({\n    from: 'en-US',\n    to: 'de-DE',\n    text: argsv.slice(2).join(' '),\n  })",
+      "value": "await s.translate({\r\n    from: 'en-US',\r\n    to: 'de-DE',\r\n    text: argsv.slice(2).join(' '),\r\n  })",
       "taonCategory": "other"
     },
     "src/lib/translation-manager.ts#globalStorageKeyMainLanguage": {
@@ -1938,7 +1938,7 @@
           "src/lib/translation.ts#Translation"
         ]
       },
-      "value": "GlobalStorage.get(\n      TranslationManagerGlobalStorKey,\n    ) as Set<Translation>",
+      "value": "GlobalStorage.get(\r\n      TranslationManagerGlobalStorKey,\r\n    ) as Set<Translation>",
       "taonCategory": "other"
     },
     "src/lib/translation-manager.ts#error": {
@@ -2132,7 +2132,7 @@
         "src/lib/index.ts"
       ],
       "docs": {
-        "description": "Searching all tags with each gettext probably not a good idea.. maybe some\nkind of object/map can be created/use",
+        "description": "Searching all tags with each gettext probably not a good idea.. maybe some\r\nkind of object/map can be created/use",
         "tags": []
       },
       "decorators": [],
@@ -2784,7 +2784,7 @@
         "text": "UtilsI18n.GettextFile",
         "symbolIds": []
       },
-      "value": "(moduleOrFile as { default?: UtilsI18n.GettextFile }).default ??\n          moduleOrFile",
+      "value": "(moduleOrFile as { default?: UtilsI18n.GettextFile }).default ??\r\n          moduleOrFile",
       "taonCategory": "other"
     },
     "src/lib/translation.ts#binding": {
@@ -2909,7 +2909,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "html\n      ? this.key(this.normalizeHtmlKey(text), context)\n      : undefined",
+      "value": "html\r\n      ? this.key(this.normalizeHtmlKey(text), context)\r\n      : undefined",
       "taonCategory": "other"
     },
     "src/lib/translation.ts#fileCatalog": {
@@ -2973,7 +2973,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "this.findInCatalog(\n      fileCatalog,\n      exactKey,\n      breakKey,\n      htmlKey,\n    )",
+      "value": "this.findInCatalog(\r\n      fileCatalog,\r\n      exactKey,\r\n      breakKey,\r\n      htmlKey,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/translation.ts#lookup": {
@@ -3011,7 +3011,7 @@
           "src/lib/translation.ts#CatalogLookup"
         ]
       },
-      "value": "{\n      exact: new Map(),\n      breaks: new Map(),\n      html: new Map(),\n    }",
+      "value": "{\r\n      exact: new Map(),\r\n      breaks: new Map(),\r\n      html: new Map(),\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/translation.ts#tag": {
@@ -3134,7 +3134,7 @@
         "text": "[Map<string, string>, string][]",
         "symbolIds": []
       },
-      "value": "[\n        [lookup.exact, this.key(text, context)],\n        [lookup.breaks, this.key(this.normalizeBreakNewlines(text), context)],\n      ]",
+      "value": "[\r\n        [lookup.exact, this.key(text, context)],\r\n        [lookup.breaks, this.key(this.normalizeBreakNewlines(text), context)],\r\n      ]",
       "taonCategory": "other"
     },
     "src/lib/translation.ts#entries": {
@@ -3196,7 +3196,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "attributes\n            .replace(\n              /([\\w:-]+)\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)')/g,\n              (\n                _match: string,\n                name: string,\n                doubleQuoted?: string,\n                singleQuoted?: string,\n              ) => {\n                const value = doubleQuoted ?? singleQuoted;\n                entries.push(`${name.toLowerCase()}=${JSON.stringify(value)}`);\n                return '';\n              },\n            )\n            .trim()",
+      "value": "attributes\r\n            .replace(\r\n              /([\\w:-]+)\\s*=\\s*(?:\"([^\"]*)\"|'([^']*)')/g,\r\n              (\r\n                _match: string,\r\n                name: string,\r\n                doubleQuoted?: string,\r\n                singleQuoted?: string,\r\n              ) => {\r\n                const value = doubleQuoted ?? singleQuoted;\r\n                entries.push(`${name.toLowerCase()}=${JSON.stringify(value)}`);\r\n                return '';\r\n              },\r\n            )\r\n            .trim()",
       "taonCategory": "other"
     },
     "src/lib/translate.directive.ts#TranslateDirective": {
@@ -3224,7 +3224,7 @@
       "decorators": [
         {
           "name": "Directive",
-          "expression": "Directive({\n  selector: '[translate]',\n  standalone: true,\n})"
+          "expression": "Directive({\r\n  selector: '[translate]',\r\n  standalone: true,\r\n})"
         }
       ],
       "modifiers": [
@@ -3456,7 +3456,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "useHtml\n      ? this.t.translateHtml(key, this.params, this.translateContext)\n      : this.t.translate(key, this.params, this.translateContext)",
+      "value": "useHtml\r\n      ? this.t.translateHtml(key, this.params, this.translateContext)\r\n      : this.t.translate(key, this.params, this.translateContext)",
       "taonCategory": "other"
     },
     "src/lib/translate.directive.ts#sanitizedHtml": {
@@ -3487,7 +3487,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "this.sanitizer.sanitize(\n      SecurityContext.HTML,\n      translation,\n    )",
+      "value": "this.sanitizer.sanitize(\r\n      SecurityContext.HTML,\r\n      translation,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/translate.pipe.ts#TranslatePipe": {
@@ -3515,7 +3515,7 @@
       "decorators": [
         {
           "name": "Pipe",
-          "expression": "Pipe({\n  name: 'translate',\n  standalone: true,\n  pure: false,\n})"
+          "expression": "Pipe({\r\n  name: 'translate',\r\n  standalone: true,\r\n  pure: false,\r\n})"
         }
       ],
       "modifiers": [
@@ -3713,10 +3713,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/compiler/cjs/types/compiler\").ParsedTemplate",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/@angular/compiler/cjs/types/compiler\").ParsedTemplate",
         "symbolIds": []
       },
-      "value": "parseTemplate(html, fileName, {\n      preserveWhitespaces: true,\n    })",
+      "value": "parseTemplate(html, fileName, {\r\n      preserveWhitespaces: true,\r\n    })",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#messages": {
@@ -3790,7 +3790,7 @@
           "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#pushMessage"
         ]
       },
-      "value": "(\n      node: any,\n      gettextString: string,\n      params?: Record<string, string> | null,\n      context?: string,\n      normalize: (text: string) => string = normalizeHtmlText,\n    ) => {\n      const normalized = normalize(gettextString);\n      if (!normalized) return;\n\n      messages.push({\n        lineNumber: node.sourceSpan.start.line + 1,\n        gettextString: normalized,\n        context,\n      });\n    }",
+      "value": "(\r\n      node: any,\r\n      gettextString: string,\r\n      params?: Record<string, string> | null,\r\n      context?: string,\r\n      normalize: (text: string) => string = normalizeHtmlText,\r\n    ) => {\r\n      const normalized = normalize(gettextString);\r\n      if (!normalized) return;\r\n\r\n      messages.push({\r\n        lineNumber: node.sourceSpan.start.line + 1,\r\n        gettextString: normalized,\r\n        context,\r\n      });\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#normalized": {
@@ -3864,7 +3864,7 @@
           "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#visit"
         ]
       },
-      "value": "(node: any): void => {\n      if (!node || typeof node !== 'object') return;\n\n      if (\n        node.constructor?.name === 'BindingPipe' &&\n        node.name === 'translate'\n      ) {\n        result.push(...extractStaticStringsFromExpression(node.exp));\n        return;\n      }\n\n      for (const value of Object.values(node)) {\n        if (Array.isArray(value)) {\n          for (const item of value) visit(item);\n        } else if (value && typeof value === 'object') {\n          visit(value);\n        }\n      }\n    }",
+      "value": "(node: any): void => {\r\n      if (!node || typeof node !== 'object') return;\r\n\r\n      if (\r\n        node.constructor?.name === 'BindingPipe' &&\r\n        node.name === 'translate'\r\n      ) {\r\n        result.push(...extractStaticStringsFromExpression(node.exp));\r\n        return;\r\n      }\r\n\r\n      for (const value of Object.values(node)) {\r\n        if (Array.isArray(value)) {\r\n          for (const item of value) visit(item);\r\n        } else if (value && typeof value === 'object') {\r\n          visit(value);\r\n        }\r\n      }\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#attrs": {
@@ -3988,7 +3988,7 @@
         "text": "Record<string, string>",
         "symbolIds": []
       },
-      "value": "extractTranslateParams(inputs) ??\n          extractTranslateParamsFromSource(node.sourceSpan.toString())",
+      "value": "extractTranslateParams(inputs) ??\r\n          extractTranslateParamsFromSource(node.sourceSpan.toString())",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#innerHtml": {
@@ -4060,7 +4060,7 @@
         "text": "TmplAstBoundAttribute",
         "symbolIds": []
       },
-      "value": "inputs.find(\n      (i: any) => i.name === 'translate-params' || i.name === 'translateParams',\n    )",
+      "value": "inputs.find(\r\n      (i: any) => i.name === 'translate-params' || i.name === 'translateParams',\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#item": {
@@ -4208,7 +4208,7 @@
         "text": "string[]",
         "symbolIds": []
       },
-      "value": "extractTranslatePipeStringsFromSource(\n          node.sourceSpan.toString(),\n        )",
+      "value": "extractTranslatePipeStringsFromSource(\r\n          node.sourceSpan.toString(),\r\n        )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#child": {
@@ -4582,7 +4582,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "readBalancedParenthesesContent(\n        expression,\n        openParenIndex,\n      )",
+      "value": "readBalancedParenthesesContent(\r\n        expression,\r\n        openParenIndex,\r\n      )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#args": {
@@ -4664,7 +4664,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "args[0]?.constructor?.name === 'LiteralPrimitive' &&\n          typeof args[0].value === 'string'\n            ? args[0].value\n            : undefined",
+      "value": "args[0]?.constructor?.name === 'LiteralPrimitive' &&\r\n          typeof args[0].value === 'string'\r\n            ? args[0].value\r\n            : undefined",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#context": {
@@ -4705,7 +4705,7 @@
         "text": "any",
         "symbolIds": []
       },
-      "value": "args[2]?.constructor?.name === 'LiteralPrimitive' &&\n            typeof args[2].value === 'string'\n              ? args[2].value\n              : undefined",
+      "value": "args[2]?.constructor?.name === 'LiteralPrimitive' &&\r\n            typeof args[2].value === 'string'\r\n              ? args[2].value\r\n              : undefined",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#extractGettextCallsFromHtmlExpression": {
@@ -4864,7 +4864,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "source\n      .replace(/^\\s*\\{\\{\\s*/, '')\n      .replace(/\\s*\\}\\}\\s*$/, '')\n      .trim()",
+      "value": "source\r\n      .replace(/^\\s*\\{\\{\\s*/, '')\r\n      .replace(/\\s*\\}\\}\\s*$/, '')\r\n      .trim()",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#gettextCallRegex": {
@@ -5476,7 +5476,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "JSON.stringify([\n        message.lineNumber,\n        message.gettextString,\n        message.context,\n      ])",
+      "value": "JSON.stringify([\r\n        message.lineNumber,\r\n        message.gettextString,\r\n        message.context,\r\n      ])",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#splitTopLevel": {
@@ -5651,7 +5651,7 @@
         "text": "RegExpMatchArray",
         "symbolIds": []
       },
-      "value": "expression.match(\n      /^\\(([\\s\\S]+)\\)\\s*\\|\\s*translate\\b/,\n    )",
+      "value": "expression.match(\r\n      /^\\(([\\s\\S]+)\\)\\s*\\|\\s*translate\\b/,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#directStringPipe": {
@@ -5682,7 +5682,7 @@
         "text": "RegExpMatchArray",
         "symbolIds": []
       },
-      "value": "expression.match(\n      /(['\"`])((?:\\\\.|(?!\\1)[\\s\\S])*)\\1\\s*\\|\\s*translate\\b/,\n    )",
+      "value": "expression.match(\r\n      /(['\"`])((?:\\\\.|(?!\\1)[\\s\\S])*)\\1\\s*\\|\\s*translate\\b/,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#extractStringLiterals": {
@@ -6156,7 +6156,7 @@
         "text": "RegExpMatchArray",
         "symbolIds": []
       },
-      "value": "fullMatch.match(\n        /\\stranslate\\s*=\\s*[\"']([^\"']+)[\"']/,\n      )",
+      "value": "fullMatch.match(\r\n        /\\stranslate\\s*=\\s*[\"']([^\"']+)[\"']/,\r\n      )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-extract-gettext-translate-from-html.ts#stripHtml": {
@@ -7129,10 +7129,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").SourceFile",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").SourceFile",
         "symbolIds": []
       },
-      "value": "createSourceFile(\n      'inline-component.ts',\n      content,\n      ScriptTarget.Latest,\n      true,\n      ScriptKind.TS,\n    )",
+      "value": "createSourceFile(\r\n      'inline-component.ts',\r\n      content,\r\n      ScriptTarget.Latest,\r\n      true,\r\n      ScriptKind.TS,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#visit": {
@@ -7170,7 +7170,7 @@
           "src/lib/utils-i18n-html.ts#visit"
         ]
       },
-      "value": "(node: any): void => {\n        if (hasTranslateDirective(node) && !hasTranslateTInput(node)) {\n          const opening = node.startSourceSpan?.toString?.();\n\n          if (opening) {\n            const start = node.startSourceSpan.start.offset;\n            const insertAt = findOpenTagInsertPosition(\n              html,\n              start,\n              opening.length,\n            );\n\n            if (insertAt !== -1) {\n              edits.push({\n                index: insertAt,\n                text: ` [translate-t]=\"t\"`,\n              });\n            }\n          }\n        }\n\n        for (const child of node.children ?? []) {\n          visit(child);\n        }\n\n        for (const branch of node.branches ?? []) {\n          for (const child of branch.children ?? []) {\n            visit(child);\n          }\n        }\n      }",
+      "value": "(node: any): void => {\r\n        if (hasTranslateDirective(node) && !hasTranslateTInput(node)) {\r\n          const opening = node.startSourceSpan?.toString?.();\r\n\r\n          if (opening) {\r\n            const start = node.startSourceSpan.start.offset;\r\n            const insertAt = findOpenTagInsertPosition(\r\n              html,\r\n              start,\r\n              opening.length,\r\n            );\r\n\r\n            if (insertAt !== -1) {\r\n              edits.push({\r\n                index: insertAt,\r\n                text: ` [translate-t]=\"t\"`,\r\n              });\r\n            }\r\n          }\r\n        }\r\n\r\n        for (const child of node.children ?? []) {\r\n          visit(child);\r\n        }\r\n\r\n        for (const branch of node.branches ?? []) {\r\n          for (const child of branch.children ?? []) {\r\n            visit(child);\r\n          }\r\n        }\r\n      }",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#decorator": {
@@ -7396,7 +7396,7 @@
         "text": "readonly Decorator[]",
         "symbolIds": []
       },
-      "value": "canHaveDecorators(node)\n      ? getDecorators(node)\n      : undefined",
+      "value": "canHaveDecorators(node)\r\n      ? getDecorators(node)\r\n      : undefined",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#expression": {
@@ -7429,7 +7429,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").LeftHandSideExpression",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").LeftHandSideExpression",
         "symbolIds": []
       },
       "value": "decorator.expression",
@@ -7541,10 +7541,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").ObjectLiteralElementLike",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/typescript/lib/typescript\").ObjectLiteralElementLike",
         "symbolIds": []
       },
-      "value": "firstArg.properties.find(prop => {\n      return (\n        isPropertyAssignment(prop) &&\n        isIdentifier(prop.name) &&\n        prop.name.text === 'template'\n      );\n    })",
+      "value": "firstArg.properties.find(prop => {\r\n      return (\r\n        isPropertyAssignment(prop) &&\r\n        isIdentifier(prop.name) &&\r\n        prop.name.text === 'template'\r\n      );\r\n    })",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#getStringLikeInnerRange": {
@@ -7859,10 +7859,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@angular/compiler/cjs/types/compiler\").ParsedTemplate",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/@angular/compiler/cjs/types/compiler\").ParsedTemplate",
         "symbolIds": []
       },
-      "value": "parseTemplate(html, 'template.html', {\n        preserveWhitespaces: true,\n      })",
+      "value": "parseTemplate(html, 'template.html', {\r\n        preserveWhitespaces: true,\r\n      })",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#opening": {
@@ -7929,7 +7929,7 @@
         "text": "number",
         "symbolIds": []
       },
-      "value": "beforeClose.trimEnd().endsWith('/')\n        ? start + beforeClose.lastIndexOf('/')\n        : start + closeIndex",
+      "value": "beforeClose.trimEnd().endsWith('/')\r\n        ? start + beforeClose.lastIndexOf('/')\r\n        : start + closeIndex",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.ts#child": {
@@ -8745,7 +8745,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "crossPlatformPath([\n        destinationAbsFolderPath,\n        `${locale}.po`,\n      ])",
+      "value": "crossPlatformPath([\r\n        destinationAbsFolderPath,\r\n        `${locale}.po`,\r\n      ])",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.ts#UtilsPoFile.generatePoFileContent": {
@@ -9900,7 +9900,7 @@
           "src/lib/utils-po-file.ts#flush"
         ]
       },
-      "value": "() => {\n      if (\n        current.refs.length > 0 ||\n        current.msgctxt !== undefined ||\n        current.msgid !== undefined ||\n        current.msgstr !== undefined\n      ) {\n        entries.push(current);\n      }\n\n      current = { refs: [] };\n      activeField = null;\n    }",
+      "value": "() => {\r\n      if (\r\n        current.refs.length > 0 ||\r\n        current.msgctxt !== undefined ||\r\n        current.msgid !== undefined ||\r\n        current.msgstr !== undefined\r\n      ) {\r\n        entries.push(current);\r\n      }\r\n\r\n      current = { refs: [] };\r\n      activeField = null;\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.ts#line": {
@@ -10548,7 +10548,7 @@
         "text": "\"\\n import { Component, OnInit } from \\\"@angular/core\\\";\\nimport { Translation } from \\\"@taon-dev/i18n/src\\\";\\nimport { Taon } from \\\"taon/src\\\";\\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\\n\\n@Component({\\n  selector: \\\"selector-name\\\",\\n  template: `\\n    <mat-card-content>\\n      <h3 translate>Example hello world from backend API:</h3>\\n      {{ t.gettext(\\\"hello world from backend:\\\") }}\\n      <strong>{{ hello$ | async }}</strong>\\n    </mat-card-content>\\n  `,\\n})\\nexport class NameComponent {\\n    t = t.for(this);\\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\\n\\n}\\n\\n\"",
         "symbolIds": []
       },
-      "value": "`\n import { Component, OnInit } from \"@angular/core\";\nimport { Translation } from \"@taon-dev/i18n/src\";\nimport { Taon } from \"taon/src\";\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\n\n@Component({\n  selector: \"selector-name\",\n  template: \\`\n    <mat-card-content>\n      <h3 translate>Example hello world from backend API:</h3>\n      {{ t.gettext(\"hello world from backend:\") }}\n      <strong>{{ hello$ | async }}</strong>\n    </mat-card-content>\n  \\`,\n})\nexport class NameComponent {\n    t = t.for(this);\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\n\n}\n\n`",
+      "value": "`\r\n import { Component, OnInit } from \"@angular/core\";\r\nimport { Translation } from \"@taon-dev/i18n/src\";\r\nimport { Taon } from \"taon/src\";\r\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\r\n\r\n@Component({\r\n  selector: \"selector-name\",\r\n  template: \\`\r\n    <mat-card-content>\r\n      <h3 translate>Example hello world from backend API:</h3>\r\n      {{ t.gettext(\"hello world from backend:\") }}\r\n      <strong>{{ hello$ | async }}</strong>\r\n    </mat-card-content>\r\n  \\`,\r\n})\r\nexport class NameComponent {\r\n    t = t.for(this);\r\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\r\n\r\n}\r\n\r\n`",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.test.ts#html": {
@@ -10674,7 +10674,7 @@
         "text": "\"<div>\\n  <h3 translate>Build with <code>taon</code></h3>\\n  <p translate>Use the <strong>production</strong> configuration.</p>\\n</div>\"",
         "symbolIds": []
       },
-      "value": "`<div>\n  <h3 translate>Build with <code>taon</code></h3>\n  <p translate>Use the <strong>production</strong> configuration.</p>\n</div>`",
+      "value": "`<div>\r\n  <h3 translate>Build with <code>taon</code></h3>\r\n  <p translate>Use the <strong>production</strong> configuration.</p>\r\n</div>`",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.test.ts#result": {
@@ -10741,7 +10741,7 @@
         "text": "\"\\n import { Component, OnInit } from \\\"@angular/core\\\";\\nimport { Translation } from \\\"@taon-dev/i18n/src\\\";\\nimport { Taon } from \\\"taon/src\\\";\\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\\n\\n@Component({\\n  selector: \\\"selector-name\\\",\\n  template: `\\n    <mat-card-content>\\n      <h3 translate>Example hello world from backend API:</h3>\\n      {{ t.gettext(\\\"hello world from backend:\\\") }}\\n      <strong>{{ hello$ | async }}</strong>\\n    </mat-card-content>\\n  `,\\n})\\nexport class NameComponent {\\n    t = t.for(this);\\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\\n\\n}\\n\\n\"",
         "symbolIds": []
       },
-      "value": "`\n import { Component, OnInit } from \"@angular/core\";\nimport { Translation } from \"@taon-dev/i18n/src\";\nimport { Taon } from \"taon/src\";\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\n\n@Component({\n  selector: \"selector-name\",\n  template: \\`\n    <mat-card-content>\n      <h3 translate>Example hello world from backend API:</h3>\n      {{ t.gettext(\"hello world from backend:\") }}\n      <strong>{{ hello$ | async }}</strong>\n    </mat-card-content>\n  \\`,\n})\nexport class NameComponent {\n    t = t.for(this);\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\n\n}\n\n`",
+      "value": "`\r\n import { Component, OnInit } from \"@angular/core\";\r\nimport { Translation } from \"@taon-dev/i18n/src\";\r\nimport { Taon } from \"taon/src\";\r\nconst t = Translation.for(Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP);\r\n\r\n@Component({\r\n  selector: \"selector-name\",\r\n  template: \\`\r\n    <mat-card-content>\r\n      <h3 translate>Example hello world from backend API:</h3>\r\n      {{ t.gettext(\"hello world from backend:\") }}\r\n      <strong>{{ hello$ | async }}</strong>\r\n    </mat-card-content>\r\n  \\`,\r\n})\r\nexport class NameComponent {\r\n    t = t.for(this);\r\n    signalText = this.t.signal.gettext('hello',null,'helo from component');\r\n\r\n}\r\n\r\n`",
       "taonCategory": "other"
     },
     "src/lib/utils-i18n-html.test.ts#changed": {
@@ -10777,7 +10777,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "UtilsI18nHtml.replaceTranslatePipieDirectiveTContext(\n      htmlAngularInlineComponent,\n    )",
+      "value": "UtilsI18nHtml.replaceTranslatePipieDirectiveTContext(\r\n      htmlAngularInlineComponent,\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file-extracto-to-json.test.ts#poContent": {
@@ -10818,7 +10818,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "'\\uFEFF' +\n      `\nmsgid \"\"\nmsgstr \"\"\n\"Language: de_DE\\\\\\\\n\"\n\n#: lib/example.ts:4\nmsgid \"Access prohibited\"\nmsgstr \"Zugriff verboten\"\n`",
+      "value": "'\\uFEFF' +\r\n      `\r\nmsgid \"\"\r\nmsgstr \"\"\r\n\"Language: de_DE\\\\\\\\n\"\r\n\r\n#: lib/example.ts:4\r\nmsgid \"Access prohibited\"\r\nmsgstr \"Zugriff verboten\"\r\n`",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file-extracto-to-json.test.ts#result": {
@@ -10859,7 +10859,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "UtilsPoFile.generatePoFileContent(\n      [\n        {\n          fileAbsPath: '/project/lib/example.ts',\n          fileRelativePath: 'lib/example.ts',\n          tags: [\n            {\n              lineNumber: 10,\n              gettextString: 'Displayed \"message\"',\n              translation: 'Eine \"Nachricht\"\\\\nmit neuer Zeile',\n            },\n          ],\n        },\n      ],\n      'de-DE',\n    )",
+      "value": "UtilsPoFile.generatePoFileContent(\r\n      [\r\n        {\r\n          fileAbsPath: '/project/lib/example.ts',\r\n          fileRelativePath: 'lib/example.ts',\r\n          tags: [\r\n            {\r\n              lineNumber: 10,\r\n              gettextString: 'Displayed \"message\"',\r\n              translation: 'Eine \"Nachricht\"\\\\nmit neuer Zeile',\r\n            },\r\n          ],\r\n        },\r\n      ],\r\n      'de-DE',\r\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.test.ts#po": {
@@ -10900,7 +10900,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "String.raw`\n#: src/lib/docs.html:8\nmsgctxt \"docs-install\"\nmsgid \"\"\n\"Run <code>{{ context.codeblock0 }}</code> before opening the \"\n\"<a href=\\\"/docs/setup\\\"><strong>setup guide</strong></a>.\"\nmsgstr \"\"\n\"Przed otwarciem <a href=\\\"/docs/setup\\\"><strong>instrukcji konfiguracji</strong></a> \"\n\"uruchom <code>{{ context.codeblock0 }}</code>.\"\n`",
+      "value": "String.raw`\r\n#: src/lib/docs.html:8\r\nmsgctxt \"docs-install\"\r\nmsgid \"\"\r\n\"Run <code>{{ context.codeblock0 }}</code> before opening the \"\r\n\"<a href=\\\"/docs/setup\\\"><strong>setup guide</strong></a>.\"\r\nmsgstr \"\"\r\n\"Przed otwarciem <a href=\\\"/docs/setup\\\"><strong>instrukcji konfiguracji</strong></a> \"\r\n\"uruchom <code>{{ context.codeblock0 }}</code>.\"\r\n`",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.test.ts#freshFromSource": {
@@ -10951,7 +10951,7 @@
         "text": "UtilsI18n.GettextFile",
         "symbolIds": []
       },
-      "value": "{\n      fileAbsPath: 'c:/project/src/lib/docs.html',\n      fileRelativePath,\n      isAppFile: false,\n      tags: [\n        {\n          lineNumber: 24,\n          gettextString,\n          context: 'docs-install',\n        },\n      ],\n    }",
+      "value": "{\r\n      fileAbsPath: 'c:/project/src/lib/docs.html',\r\n      fileRelativePath,\r\n      isAppFile: false,\r\n      tags: [\r\n        {\r\n          lineNumber: 24,\r\n          gettextString,\r\n          context: 'docs-install',\r\n        },\r\n      ],\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.test.ts#oldFromPo": {
@@ -10992,7 +10992,7 @@
         "text": "UtilsI18n.GettextFile",
         "symbolIds": []
       },
-      "value": "{\n      fileAbsPath: 'src/lib/test.component.html',\n      tags: [\n        {\n          lineNumber: 10,\n          gettextString: 'Save',\n          translation: 'Zapisz',\n        },\n        {\n          lineNumber: 11,\n          gettextString: 'Save',\n          context: 'admin',\n          translation: 'Zapisz admina',\n        },\n      ],\n    }",
+      "value": "{\r\n      fileAbsPath: 'src/lib/test.component.html',\r\n      tags: [\r\n        {\r\n          lineNumber: 10,\r\n          gettextString: 'Save',\r\n          translation: 'Zapisz',\r\n        },\r\n        {\r\n          lineNumber: 11,\r\n          gettextString: 'Save',\r\n          context: 'admin',\r\n          translation: 'Zapisz admina',\r\n        },\r\n      ],\r\n    }",
       "taonCategory": "other"
     },
     "src/lib/utils-po-file.test.ts#fileRelativePath": {
@@ -11179,7 +11179,7 @@
       "optional": true,
       "abstract": false,
       "docs": {
-        "description": "Nearby source-language text used only to give the translator\nadditional context.\n\nContext is never returned from translate().",
+        "description": "Nearby source-language text used only to give the translator\r\nadditional context.\r\n\r\nContext is never returned from translate().",
         "tags": []
       },
       "decorators": [],
@@ -11389,7 +11389,7 @@
       "optional": true,
       "abstract": false,
       "docs": {
-        "description": "Run one tiny translation after loading.\n\nThis removes most of the delay from the first real translation,\nbut it performs a small amount of additional inference work.",
+        "description": "Run one tiny translation after loading.\r\n\r\nThis removes most of the delay from the first real translation,\r\nbut it performs a small amount of additional inference work.",
         "tags": []
       },
       "decorators": [],
@@ -11521,7 +11521,7 @@
       "optional": false,
       "abstract": false,
       "docs": {
-        "description": "Downloads, caches and loads the translation model.\n\nMultiple simultaneous calls share the same initialization promise.\nAfter this resolves, translate() reuses the already loaded model.",
+        "description": "Downloads, caches and loads the translation model.\r\n\r\nMultiple simultaneous calls share the same initialization promise.\r\nAfter this resolves, translate() reuses the already loaded model.",
         "tags": []
       },
       "decorators": [],
@@ -12224,7 +12224,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<\"pl-PL\" | \"en-US\" | \"en-GB\" | \"de-DE\" | \"fr-FR\" | \"es-ES\" | \"zh-CN\">",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<\"pl-PL\" | \"en-US\" | \"en-GB\" | \"de-DE\" | \"fr-FR\" | \"es-ES\" | \"zh-CN\">",
         "symbolIds": []
       }
     },
@@ -12302,7 +12302,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<UtilsI18n.LangOption[]>",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<UtilsI18n.LangOption[]>",
         "symbolIds": []
       }
     },
@@ -12466,7 +12466,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<(\"pl-PL\" | \"en-US\" | \"en-GB\" | \"de-DE\" | \"fr-FR\" | \"es-ES\" | \"zh-CN\")[]>",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<(\"pl-PL\" | \"en-US\" | \"en-GB\" | \"de-DE\" | \"fr-FR\" | \"es-ES\" | \"zh-CN\")[]>",
         "symbolIds": []
       }
     },
@@ -12518,7 +12518,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<boolean>",
+        "text": "import(\"C:/Users/darek/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<boolean>",
         "symbolIds": []
       }
     },

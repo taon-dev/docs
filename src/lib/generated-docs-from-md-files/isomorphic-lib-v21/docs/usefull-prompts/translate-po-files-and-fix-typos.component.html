@@ -1,30 +1,161 @@
-<article  class="taon-md-doc"><p><span translate="" [translate-t]="t">Fix all translations in the </span><code>{{ context.codeblock0 }}</code><span translate="" [translate-t]="t"> files for the following locales only:</span></p>
+<article  class="taon-md-doc"><h1 id="review-and-fix-project-translations" translate="" [translate-t]="t">Review and Fix Project Translations</h1>
+<p><span translate="" [translate-t]="t">Review and correct all translations for the languages configured in the project's </span><code>{{ context.codeblock0 }}</code><span translate="" [translate-t]="t"> file.</span></p>
+<h2 id="1-determine-supported-languages" translate="" [translate-t]="t">1. Determine Supported Languages</h2>
+<p><span translate="" [translate-t]="t">Before making any changes, read the </span><code>{{ context.codeblock1 }}</code><span translate="" [translate-t]="t"> property in </span><code>{{ context.codeblock2 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">For example:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock3, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-jsonc">{{ context.codeblock3 }}</code></pre></div>
+<p translate="" [translate-t]="t">This property defines the languages that must be reviewed and maintained.</p>
 <ul>
-<li><code>{{ context.codeblock1 }}</code></li>
-<li><code>{{ context.codeblock2 }}</code></li>
+<li>Do NOT assume which languages are supported.</li>
+<li>Do NOT hardcode a list of target locales.</li>
+<li>Review all configured locales, including the source language if a corresponding <code>{{ context.codeblock4 }}</code> file exists.</li>
+<li>Do NOT modify translation catalogs for languages that are not configured.</li>
+<li>Do NOT introduce new languages.</li>
+<li>Do NOT modify <code>{{ context.codeblock5 }}</code>.</li>
 </ul>
-<p><span translate="" [translate-t]="t">Also review </span><code>{{ context.codeblock3 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock4 }}</code><span translate="" [translate-t]="t" translate-html=""> files for <strong>clear typos or obvious language/grammar mistakes in translatable source strings</strong>.</span></p>
-<p translate="" [translate-t]="t">Requirements:</p>
+<p><span translate="" [translate-t]="t">If </span><code>{{ context.codeblock6 }}</code><span translate="" [translate-t]="t"> is missing, empty, or invalid, report the issue instead of guessing which languages should be maintained.</span></p>
+<h2 id="2-review-translation-catalogs" translate="" [translate-t]="t">2. Review Translation Catalogs</h2>
+<p><span translate="" [translate-t]="t">Review all applicable </span><code>{{ context.codeblock7 }}</code><span translate="" [translate-t]="t"> files for the configured locales.</span></p>
+<p translate="" [translate-t]="t">Identify and correct:</p>
 <ul>
-<li>Review and fix all incorrect, missing, or poor-quality translations in the <code>{{ context.codeblock5 }}</code> and <code>{{ context.codeblock6 }}</code> <code>{{ context.codeblock7 }}</code> files.</li>
-<li>Preserve the meaning and intent of the original source strings.</li>
-<li>Keep placeholders, interpolation variables, formatting, and special syntax unchanged.</li>
-<li>Preserve valid <code>{{ context.codeblock8 }}</code> file structure and metadata.</li>
-<li>Do not modify any other locale <code>{{ context.codeblock9 }}</code> files.</li>
+<li>Missing translations.</li>
+<li>Incorrect translations.</li>
+<li>Incomplete translations.</li>
+<li>Poor-quality or unnatural translations.</li>
+<li>Spelling and grammar mistakes.</li>
+<li>Incorrect punctuation.</li>
+<li>Inconsistent terminology.</li>
+<li>Incorrect plural forms.</li>
+<li>Untranslated entries.</li>
+<li>Fuzzy translations that require correction or verification.</li>
 </ul>
-<p><span translate="" [translate-t]="t">For </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> files:</span></p>
+<p translate="" [translate-t]="t">Translations should sound natural to native speakers and be appropriate for a professional application.</p>
+<p translate="" [translate-t]="t">Preserve the meaning, intent, and context of the original source strings.</p>
+<p translate="" [translate-t]="t">Where necessary, inspect the corresponding source code to understand how a translated string is used.</p>
+<p translate="" [translate-t]="t">Maintain consistent terminology across the entire project, especially for buttons, menus, forms, notifications, validation messages, and administrative interfaces.</p>
+<h2 id="3-preserve-translation-syntax" translate="" [translate-t]="t">3. Preserve Translation Syntax</h2>
+<p translate="" [translate-t]="t">Preserve all technical elements within translation strings, including:</p>
 <ul>
-<li>Fix only <strong>clear typos, misspellings, or obvious grammar mistakes</strong> in user-facing/translatable strings.</li>
-<li>Do not rewrite or rephrase text merely for style.</li>
-<li>Do not change application logic, TypeScript code, HTML structure, bindings, variables, or formatting unless required to correct the translation string.</li>
-<li>When a source translation string is corrected, make sure the corresponding <code>{{ context.codeblock12 }}</code> and <code>{{ context.codeblock13 }}</code> translations remain correct and consistent.</li>
+<li>Translation parameters such as <code>{{ context.codeblock8 }}</code>.</li>
+<li>Interpolation variables.</li>
+<li>HTML markup.</li>
+<li>Markdown formatting.</li>
+<li>Escape sequences.</li>
+<li>Special characters.</li>
+<li>Line breaks.</li>
+<li>Pluralization syntax.</li>
 </ul>
-<p translate="" [translate-t]="t">Allowed files:</p>
+<p translate="" [translate-t]="t">For example:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock9, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-po">{{ context.codeblock9 }}</code></pre></div>
+<p translate="" [translate-t]="t">Parameter names and syntax must remain unchanged, although their position within the translated sentence may change to accommodate the grammar of the target language.</p>
+<p><span translate="" [translate-t]="t">Preserve valid </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t"> file structure, encoding, headers, metadata, source references, and pluralization configuration.</span></p>
+<p translate="" [translate-t]="t">Remove fuzzy flags only after the corresponding translation has been reviewed and verified.</p>
+<h2 id="4-review-translatable-source-strings" translate="" [translate-t]="t">4. Review Translatable Source Strings</h2>
+<p><span translate="" [translate-t]="t">Review </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> files inside </span><code>{{ context.codeblock13 }}</code><span translate="" [translate-t]="t"> for clear language mistakes in existing user-facing and translatable source strings.</span></p>
+<p translate="" [translate-t]="t">Correct only:</p>
 <ul>
-<li><code>{{ context.codeblock14 }}</code> <code>{{ context.codeblock15 }}</code> files</li>
-<li><code>{{ context.codeblock16 }}</code> <code>{{ context.codeblock17 }}</code> files</li>
-<li><code>{{ context.codeblock18 }}</code> files containing translatable strings</li>
-<li><code>{{ context.codeblock19 }}</code> files containing translatable strings</li>
+<li>Obvious typos.</li>
+<li>Misspellings.</li>
+<li>Clear grammatical mistakes.</li>
+<li>Incorrect punctuation.</li>
+<li>Accidental duplicate words.</li>
+<li>Clearly incorrect word usage.</li>
 </ul>
-<p translate="" [translate-t]="t" translate-html=""><strong>Do not modify any other files.</strong></p>
+<p translate="" [translate-t]="t">Do NOT rewrite or rephrase correctly written text merely for stylistic reasons.</p>
+<p translate="" [translate-t]="t">Do NOT perform a general internationalization migration or introduce translations for previously untranslated source strings as part of this task.</p>
+<p translate="" [translate-t]="t">Do NOT change:</p>
+<ul>
+<li>Application logic.</li>
+<li>TypeScript functionality.</li>
+<li>HTML structure.</li>
+<li>Angular bindings.</li>
+<li>Variables or identifiers.</li>
+<li>Translation parameters.</li>
+<li>Existing translation mechanisms.</li>
+<li>Component styling.</li>
+<li>Unrelated formatting.</li>
+</ul>
+<p translate="" [translate-t]="t">Make only the minimum source-code changes necessary to correct the affected text.</p>
+<h2 id="5-mandatory-translation-extraction" translate="" [translate-t]="t">5. Mandatory Translation Extraction</h2>
+<p><span translate="" [translate-t]="t">Whenever a translatable source string is modified in a </span><code>{{ context.codeblock14 }}</code><span translate="" [translate-t]="t"> or </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t"> file, run the following command from the root of the affected Taon project:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock16, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock16Html"></code></pre></div>
+<p translate="" [translate-t]="t">This is mandatory whenever source translation strings change.</p>
+<p translate="" [translate-t]="t">After extraction:</p>
+<ol>
+<li>Inspect the updated <code>{{ context.codeblock17 }}</code> files.</li>
+<li>Locate newly extracted or corrected source strings.</li>
+<li>Restore or update their corresponding translations for every configured locale.</li>
+<li>Ensure that valid existing translations have not been lost.</li>
+<li>Verify that corrected source strings and their translations remain consistent.</li>
+</ol>
+<p><span translate="" [translate-t]="t">If additional source translation strings are modified after extraction, run </span><code>{{ context.codeblock18 }}</code><span translate="" [translate-t]="t"> again.</span></p>
+<p translate="" [translate-t]="t">The final translation extraction must occur after the last source translation string modification and before the final translation catalog review.</p>
+<p><span translate="" [translate-t]="t">If only </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> translations are modified and no source strings have changed, extraction is not required.</span></p>
+<p translate="" [translate-t]="t">Do NOT merely recommend running the extraction command. Execute it yourself when required.</p>
+<p translate="" [translate-t]="t">Do NOT silently ignore extraction failures.</p>
+<h2 id="6-preserve-existing-translations" translate="" [translate-t]="t">6. Preserve Existing Translations</h2>
+<p><span translate="" [translate-t]="t">When correcting a source translation string, remember that changing its </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t"> may cause the translation extractor to treat it as a new entry.</span></p>
+<p translate="" [translate-t]="t">Ensure that:</p>
+<ul>
+<li>Existing valid translations are carried over to the corrected source string.</li>
+<li>Translations remain consistent across all configured locales.</li>
+<li>Previously translated entries do not become untranslated because of source corrections.</li>
+<li>Translation parameters remain compatible.</li>
+<li>Existing high-quality translations are not unnecessarily rewritten.</li>
+</ul>
+<p translate="" [translate-t]="t">Do NOT replace correct translations simply because an alternative wording is possible.</p>
+<h2 id="7-allowed-files" translate="" [translate-t]="t">7. Allowed Files</h2>
+<p translate="" [translate-t]="t">You may manually modify only:</p>
+<ul>
+<li><code>{{ context.codeblock21 }}</code> files belonging to locales configured in <code>{{ context.codeblock22 }}</code>.</li>
+<li><code>{{ context.codeblock23 }}</code> files inside <code>{{ context.codeblock24 }}</code> containing translatable source strings that require correction.</li>
+<li><code>{{ context.codeblock25 }}</code> files inside <code>{{ context.codeblock26 }}</code> containing translatable source strings that require correction.</li>
+</ul>
+<p><span translate="" [translate-t]="t">Files automatically maintained by </span><code>{{ context.codeblock27 }}</code><span translate="" [translate-t]="t"> are permitted exceptions when their changes are necessary for translation synchronization.</span></p>
+<p translate="" [translate-t]="t">Do NOT manually modify generated translation infrastructure.</p>
+<p translate="" [translate-t]="t">Do NOT modify:</p>
+<ul>
+<li><code>{{ context.codeblock28 }}</code>.</li>
+<li><code>{{ context.codeblock29 }}</code>.</li>
+<li>Project configuration.</li>
+<li>Translation catalogs for unconfigured locales.</li>
+<li>Unrelated source files.</li>
+<li>Tests.</li>
+<li>Stylesheets.</li>
+<li>Documentation.</li>
+</ul>
+<p translate="" [translate-t]="t">Do NOT build, initialize, start, publish, or release the project.</p>
+<h2 id="8-definition-of-done" translate="" [translate-t]="t">8. Definition of Done</h2>
+<p translate="" [translate-t]="t">The task is complete only when:</p>
+<ul>
+<li>Supported locales have been determined from <code>{{ context.codeblock30 }}</code>.</li>
+<li>All applicable <code>{{ context.codeblock31 }}</code> files for the configured locales have been reviewed.</li>
+<li>Missing, incorrect, and poor-quality translations have been corrected.</li>
+<li>Obvious language mistakes in existing translatable source strings have been corrected.</li>
+<li>Translation parameters and special syntax have been preserved.</li>
+<li><code>{{ context.codeblock32 }}</code> has been executed successfully if source translation strings were modified.</li>
+<li>All configured translation catalogs are consistent with the final source strings.</li>
+<li>No unrelated files or application functionality have been modified.</li>
+</ul>
+<p translate="" [translate-t]="t">Provide a concise summary containing:</p>
+<ul>
+<li>Detected locales.</li>
+<li>Translation catalogs reviewed and modified.</li>
+<li>Source strings corrected.</li>
+<li>Translation extraction results, if applicable.</li>
+<li>Remaining translation issues or limitations.</li>
+</ul>
+<p translate="" [translate-t]="t">Do not claim that the task is complete if any mandatory requirement remains unresolved.</p>
 </article>

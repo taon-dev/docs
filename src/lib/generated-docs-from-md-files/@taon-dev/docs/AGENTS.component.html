@@ -93,20 +93,30 @@
 </ul>
 <p translate="" [translate-t]="t">Follow the translation and file modification permissions defined in the General rules.</p>
 <h2 id="implementation-verification" translate="" [translate-t]="t">Implementation Verification</h2>
-<p translate="" [translate-t]="t">After making source-code changes:</p>
-<ul>
-<li>Format the affected code using the appropriate Taon CLI command.</li>
+<p translate="" [translate-t]="t">After completing source-code changes, perform the following verification steps in each affected standalone Taon project:</p>
+<ol>
+<li>Run <code>{{ context.codeblock15 }}</code> to format the source code.</li>
+<li>Run <code>{{ context.codeblock16 }}</code> to check compliance with coding standards and Taon-specific rules.</li>
 <li>Run the smallest relevant test or build that provides meaningful verification.</li>
+</ol>
+<p translate="" [translate-t]="t">Requirements:</p>
+<ul>
+<li>Always run <code>{{ context.codeblock17 }}</code> and <code>{{ context.codeblock18 }}</code> from the root directory of each modified standalone project.</li>
+<li>Do not substitute these commands with direct Prettier, ESLint, or other formatting and linting tools.</li>
+<li>Do not run these commands from a container project root.</li>
+<li>Resolve formatting, linting, compilation, and test errors introduced by your implementation.</li>
+<li>Repeat the relevant verification commands after applying fixes.</li>
 <li>Verify affected consuming projects when changing shared functionality or public APIs.</li>
-<li>Resolve errors introduced by your implementation.</li>
 <li>Distinguish pre-existing failures from newly introduced failures.</li>
+<li>Review the final changes and avoid retaining unrelated formatting or automatic linting changes.</li>
 <li>Verify that all manual modifications remain within the permitted source directories.</li>
 </ul>
+<p translate="" [translate-t]="t">Do not consider the implementation complete until the required verification steps have been performed or their blockers have been explicitly reported.</p>
 <p translate="" [translate-t]="t">Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked.</p>
 <p translate="" [translate-t]="t">Source-code inspection alone does not constitute successful runtime verification.</p>
 <p translate="" [translate-t]="t">Report any verification that could not be completed, including the reason.</p>
 <h2 id="working-principle" translate="" [translate-t]="t">Working Principle</h2>
-<p><span translate="" [translate-t]="t">Discover projects structurally through </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock16 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p><span translate="" [translate-t]="t">Discover projects structurally through </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t">.</span></p>
 <p translate="" [translate-t]="t">Search selectively within the source directories of relevant standalone projects.</p>
 <p translate="" [translate-t]="t">Read applicable documentation and project-specific instructions.</p>
 <p translate="" [translate-t]="t">Reuse existing Taon functionality.</p>

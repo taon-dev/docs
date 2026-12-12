@@ -32,12 +32,6 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComp
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.de-DE.i18n.data';
@@ -79,7 +73,13 @@ import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthers
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentHtml } from './TAON-VS-OTHERS.component.html.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.de-DE.i18n.data';;
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs } from './link-test.component.ts.de-DE.i18n.data';;
 export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsAdditionalCommandsComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsAdditionalCommandsComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsAdditionalCommandsComponentHtml 
@@ -110,12 +110,6 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
@@ -157,7 +151,13 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs>;
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentTs>;
 
  // THIS FILE IS GENERATED - DO NOT MODIFY
         

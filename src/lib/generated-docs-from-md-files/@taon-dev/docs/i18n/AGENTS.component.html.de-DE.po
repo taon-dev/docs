@@ -29,7 +29,7 @@ msgid "Before starting implementation, identify the current Taon project type by
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:6
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:109
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:119
 msgid "."
 msgstr ""
 
@@ -171,53 +171,61 @@ msgid "Implementation Verification"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:96
-msgid "After making source-code changes:"
+msgid "After completing source-code changes, perform the following verification steps in each affected standalone Taon project:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:105
-msgid "Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:106
-msgid "Source-code inspection alone does not constitute successful runtime verification."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:107
-msgid "Report any verification that could not be completed, including the reason."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:108
-msgid "Working Principle"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:109
-msgid "Discover projects structurally through"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:109
-msgid "and"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:110
-msgid "Search selectively within the source directories of relevant standalone projects."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:111
-msgid "Read applicable documentation and project-specific instructions."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:112
-msgid "Reuse existing Taon functionality."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:113
-msgid "Modify narrowly within the permitted source directories."
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:102
+msgid "Requirements:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:114
-msgid "Verify thoroughly using the Taon CLI."
+msgid "Do not consider the implementation complete until the required verification steps have been performed or their blockers have been explicitly reported."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:115
+msgid "Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:116
+msgid "Source-code inspection alone does not constitute successful runtime verification."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:117
+msgid "Report any verification that could not be completed, including the reason."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:118
+msgid "Working Principle"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:119
+msgid "Discover projects structurally through"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:119
+msgid "and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:120
+msgid "Search selectively within the source directories of relevant standalone projects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:121
+msgid "Read applicable documentation and project-specific instructions."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:122
+msgid "Reuse existing Taon functionality."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:123
+msgid "Modify narrowly within the permitted source directories."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:124
+msgid "Verify thoroughly using the Taon CLI."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/AGENTS.component.html:125
 msgid "The <a [href]=\"baseHref + &quot;/.ai/rules/general.md&quot;\">General rules</a> remain the authoritative source for search boundaries, modification permissions, and operational restrictions."
 msgstr ""

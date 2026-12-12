@@ -8,9 +8,6 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21Age
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs } from './AGENTS.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs } from './AGENTS.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs } from './AGENTS.component.ts.de-DE.i18n.data';
-import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.en-US.i18n.data';
-import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml } from './README.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml } from './README.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml } from './README.component.html.de-DE.i18n.data';
@@ -22,16 +19,16 @@ import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21Tod
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentHtml } from './TODO.component.html.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs } from './TODO.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs } from './TODO.component.ts.pl-PL.i18n.data';
-import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';;
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs } from './TODO.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs } from './api.component.ts.de-DE.i18n.data';;
 export type IsomorphicLibV21Override = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AgentsComponentTs 
-| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs 
-| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ReadmeComponentHtml 
@@ -43,7 +40,10 @@ export type IsomorphicLibV21Override = CoreModels.DeepPartial<EnUsTraslationOver
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentHtml 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs 
-| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs>;
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21TodoComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21ApiComponentTs>;
 
  // THIS FILE IS GENERATED - DO NOT MODIFY
         

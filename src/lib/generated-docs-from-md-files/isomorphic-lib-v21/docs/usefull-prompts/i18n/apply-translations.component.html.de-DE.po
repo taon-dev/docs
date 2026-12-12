@@ -13,196 +13,177 @@ msgid "Apply the existing Taon internationalization (i18n) system to"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:2
-msgid "."
+msgid ", including frontend, backend, and shared/isomorphic code."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:3
-msgid "Follow the project's existing <strong>Internationalization (i18n)</strong> rules exactly."
+msgid "Follow the project's existing <strong>Internationalization (i18n)</strong> rules and general coding conventions."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:4
-msgid "Goal"
+msgid "This is a comprehensive internationalization migration, not a refactoring task."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:5
-msgid "Go through the entire"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:5
-msgid "directory and find user-visible text that should be translated."
+msgid "1. Preparation and Supported Languages"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:6
-msgid "Replace appropriate hardcoded user-visible strings with the Taon translation system."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:7
-msgid "This applies to both:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:12
-msgid "Do NOT blindly translate every string."
+msgid "Before making changes:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:13
-msgid "Only translate text that is intended to be displayed or communicated to the user."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:91
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:274
+msgid "For example:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:14
-msgid "Frontend"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:15
-msgid "Inspect all applicable frontend files inside"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:15
-msgid ", including:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:35
-msgid "Examples of strings that SHOULD normally be translated:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:36
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:41
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock4, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:46
-msgid "Convert them using the appropriate Taon translation mechanism."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:19
+msgid "This property is the single source of truth for supported locales."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:47
-msgid "Choose the correct API"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:26
+msgid "For container projects, apply these rules independently to each affected standalone Taon project."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:48
-msgid "Use the simplest appropriate translation mechanism."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:27
+msgid "Canonical source language"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:49
-msgid "Prefer Signal translations when the value should react to language changes:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:28
+msgid "English is the canonical source language, regardless of the application's default display language."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:50
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock5, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:29
+msgid "All translatable source strings must be written in correct, natural English."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:55
-msgid "Use normal synchronous translations when reactivity is unnecessary:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:30
+msgid "Existing non-English user-facing strings must also be internationalized."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:56
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:31
+msgid "For example, replace:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:32
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock6, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:61
-msgid "Use Observable translations only when the translation naturally belongs to an existing RxJS stream:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:37
+msgid "With:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:62
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:38
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock7, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:67
-msgid "Do NOT create an Observable solely for translation."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:43
+msgid "Preserve the original meaning in the corresponding translation catalog."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:68
-msgid "For simple template text, use the project's supported template translation mechanism when appropriate:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:44
+msgid "Polish:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:69
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:45
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock8, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:74
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:225
-msgid "or:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:50
+msgid "German:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:75
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:51
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock9, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:80
-msgid "Follow existing project conventions when deciding between these approaches."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:56
+msgid "Apply this approach to every configured non-English locale."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:81
-msgid "Translation parameters"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:57
+msgid "2. Identify What Requires Translation"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:82
-msgid "Do NOT construct translated sentences by concatenating translated and dynamic fragments when the whole sentence can be translated."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:58
+msgid "Systematically inspect the entire"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:83
-msgid "Avoid:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:58
+msgid "directory, including:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:84
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock10, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:73
+msgid "Do not translate strings blindly. Determine their purpose by inspecting their usage."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:89
-msgid "Prefer:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:74
+msgid "What NOT to translate"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:90
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:75
+msgid "Preserve internal and machine-readable values, including:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:92
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock11, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:95
-msgid "This allows translators to translate the complete sentence correctly."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:96
-msgid "Backend"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:97
+msgid "The value"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:97
-msgid "Inspect backend code for user-facing text returned or sent to users."
+msgid "is an icon identifier and must remain unchanged."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:98
-msgid "Examples include:"
+msgid "Similarly:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:107
-msgid "For controller request translation, use the request-specific"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:107
-msgid "provided by Taon:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:108
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:99
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock13, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:113
-msgid "Do NOT create:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:104
+msgid "Must remain unchanged, while:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:114
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:105
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock14, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:119
-msgid "for controller request translation."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:110
+msgid "Should be translated if the receiving API supports translated values."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:111
+msgid "When translating displayed enum or status labels, preserve their underlying programmatic values."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:112
+msgid "3. Frontend Internationalization"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:113
+msgid "Reuse existing translation infrastructure."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:114
+msgid "If a file already contains:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:115
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock15, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:120
-msgid "Backend controller translations must use the"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:120
-msgid "supplied through:"
+msgid "Or:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:121
@@ -210,165 +191,368 @@ msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:126
-msgid "Use only synchronous translation APIs there."
+msgid "Reuse it rather than introducing duplicate translation helpers."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:127
-msgid "Do NOT use:"
+msgid "Inspect nearby files and the existing implementation when uncertain about Taon APIs."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:128
+msgid "Choose the appropriate translation API"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:129
+msgid "Prefer Signal translations when values must react to language changes:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:130
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock17, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:133
-msgid "on the backend."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:134
-msgid "What NOT to translate"
-msgstr ""
-
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:135
-msgid "Do NOT translate strings that are internal implementation details."
+msgid "Use synchronous translations when reactivity is unnecessary:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:136
-msgid "Examples:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:137
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock18, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:141
+msgid "Use Observable translations only when translation naturally belongs to an existing RxJS stream:"
+msgstr ""
+
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:142
-msgid "Also do NOT translate:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:165
-msgid "For example:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:166
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:171
-msgid "is a Material icon identifier and MUST NOT be translated."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:147
+msgid "Do not create Observables solely for translation."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:172
-msgid "Likewise:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:148
+msgid "Template translations"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:173
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:149
+msgid "For simple template text, prefer:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:150
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock20, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:155
+msgid "Alternatively, use the existing translation directive when appropriate:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:156
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:178
-msgid "is a route path and MUST NOT be translated."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:161
+msgid "Ensure that the required translation field, directive imports, and configuration are present."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:179
-msgid "But:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:162
+msgid "Also translate user-facing attribute values:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:180
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:163
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:185
-msgid "is user-visible and SHOULD be translated if the API supports translated values there."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:168
+msgid "Translation parameters and extraction compatibility"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:186
-msgid "Preserve behavior"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:169
+msgid "Translate complete sentences instead of concatenating translated fragments."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:187
-msgid "This task is an <strong>i18n migration</strong>, not a refactoring task."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:170
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:183
+msgid "Avoid:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:188
-msgid "Do NOT:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:171
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:199
-msgid "Make only changes required to correctly internationalize user-visible text."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:176
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:189
+msgid "Prefer:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:200
-msgid "Scope restrictions"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:177
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:201
-msgid "Follow the project's general coding rules."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:182
+msgid "Use explicit string literals compatible with the Taon translation extractor."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:202
-msgid "In particular:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:184
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock25, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:217
-msgid "Existing translations"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:190
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock26, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:218
-msgid "Before changing a file, inspect how translation is already implemented in that file and nearby files."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:195
+msgid "Use the existing Taon pluralization and formatting mechanisms when applicable."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:196
+msgid "Do not invent translation APIs."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:197
+msgid "Initialization and type safety"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:206
+msgid "4. Backend and Isomorphic Internationalization"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:207
+msgid "For backend controller request translations, use the request-specific"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:207
+msgid "provided by Taon:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:208
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock31, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:213
+msgid "Do NOT create a separate translation helper for controller request translation:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:214
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock32, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:219
-msgid "If a file already has:"
+msgid "Use only synchronous translation APIs on the backend."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:220
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock28, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "Do not use:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:221
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock33, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:226
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock29, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "Never store request-specific translation instances in global or shared application state."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:231
-msgid "reuse the existing setup."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:227
+msgid "For backend code outside controller request handlers, follow existing Taon mechanisms for obtaining the appropriate translation context."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:232
-msgid "Do NOT create duplicate translation helpers."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:228
+msgid "Preserve API contracts"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:233
-msgid "Preserve existing translated strings unless they are clearly incorrect."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:229
+msgid "Translate human-readable messages without changing machine-readable values."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:234
-msgid "Work systematically"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:235
-msgid "Process the complete"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:230
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock34, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:235
-msgid "tree."
+msgid "Before translating a response string, verify that it is not used for comparisons, branching, or error identification."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:236
-msgid "Do not stop after converting a few obvious components."
+msgid "Preserve isomorphic architecture"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:237
-msgid "For each applicable file:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:246
-msgid "The task is complete only after the entire"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:245
+msgid "5. Mandatory Translation Extraction"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:246
-msgid "tree has been inspected for applicable user-visible strings."
+msgid "Whenever translation-related source files are created, modified, deleted, moved, or renamed, run:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:247
-msgid "When uncertain whether a string is user-visible, inspect its usage before modifying it. Do not translate strings blindly based only on their English-looking content."
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock35, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:252
+msgid "Execute the command from the root of each affected standalone Taon project."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:253
+msgid "Required workflow"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:262
+msgid "Always run a final extraction after the last translation-related source modification, followed by a final translation catalog review."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:263
+msgid "If additional source changes are made, repeat extraction."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:270
+msgid "Successful translation extraction is mandatory for task completion."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:271
+msgid "6. Complete All Configured Translations"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:272
+msgid "Running"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:272
+msgid "alone is NOT sufficient."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:273
+msgid "After extraction, manually review and complete the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:273
+msgid "translation catalogs for"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:273
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:297
+msgid "."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:281
+msgid "Apply this dynamically to the actual project configuration."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:282
+msgid "Translation quality requirements"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:295
+msgid "Do not leave unintentionally empty"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:295
+msgid "entries in active non-English translation catalogs."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:296
+msgid "Do not copy English source strings into non-English translations as a shortcut. Identical values are acceptable only when linguistically appropriate."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:297
+msgid "When correcting an existing source string, preserve or migrate its existing translations to the corrected"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:298
+msgid "Do not modify catalogs for unconfigured locales."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:299
+msgid "Generated files"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:300
+msgid "Translation catalogs ("
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:300
+msgid "files) are an explicit exception to the restriction on manually editing generated files."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:301
+msgid "Agents MUST manually maintain their translated content."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:302
+msgid "Do not manually modify generated translation import maps or other generated translation infrastructure."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:303
+msgid "7. Scope, Safety, and Systematic Execution"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:304
+msgid "This task must preserve existing application behavior and architecture."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:305
+msgid "Allowed changes"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:312
+msgid "Restrictions"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:313
+msgid "Do not:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:331
+msgid "When generated content contains untranslated strings, locate its original source or supported generation workflow."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:332
+msgid "If the original source cannot be modified within the permitted scope, report it as an outstanding issue."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:333
+msgid "Systematic execution"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:334
+msgid "Before modifying source files, enumerate all applicable files and organize them into logical groups by directory, feature, or module."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:335
+msgid "Maintain an internal progress checklist throughout the task."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:345
+msgid "Do not stop after internationalizing a few obvious components."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:346
+msgid "8. Final Verification and Definition of Done"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:347
+msgid "Before completing the task:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:358
+msgid "Run the final:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:359
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock53, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:364
+msgid "After extraction, review all configured translation catalogs and complete any remaining missing translations."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:365
+msgid "<strong>The task is complete only when:</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:377
+msgid "Provide a concise final summary containing:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.html:387
+msgid "Do not claim that the internationalization migration is complete if any mandatory completion condition remains unresolved."
 msgstr ""

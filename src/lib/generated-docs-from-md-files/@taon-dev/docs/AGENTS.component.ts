@@ -52,9 +52,17 @@ codeblock13: "src/",
 // @taonSkipNextLineCut
 codeblock14: "linked-projects.json",
 // @taonSkipNextLineCut
-codeblock15: "taon.jsonc",
+codeblock15: "taon prettier",
 // @taonSkipNextLineCut
-codeblock16: "linked-projects.json"
+codeblock16: "taon lint",
+// @taonSkipNextLineCut
+codeblock17: "taon prettier",
+// @taonSkipNextLineCut
+codeblock18: "taon lint",
+// @taonSkipNextLineCut
+codeblock19: "taon.jsonc",
+// @taonSkipNextLineCut
+codeblock20: "linked-projects.json"
   };
 
   headings: DocsHeading[] = [

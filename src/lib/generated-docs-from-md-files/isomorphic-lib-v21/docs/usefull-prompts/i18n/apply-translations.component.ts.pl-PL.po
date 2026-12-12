@@ -4,17 +4,25 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:51
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:55
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:89
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:85
 msgid "No results found"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:39
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:43
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:47
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:41
+msgid "Save changes"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:73
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:77
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:81
 msgid "Save"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:69
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:121
 msgid "Something went wrong"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/apply-translations.component.ts:133
+msgid "User not found"
 msgstr ""

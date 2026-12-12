@@ -1,248 +1,388 @@
 <article  class="taon-md-doc"><h1 id="apply-internationalization-to-the-entire-project" translate="" [translate-t]="t">Apply Internationalization to the Entire Project</h1>
-<p><span translate="" [translate-t]="t">Apply the existing Taon internationalization (i18n) system to </span><strong></strong><span translate="" [translate-t]="t">.</span></p>
-<p translate="" [translate-t]="t" translate-html="">Follow the project's existing <strong>Internationalization (i18n)</strong> rules exactly.</p>
-<h2 id="goal" translate="" [translate-t]="t">Goal</h2>
-<p><span translate="" [translate-t]="t">Go through the entire </span><code>{{ context.codeblock1 }}</code><span translate="" [translate-t]="t"> directory and find user-visible text that should be translated.</span></p>
-<p translate="" [translate-t]="t">Replace appropriate hardcoded user-visible strings with the Taon translation system.</p>
-<p translate="" [translate-t]="t">This applies to both:</p>
+<p><span translate="" [translate-t]="t">Apply the existing Taon internationalization (i18n) system to </span><strong></strong><span translate="" [translate-t]="t">, including frontend, backend, and shared/isomorphic code.</span></p>
+<p translate="" [translate-t]="t" translate-html="">Follow the project's existing <strong>Internationalization (i18n)</strong> rules and general coding conventions.</p>
+<p translate="" [translate-t]="t">This is a comprehensive internationalization migration, not a refactoring task.</p>
+<h2 id="1-preparation-and-supported-languages" translate="" [translate-t]="t">1. Preparation and Supported Languages</h2>
+<p translate="" [translate-t]="t">Before making changes:</p>
 <ul>
-<li>frontend code</li>
-<li>backend code</li>
+<li>Read the project's existing instructions and internationalization rules.</li>
+<li>Follow the project's initialization requirements. Run <code>{{ context.codeblock1 }}</code> only if required by the existing instructions.</li>
+<li>Inspect existing working-tree changes and preserve unrelated user modifications.</li>
+<li>Read <code>{{ context.codeblock2 }}</code> from <code>{{ context.codeblock3 }}</code>.</li>
 </ul>
-<p translate="" [translate-t]="t">Do NOT blindly translate every string.</p>
-<p translate="" [translate-t]="t">Only translate text that is intended to be displayed or communicated to the user.</p>
-<h2 id="frontend" translate="" [translate-t]="t">Frontend</h2>
-<p><span translate="" [translate-t]="t">Inspect all applicable frontend files inside </span><code>{{ context.codeblock2 }}</code><span translate="" [translate-t]="t">, including:</span></p>
-<ul>
-<li>Angular components</li>
-<li>component templates</li>
-<li>services</li>
-<li>directives</li>
-<li>dialogs</li>
-<li>forms</li>
-<li>validation messages</li>
-<li>notifications</li>
-<li>tooltips</li>
-<li>labels</li>
-<li>buttons</li>
-<li>menu items</li>
-<li>placeholders</li>
-<li>titles</li>
-<li>empty-state messages</li>
-<li>confirmation messages</li>
-<li>errors intended for the user</li>
-</ul>
-<p translate="" [translate-t]="t">Examples of strings that SHOULD normally be translated:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock3, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock3Html"></code></pre></div>
+<p translate="" [translate-t]="t">For example:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock4, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock4Html"></code></pre></div>
-<p translate="" [translate-t]="t">Convert them using the appropriate Taon translation mechanism.</p>
-<h3 id="choose-the-correct-api" translate="" [translate-t]="t">Choose the correct API</h3>
-<p translate="" [translate-t]="t">Use the simplest appropriate translation mechanism.</p>
-<p translate="" [translate-t]="t">Prefer Signal translations when the value should react to language changes:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock5, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock5Html"></code></pre></div>
-<p translate="" [translate-t]="t">Use normal synchronous translations when reactivity is unnecessary:</p>
+        </span><pre><code class="language-jsonc">{{ context.codeblock4 }}</code></pre></div>
+<p translate="" [translate-t]="t">This property is the single source of truth for supported locales.</p>
+<ul>
+<li>Do not hardcode supported languages.</li>
+<li>Do not introduce additional languages.</li>
+<li>Do not modify <code>{{ context.codeblock5 }}</code>.</li>
+<li>If the property is missing, empty, or invalid, report the issue instead of guessing.</li>
+</ul>
+<p translate="" [translate-t]="t">For container projects, apply these rules independently to each affected standalone Taon project.</p>
+<h3 id="canonical-source-language" translate="" [translate-t]="t">Canonical source language</h3>
+<p translate="" [translate-t]="t">English is the canonical source language, regardless of the application's default display language.</p>
+<p translate="" [translate-t]="t">All translatable source strings must be written in correct, natural English.</p>
+<p translate="" [translate-t]="t">Existing non-English user-facing strings must also be internationalized.</p>
+<p translate="" [translate-t]="t">For example, replace:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock6, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock6Html"></code></pre></div>
-<p translate="" [translate-t]="t">Use Observable translations only when the translation naturally belongs to an existing RxJS stream:</p>
+<p translate="" [translate-t]="t">With:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock7, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock7Html"></code></pre></div>
-<p translate="" [translate-t]="t">Do NOT create an Observable solely for translation.</p>
-<p translate="" [translate-t]="t">For simple template text, use the project's supported template translation mechanism when appropriate:</p>
+<p translate="" [translate-t]="t">Preserve the original meaning in the corresponding translation catalog.</p>
+<p translate="" [translate-t]="t">Polish:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock8, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock8Html"></code></pre></div>
-<p translate="" [translate-t]="t">or:</p>
+        </span><pre><code class="language-po">{{ context.codeblock8 }}</code></pre></div>
+<p translate="" [translate-t]="t">German:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock9, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock9Html"></code></pre></div>
-<p translate="" [translate-t]="t">Follow existing project conventions when deciding between these approaches.</p>
-<h3 id="translation-parameters" translate="" [translate-t]="t">Translation parameters</h3>
-<p translate="" [translate-t]="t">Do NOT construct translated sentences by concatenating translated and dynamic fragments when the whole sentence can be translated.</p>
-<p translate="" [translate-t]="t">Avoid:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock10, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock10Html"></code></pre></div>
-<p translate="" [translate-t]="t">Prefer:</p>
+        </span><pre><code class="language-po">{{ context.codeblock9 }}</code></pre></div>
+<p translate="" [translate-t]="t">Apply this approach to every configured non-English locale.</p>
+<h2 id="2-identify-what-requires-translation" translate="" [translate-t]="t">2. Identify What Requires Translation</h2>
+<p><span translate="" [translate-t]="t">Systematically inspect the entire </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t"> directory, including:</span></p>
+<ul>
+<li>Angular components, templates, services, and directives.</li>
+<li>Backend controllers, services, and shared code.</li>
+<li>Buttons, labels, menus, titles, and placeholders.</li>
+<li>Tooltips, accessibility labels, and image alternative text.</li>
+<li>Forms and validation messages.</li>
+<li>Dialogs and confirmation messages.</li>
+<li>Notifications, alerts, and user-facing errors.</li>
+<li>Loading, progress, and empty-state messages.</li>
+<li>Table headers, pagination labels, and displayed status labels.</li>
+<li>API response messages intended for users.</li>
+<li>Emails and other user-facing communications.</li>
+<li>User-facing application configuration.</li>
+</ul>
+<p translate="" [translate-t]="t">Do not translate strings blindly. Determine their purpose by inspecting their usage.</p>
+<h3 id="what-not-to-translate" translate="" [translate-t]="t">What NOT to translate</h3>
+<p translate="" [translate-t]="t">Preserve internal and machine-readable values, including:</p>
+<ul>
+<li>Enum values and technical constants.</li>
+<li>Object properties and code identifiers.</li>
+<li>Database table and column names.</li>
+<li>API paths, route paths, and file paths.</li>
+<li>CSS classes and selectors.</li>
+<li>IDs, storage keys, and configuration keys.</li>
+<li>Environment variable names and event names.</li>
+<li>Error codes, protocol values, and MIME types.</li>
+<li>Material icon names.</li>
+<li>Developer-only logging and debugging messages.</li>
+<li>Regular expressions and technical test fixtures.</li>
+<li>Brand names, personal names, and proper nouns that should remain unchanged.</li>
+<li>User-generated content and content managed through separate CMS or database localization mechanisms.</li>
+</ul>
+<p translate="" [translate-t]="t">For example:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock11, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock11Html"></code></pre></div>
-<p translate="" [translate-t]="t">This allows translators to translate the complete sentence correctly.</p>
-<h2 id="backend" translate="" [translate-t]="t">Backend</h2>
-<p translate="" [translate-t]="t">Inspect backend code for user-facing text returned or sent to users.</p>
-<p translate="" [translate-t]="t">Examples include:</p>
-<ul>
-<li>API response messages</li>
-<li>validation messages</li>
-<li>authentication messages</li>
-<li>emails</li>
-<li>notifications</li>
-<li>user-facing errors</li>
-</ul>
-<p><span translate="" [translate-t]="t">For controller request translation, use the request-specific </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> provided by Taon:</span></p>
+        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock11Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">The value </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> is an icon identifier and must remain unchanged.</span></p>
+<p translate="" [translate-t]="t">Similarly:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock13, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock13Html"></code></pre></div>
-<p translate="" [translate-t]="t">Do NOT create:</p>
+<p translate="" [translate-t]="t">Must remain unchanged, while:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock14, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock14Html"></code></pre></div>
-<p translate="" [translate-t]="t">for controller request translation.</p>
-<p><span translate="" [translate-t]="t">Backend controller translations must use the </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t"> supplied through:</span></p>
+<p translate="" [translate-t]="t">Should be translated if the receiving API supports translated values.</p>
+<p translate="" [translate-t]="t">When translating displayed enum or status labels, preserve their underlying programmatic values.</p>
+<h2 id="3-frontend-internationalization" translate="" [translate-t]="t">3. Frontend Internationalization</h2>
+<p translate="" [translate-t]="t">Reuse existing translation infrastructure.</p>
+<p translate="" [translate-t]="t">If a file already contains:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock15, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock15Html"></code></pre></div>
+<p translate="" [translate-t]="t">Or:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock16, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock16Html"></code></pre></div>
-<p translate="" [translate-t]="t">Use only synchronous translation APIs there.</p>
-<p translate="" [translate-t]="t">Do NOT use:</p>
+<p translate="" [translate-t]="t">Reuse it rather than introducing duplicate translation helpers.</p>
+<p translate="" [translate-t]="t">Inspect nearby files and the existing implementation when uncertain about Taon APIs.</p>
+<h3 id="choose-the-appropriate-translation-api" translate="" [translate-t]="t">Choose the appropriate translation API</h3>
+<p translate="" [translate-t]="t">Prefer Signal translations when values must react to language changes:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock17, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock17Html"></code></pre></div>
-<p translate="" [translate-t]="t">on the backend.</p>
-<h2 id="what-not-to-translate" translate="" [translate-t]="t">What NOT to translate</h2>
-<p translate="" [translate-t]="t">Do NOT translate strings that are internal implementation details.</p>
-<p translate="" [translate-t]="t">Examples:</p>
+<p translate="" [translate-t]="t">Use synchronous translations when reactivity is unnecessary:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock18, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock18Html"></code></pre></div>
-<p translate="" [translate-t]="t">Also do NOT translate:</p>
-<ul>
-<li>enum values</li>
-<li>object/property names</li>
-<li>database column names</li>
-<li>entity names used internally</li>
-<li>API paths</li>
-<li>route paths</li>
-<li>file paths</li>
-<li>CSS classes</li>
-<li>selectors</li>
-<li>IDs</li>
-<li>storage keys</li>
-<li>configuration keys</li>
-<li>environment variable names</li>
-<li>event names</li>
-<li>logging/debugging messages intended only for developers</li>
-<li>protocol values</li>
-<li>MIME types</li>
-<li>Material icon names</li>
-<li>code identifiers</li>
-<li>test data unless it represents actual user-visible UI text</li>
-</ul>
-<p translate="" [translate-t]="t">For example:</p>
+<p translate="" [translate-t]="t">Use Observable translations only when translation naturally belongs to an existing RxJS stream:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock19, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock19Html"></code></pre></div>
-<p><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t"> is a Material icon identifier and MUST NOT be translated.</span></p>
-<p translate="" [translate-t]="t">Likewise:</p>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock19Html"></code></pre></div>
+<p translate="" [translate-t]="t">Do not create Observables solely for translation.</p>
+<h3 id="template-translations" translate="" [translate-t]="t">Template translations</h3>
+<p translate="" [translate-t]="t">For simple template text, prefer:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock20, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock20Html"></code></pre></div>
+<p translate="" [translate-t]="t">Alternatively, use the existing translation directive when appropriate:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock21, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock21Html"></code></pre></div>
-<p translate="" [translate-t]="t">is a route path and MUST NOT be translated.</p>
-<p translate="" [translate-t]="t">But:</p>
+        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock21Html"></code></pre></div>
+<p translate="" [translate-t]="t">Ensure that the required translation field, directive imports, and configuration are present.</p>
+<p translate="" [translate-t]="t">Also translate user-facing attribute values:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock22, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock22Html"></code></pre></div>
-<p translate="" [translate-t]="t">is user-visible and SHOULD be translated if the API supports translated values there.</p>
-<h2 id="preserve-behavior" translate="" [translate-t]="t">Preserve behavior</h2>
-<p translate="" [translate-t]="t" translate-html="">This task is an <strong>i18n migration</strong>, not a refactoring task.</p>
-<p translate="" [translate-t]="t">Do NOT:</p>
-<ul>
-<li>redesign components</li>
-<li>change business logic</li>
-<li>change application behavior</li>
-<li>rename unrelated variables</li>
-<li>reorganize files</li>
-<li>introduce new architecture</li>
-<li>modify APIs unnecessarily</li>
-<li>perform unrelated cleanup</li>
-</ul>
-<p translate="" [translate-t]="t">Make only changes required to correctly internationalize user-visible text.</p>
-<h2 id="scope-restrictions" translate="" [translate-t]="t">Scope restrictions</h2>
-<p translate="" [translate-t]="t">Follow the project's general coding rules.</p>
-<p translate="" [translate-t]="t">In particular:</p>
-<ul>
-<li>modify files only inside <code>{{ context.codeblock23 }}</code></li>
-<li>do NOT modify <code>{{ context.codeblock24 }}</code></li>
-<li>do NOT modify <code>{{ context.codeblock25 }}</code></li>
-<li>do NOT modify project configuration</li>
-<li>do NOT create tests</li>
-<li>do NOT create <code>{{ context.codeblock26 }}</code></li>
-<li>do NOT create <code>{{ context.codeblock27 }}</code></li>
-<li>do NOT create test configuration</li>
-<li>do NOT build the project</li>
-<li>do NOT publish anything</li>
-<li>do NOT release anything</li>
-<li>do NOT initialize anything</li>
-</ul>
-<h2 id="existing-translations" translate="" [translate-t]="t">Existing translations</h2>
-<p translate="" [translate-t]="t">Before changing a file, inspect how translation is already implemented in that file and nearby files.</p>
-<p translate="" [translate-t]="t">If a file already has:</p>
+        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock22Html"></code></pre></div>
+<h3 id="translation-parameters-and-extraction-compatibility" translate="" [translate-t]="t">Translation parameters and extraction compatibility</h3>
+<p translate="" [translate-t]="t">Translate complete sentences instead of concatenating translated fragments.</p>
+<p translate="" [translate-t]="t">Avoid:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock28, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock23, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock28Html"></code></pre></div>
-<p translate="" [translate-t]="t">or:</p>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock23Html"></code></pre></div>
+<p translate="" [translate-t]="t">Prefer:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock29, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock24, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock29Html"></code></pre></div>
-<p translate="" [translate-t]="t">reuse the existing setup.</p>
-<p translate="" [translate-t]="t">Do NOT create duplicate translation helpers.</p>
-<p translate="" [translate-t]="t">Preserve existing translated strings unless they are clearly incorrect.</p>
-<h2 id="work-systematically" translate="" [translate-t]="t">Work systematically</h2>
-<p><span translate="" [translate-t]="t">Process the complete </span><code>{{ context.codeblock30 }}</code><span translate="" [translate-t]="t"> tree.</span></p>
-<p translate="" [translate-t]="t">Do not stop after converting a few obvious components.</p>
-<p translate="" [translate-t]="t">For each applicable file:</p>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock24Html"></code></pre></div>
+<p translate="" [translate-t]="t">Use explicit string literals compatible with the Taon translation extractor.</p>
+<p translate="" [translate-t]="t">Avoid:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock25, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock25Html"></code></pre></div>
+<p translate="" [translate-t]="t">Prefer:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock26, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock26Html"></code></pre></div>
+<p translate="" [translate-t]="t">Use the existing Taon pluralization and formatting mechanisms when applicable.</p>
+<p translate="" [translate-t]="t">Do not invent translation APIs.</p>
+<h3 id="initialization-and-type-safety" translate="" [translate-t]="t">Initialization and type safety</h3>
+<ul>
+<li>Initialize translation helpers before accessing them.</li>
+<li>Preserve existing property, input, output, and return types.</li>
+<li>Do not replace a <code>{{ context.codeblock27 }}</code> with a <code>{{ context.codeblock28 }}</code> or <code>{{ context.codeblock29 }}</code> unless the consuming code supports it.</li>
+<li>Ensure signals are consumed correctly.</li>
+<li>Ensure reactive translations update when the active language changes.</li>
+<li>Avoid permanently capturing translated values during initialization when they must remain reactive.</li>
+</ul>
+<h2 id="4-backend-and-isomorphic-internationalization" translate="" [translate-t]="t">4. Backend and Isomorphic Internationalization</h2>
+<p><span translate="" [translate-t]="t">For backend controller request translations, use the request-specific </span><code>{{ context.codeblock30 }}</code><span translate="" [translate-t]="t"> provided by Taon:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock31, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock31Html"></code></pre></div>
+<p translate="" [translate-t]="t">Do NOT create a separate translation helper for controller request translation:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock32, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock32Html"></code></pre></div>
+<p translate="" [translate-t]="t">Use only synchronous translation APIs on the backend.</p>
+<p translate="" [translate-t]="t">Do not use:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock33, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock33Html"></code></pre></div>
+<p translate="" [translate-t]="t">Never store request-specific translation instances in global or shared application state.</p>
+<p translate="" [translate-t]="t">For backend code outside controller request handlers, follow existing Taon mechanisms for obtaining the appropriate translation context.</p>
+<h3 id="preserve-api-contracts" translate="" [translate-t]="t">Preserve API contracts</h3>
+<p translate="" [translate-t]="t">Translate human-readable messages without changing machine-readable values.</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock34, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock34Html"></code></pre></div>
+<p translate="" [translate-t]="t">Before translating a response string, verify that it is not used for comparisons, branching, or error identification.</p>
+<h3 id="preserve-isomorphic-architecture" translate="" [translate-t]="t">Preserve isomorphic architecture</h3>
+<ul>
+<li>Preserve Taon browser/backend region markers and decorators.</li>
+<li>Preserve platform-specific import conventions.</li>
+<li>Do not introduce Angular-specific APIs into backend-only code.</li>
+<li>Do not introduce backend-only dependencies into browser code.</li>
+<li>Reuse translation mechanisms compatible with the relevant execution environment.</li>
+<li>Do not duplicate business logic to introduce translations.</li>
+</ul>
+<h2 id="5-mandatory-translation-extraction" translate="" [translate-t]="t">5. Mandatory Translation Extraction</h2>
+<p translate="" [translate-t]="t">Whenever translation-related source files are created, modified, deleted, moved, or renamed, run:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock35, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock35Html"></code></pre></div>
+<p translate="" [translate-t]="t">Execute the command from the root of each affected standalone Taon project.</p>
+<h3 id="required-workflow" translate="" [translate-t]="t">Required workflow</h3>
 <ol>
-<li>inspect the file for user-visible text</li>
-<li>distinguish user-visible strings from internal/programmatic strings</li>
-<li>apply the appropriate Taon translation mechanism</li>
-<li>preserve dynamic parameters using <code>{{ context.codeblock31 }}</code></li>
-<li>preserve existing behavior</li>
-<li>continue to the next file</li>
+<li>Inspect and internationalize a logical batch of source files.</li>
+<li>Run <code>{{ context.codeblock36 }}</code>.</li>
+<li>Inspect the resulting translation catalog changes.</li>
+<li>Complete missing translations for every configured non-English locale.</li>
+<li>Resolve extraction-related issues.</li>
+<li>Continue with the remaining source files.</li>
 </ol>
-<p><span translate="" [translate-t]="t">The task is complete only after the entire </span><code>{{ context.codeblock32 }}</code><span translate="" [translate-t]="t"> tree has been inspected for applicable user-visible strings.</span></p>
-<p translate="" [translate-t]="t">When uncertain whether a string is user-visible, inspect its usage before modifying it. Do not translate strings blindly based only on their English-looking content.</p>
+<p translate="" [translate-t]="t">Always run a final extraction after the last translation-related source modification, followed by a final translation catalog review.</p>
+<p translate="" [translate-t]="t">If additional source changes are made, repeat extraction.</p>
+<ul>
+<li>Do not merely recommend running the command. Execute it yourself.</li>
+<li>Do not replace extraction with manually creating translation source entries.</li>
+<li>Do not run a project build instead of extraction.</li>
+<li>Do not silently ignore extraction failures.</li>
+</ul>
+<p translate="" [translate-t]="t">Successful translation extraction is mandatory for task completion.</p>
+<h2 id="6-complete-all-configured-translations" translate="" [translate-t]="t">6. Complete All Configured Translations</h2>
+<p><span translate="" [translate-t]="t">Running </span><code>{{ context.codeblock37 }}</code><span translate="" [translate-t]="t"> alone is NOT sufficient.</span></p>
+<p><span translate="" [translate-t]="t">After extraction, manually review and complete the </span><code>{{ context.codeblock38 }}</code><span translate="" [translate-t]="t"> translation catalogs for </span><strong></strong><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">For example:</p>
+<ul>
+<li><code>{{ context.codeblock40 }}</code>: preserve English source strings and existing English catalog conventions.</li>
+<li><code>{{ context.codeblock41 }}</code>: provide complete Polish translations.</li>
+<li><code>{{ context.codeblock42 }}</code>: provide complete German translations.</li>
+<li><code>{{ context.codeblock43 }}</code>: provide complete Spanish translations.</li>
+</ul>
+<p translate="" [translate-t]="t">Apply this dynamically to the actual project configuration.</p>
+<h3 id="translation-quality-requirements" translate="" [translate-t]="t">Translation quality requirements</h3>
+<ul>
+<li>Translate all missing and newly extracted entries.</li>
+<li>Correct clearly incorrect, incomplete, or poor-quality existing translations.</li>
+<li>Use natural, grammatically correct language.</li>
+<li>Preserve the original meaning and intent.</li>
+<li>Maintain consistent terminology throughout the application.</li>
+<li>Preserve translation parameters, interpolation variables, HTML, Markdown, and special syntax.</li>
+<li>Preserve valid <code>{{ context.codeblock44 }}</code> structure, headers, metadata, encoding, and pluralization rules.</li>
+<li>Complete all required plural translation forms.</li>
+<li>Preserve existing high-quality translations.</li>
+<li>Remove fuzzy flags only after verifying the corresponding translations.</li>
+</ul>
+<p><span translate="" [translate-t]="t">Do not leave unintentionally empty </span><code>{{ context.codeblock45 }}</code><span translate="" [translate-t]="t"> entries in active non-English translation catalogs.</span></p>
+<p translate="" [translate-t]="t">Do not copy English source strings into non-English translations as a shortcut. Identical values are acceptable only when linguistically appropriate.</p>
+<p><span translate="" [translate-t]="t">When correcting an existing source string, preserve or migrate its existing translations to the corrected </span><code>{{ context.codeblock46 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">Do not modify catalogs for unconfigured locales.</p>
+<h3 id="generated-files" translate="" [translate-t]="t">Generated files</h3>
+<p><span translate="" [translate-t]="t">Translation catalogs (</span><code>{{ context.codeblock47 }}</code><span translate="" [translate-t]="t"> files) are an explicit exception to the restriction on manually editing generated files.</span></p>
+<p translate="" [translate-t]="t">Agents MUST manually maintain their translated content.</p>
+<p translate="" [translate-t]="t">Do not manually modify generated translation import maps or other generated translation infrastructure.</p>
+<h2 id="7-scope-safety-and-systematic-execution" translate="" [translate-t]="t">7. Scope, Safety, and Systematic Execution</h2>
+<p translate="" [translate-t]="t">This task must preserve existing application behavior and architecture.</p>
+<h3 id="allowed-changes" translate="" [translate-t]="t">Allowed changes</h3>
+<ul>
+<li>Application source files inside <code>{{ context.codeblock48 }}</code> that require internationalization.</li>
+<li>Translation catalogs for configured locales.</li>
+<li>Necessary files automatically maintained by <code>{{ context.codeblock49 }}</code>.</li>
+<li>Initialization-related changes required by existing project instructions.</li>
+</ul>
+<h3 id="restrictions" translate="" [translate-t]="t">Restrictions</h3>
+<p translate="" [translate-t]="t">Do not:</p>
+<ul>
+<li>Change business logic, routing, database schemas, or API contracts.</li>
+<li>Redesign components or introduce new architecture.</li>
+<li>Rename unrelated variables or reorganize files.</li>
+<li>Introduce alternative internationalization libraries.</li>
+<li>Perform unrelated cleanup or formatting.</li>
+<li>Modify <code>{{ context.codeblock50 }}</code>, <code>{{ context.codeblock51 }}</code>, or unrelated project configuration.</li>
+<li>Install dependencies.</li>
+<li>Create or modify tests or test configuration.</li>
+<li>Build or start the application.</li>
+<li>Publish or release anything.</li>
+<li>Initialize new projects or repeat initialization unnecessarily.</li>
+<li>Modify unrelated projects.</li>
+<li>Manually modify generated application source files.</li>
+<li>Revert unrelated user changes.</li>
+<li>Commit, stash, reset, or restore files without explicit permission.</li>
+</ul>
+<p translate="" [translate-t]="t">When generated content contains untranslated strings, locate its original source or supported generation workflow.</p>
+<p translate="" [translate-t]="t">If the original source cannot be modified within the permitted scope, report it as an outstanding issue.</p>
+<h3 id="systematic-execution" translate="" [translate-t]="t">Systematic execution</h3>
+<p translate="" [translate-t]="t">Before modifying source files, enumerate all applicable files and organize them into logical groups by directory, feature, or module.</p>
+<p translate="" [translate-t]="t">Maintain an internal progress checklist throughout the task.</p>
+<ul>
+<li>Inspect every applicable source file.</li>
+<li>Do not rely exclusively on searching for common English words.</li>
+<li>Include files containing non-English text.</li>
+<li>Process large projects incrementally.</li>
+<li>Do not mark directories as completed until all applicable files have been inspected.</li>
+<li>Resume from the last incomplete group if interrupted or context is compacted.</li>
+<li>Do not create additional progress-tracking files in the repository.</li>
+</ul>
+<p translate="" [translate-t]="t">Do not stop after internationalizing a few obvious components.</p>
+<h2 id="8-final-verification-and-definition-of-done" translate="" [translate-t]="t">8. Final Verification and Definition of Done</h2>
+<p translate="" [translate-t]="t">Before completing the task:</p>
+<ul>
+<li>Verify that the entire applicable <code>{{ context.codeblock52 }}</code> tree has been inspected.</li>
+<li>Search again for remaining hardcoded user-facing strings.</li>
+<li>Verify translation initialization, imports, types, and reactivity.</li>
+<li>Verify backend request-specific translation contexts.</li>
+<li>Verify translation parameters and plural forms.</li>
+<li>Verify that internal identifiers and application behavior remain unchanged.</li>
+<li>Verify that existing user modifications have been preserved.</li>
+<li>Review the final diff for unrelated changes.</li>
+</ul>
+<p translate="" [translate-t]="t">Run the final:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock53, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock53Html"></code></pre></div>
+<p translate="" [translate-t]="t">After extraction, review all configured translation catalogs and complete any remaining missing translations.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>The task is complete only when:</strong></p>
+<ul>
+<li>All applicable user-facing source strings have been internationalized.</li>
+<li>Canonical source strings are written in correct English.</li>
+<li>Supported locales have been determined from <code>{{ context.codeblock54 }}</code>.</li>
+<li>Every configured non-English locale has complete, natural, and accurate translations.</li>
+<li>No active non-English translation entries are unintentionally untranslated.</li>
+<li>The final translation extraction has succeeded.</li>
+<li>Translation catalogs are synchronized with the final source code.</li>
+<li>Existing valid translations and application behavior have been preserved.</li>
+<li>No unrelated modifications have been introduced.</li>
+</ul>
+<p translate="" [translate-t]="t">Provide a concise final summary containing:</p>
+<ul>
+<li>Detected locales.</li>
+<li>Areas and files inspected.</li>
+<li>Source files modified.</li>
+<li>Translation catalogs updated.</li>
+<li>Translation extraction results.</li>
+<li>Intentionally skipped strings and reasons.</li>
+<li>Remaining issues or limitations.</li>
+</ul>
+<p translate="" [translate-t]="t">Do not claim that the internationalization migration is complete if any mandatory completion condition remains unresolved.</p>
 </article>

@@ -5,42 +5,270 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:1
-msgid "Fix all translations in the"
+msgid "Review and Fix Project Translations"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:1
-msgid "files for the following locales only:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:2
+msgid "Review and correct all translations for the languages configured in the project's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:2
+msgid "file."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:3
+msgid "1. Determine Supported Languages"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:4
+msgid "Before making any changes, read the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:4
+msgid "property in"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:4
+msgid "."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:5
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:52
+msgid "For example:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:6
-msgid "Also review"
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:6
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:15
-msgid "and"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:11
+msgid "This property defines the languages that must be reviewed and maintained."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:6
-msgid "files for <strong>clear typos or obvious language/grammar mistakes in translatable source strings</strong>."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:20
+msgid "If"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:7
-msgid "Requirements:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:20
+msgid "is missing, empty, or invalid, report the issue instead of guessing which languages should be maintained."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:15
-msgid "For"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:15
-msgid "files:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:21
+msgid "2. Review Translation Catalogs"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:22
-msgid "Allowed files:"
+msgid "Review all applicable"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:29
-msgid "<strong>Do not modify any other files.</strong>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:22
+msgid "files for the configured locales."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:23
+msgid "Identify and correct:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:36
+msgid "Translations should sound natural to native speakers and be appropriate for a professional application."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:37
+msgid "Preserve the meaning, intent, and context of the original source strings."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:38
+msgid "Where necessary, inspect the corresponding source code to understand how a translated string is used."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:39
+msgid "Maintain consistent terminology across the entire project, especially for buttons, menus, forms, notifications, validation messages, and administrative interfaces."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:40
+msgid "3. Preserve Translation Syntax"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:41
+msgid "Preserve all technical elements within translation strings, including:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:53
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock9, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:58
+msgid "Parameter names and syntax must remain unchanged, although their position within the translated sentence may change to accommodate the grammar of the target language."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:59
+msgid "Preserve valid"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:59
+msgid "file structure, encoding, headers, metadata, source references, and pluralization configuration."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:60
+msgid "Remove fuzzy flags only after the corresponding translation has been reviewed and verified."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:61
+msgid "4. Review Translatable Source Strings"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:62
+msgid "Review"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:62
+msgid "and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:62
+msgid "files inside"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:62
+msgid "for clear language mistakes in existing user-facing and translatable source strings."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:63
+msgid "Correct only:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:72
+msgid "Do NOT rewrite or rephrase correctly written text merely for stylistic reasons."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:73
+msgid "Do NOT perform a general internationalization migration or introduce translations for previously untranslated source strings as part of this task."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:74
+msgid "Do NOT change:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:86
+msgid "Make only the minimum source-code changes necessary to correct the affected text."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:87
+msgid "5. Mandatory Translation Extraction"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:88
+msgid "Whenever a translatable source string is modified in a"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:88
+msgid "or"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:88
+msgid "file, run the following command from the root of the affected Taon project:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:89
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock16, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:94
+msgid "This is mandatory whenever source translation strings change."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:95
+msgid "After extraction:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:103
+msgid "If additional source translation strings are modified after extraction, run"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:103
+msgid "again."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:104
+msgid "The final translation extraction must occur after the last source translation string modification and before the final translation catalog review."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:105
+msgid "If only"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:105
+msgid "translations are modified and no source strings have changed, extraction is not required."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:106
+msgid "Do NOT merely recommend running the extraction command. Execute it yourself when required."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:107
+msgid "Do NOT silently ignore extraction failures."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:108
+msgid "6. Preserve Existing Translations"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:109
+msgid "When correcting a source translation string, remember that changing its"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:109
+msgid "may cause the translation extractor to treat it as a new entry."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:110
+msgid "Ensure that:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:118
+msgid "Do NOT replace correct translations simply because an alternative wording is possible."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:119
+msgid "7. Allowed Files"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:120
+msgid "You may manually modify only:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:126
+msgid "Files automatically maintained by"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:126
+msgid "are permitted exceptions when their changes are necessary for translation synchronization."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:127
+msgid "Do NOT manually modify generated translation infrastructure."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:128
+msgid "Do NOT modify:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:139
+msgid "Do NOT build, initialize, start, publish, or release the project."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:140
+msgid "8. Definition of Done"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:141
+msgid "The task is complete only when:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:152
+msgid "Provide a concise summary containing:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.component.html:160
+msgid "Do not claim that the task is complete if any mandatory requirement remains unresolved."
 msgstr ""

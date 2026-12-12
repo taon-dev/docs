@@ -1265,7 +1265,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "implementation-verification",
     "headingTitle": "Implementation Verification",
-    "text": "Implementation Verification After making source-code changes: Format the affected code using the appropriate Taon CLI command. Run the smallest relevant test or build that provides meaningful verification. Verify affected consuming projects when changing shared functionality or public APIs. Resolve errors introduced by your implementation. Distinguish pre-existing failures from newly introduced failures. Verify that all manual modifications remain within the permitted source directories. Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked. Source-code inspection alone does not constitute successful runtime verification. Report any verification that could not be completed, including the reason.",
+    "text": "Implementation Verification After completing source-code changes, perform the following verification steps in each affected standalone Taon project: Run taon prettier to format the source code. Run taon lint to check compliance with coding standards and Taon-specific rules. Run the smallest relevant test or build that provides meaningful verification. Requirements: Always run taon prettier and taon lint from the root directory of each modified standalone project. Do not substitute these commands with direct Prettier, ESLint, or other formatting and linting tools. Do not run these commands from a container project root. Resolve formatting, linting, compilation, and test errors introduced by your implementation. Repeat the relevant verification commands after applying fixes. Verify affected consuming projects when changing shared functionality or public APIs. Distinguish pre-existing failures from newly introduced failures. Review the final changes and avoid retaining unrelated formatting or automatic linting changes. Verify that all manual modifications remain within the permitted source directories. Do not consider the implementation complete until the required verification steps have been performed or their blockers have been explicitly reported. Do not claim that a command, test, build, or runtime behavior has been successfully verified unless it was actually checked. Source-code inspection alone does not constitute successful runtime verification. Report any verification that could not be completed, including the reason.",
     "api": false
   },
   {
@@ -1273,6 +1273,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "working-principle",
     "headingTitle": "Working Principle",
     "text": "Working Principle Discover projects structurally through taon.jsonc and linked-projects.json. Search selectively within the source directories of relevant standalone projects. Read applicable documentation and project-specific instructions. Reuse existing Taon functionality. Modify narrowly within the permitted source directories. Verify thoroughly using the Taon CLI. The General rules remain the authoritative source for search boundaries, modification permissions, and operational restrictions.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/README.md",
+    "headingId": "docs",
+    "headingTitle": "docs",
+    "text": "docs Hello from Standalone Project",
     "api": false
   },
   {
@@ -1661,13 +1668,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "@taon-dev/docs/README.md",
-    "headingId": "docs",
-    "headingTitle": "docs",
-    "text": "docs Hello from Standalone Project",
-    "api": false
-  },
-  {
     "filePath": "@taon-dev/e-commerce/README.md",
     "headingId": "taon-dev-e-commerce",
     "headingTitle": "@taon-dev/e-commerce",
@@ -1857,6 +1857,13 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
+    "filePath": "@taon-dev/session/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
+    "api": false
+  },
+  {
     "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
     "headingId": "session-account-linking-and-backoffice",
     "headingTitle": "Session account linking and backoffice",
@@ -1889,13 +1896,6 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "backoffice",
     "headingTitle": "Backoffice",
     "text": "Backoffice The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed. The entity changes include nullable Session identity/provider columns, a larger user-agent column, and a unique provider/provider-user-ID identity index. Apply these through the application's normal Taon schema management before deployment. Existing duplicate provider identities must be resolved before applying the unique index. Older sessions are not backfilled with request metadata that is no longer available.",
-    "api": false
-  },
-  {
-    "filePath": "@taon-dev/session/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO ✅ google login (localhost & on server) ✅ email login (localhost) ✅ email registration (localhost) ✅ session button ✅ session page ✅ session context 🔲 authorization 🔲 change username 🔲 password change 🔲 remember me 🔲 profile picture change authorization + authenticaiton Future: 🔲 forget password 🔲 email registration confirm 🔲 email confirm 🔲 sms confirm 🔲 authenticator confirm 🔲 connect apple 🔲 connect microsoft 🔲 connect github 🔲 connect facebook",
     "api": false
   },
   {
@@ -3421,77 +3421,224 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
     "headingId": "apply-internationalization-to-the-entire-project",
     "headingTitle": "Apply Internationalization to the Entire Project",
-    "text": "Apply Internationalization to the Entire Project Apply the existing Taon internationalization (i18n) system to all applicable files inside /src. Follow the project's existing Internationalization (i18n) rules exactly.",
+    "text": "Apply Internationalization to the Entire Project Apply the existing Taon internationalization (i18n) system to all applicable files inside /src, including frontend, backend, and shared/isomorphic code. Follow the project's existing Internationalization (i18n) rules and general coding conventions. This is a comprehensive internationalization migration, not a refactoring task.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "goal",
-    "headingTitle": "Goal",
-    "text": "Goal Go through the entire /src directory and find user-visible text that should be translated. Replace appropriate hardcoded user-visible strings with the Taon translation system. This applies to both: frontend code backend code Do NOT blindly translate every string. Only translate text that is intended to be displayed or communicated to the user.",
+    "headingId": "1-preparation-and-supported-languages",
+    "headingTitle": "1. Preparation and Supported Languages",
+    "text": "1. Preparation and Supported Languages Before making changes: Read the project's existing instructions and internationalization rules. Follow the project's initialization requirements. Run taon init only if required by the existing instructions. Inspect existing working-tree changes and preserve unrelated user modifications. Read generateTranslationsFor from taon.jsonc. For example: \"generateTranslationsFor\": [\"en-US\", \"pl-PL\", \"de-DE\"] This property is the single source of truth for supported locales. Do not hardcode supported languages. Do not introduce additional languages. Do not modify taon.jsonc. If the property is missing, empty, or invalid, report the issue instead of guessing. For container projects, apply these rules independently to each affected standalone Taon project.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "frontend",
-    "headingTitle": "Frontend",
-    "text": "Frontend Inspect all applicable frontend files inside /src, including: Angular components component templates services directives dialogs forms validation messages notifications tooltips labels buttons menu items placeholders titles empty-state messages confirmation messages errors intended for the user Examples of strings that SHOULD normally be translated: label = 'Save'; title = 'Edit user'; tooltip = 'Delete this item'; message = 'Operation completed successfully'; <button>Save</button> <h2>Edit user</h2> <span>No results found</span> Convert them using the appropriate Taon translation mechanism.",
+    "headingId": "canonical-source-language",
+    "headingTitle": "Canonical source language",
+    "text": "Canonical source language English is the canonical source language, regardless of the application's default display language. All translatable source strings must be written in correct, natural English. Existing non-English user-facing strings must also be internationalized. For example, replace: label = 'Zapisz zmiany'; With: label = this.t.gettext('Save changes'); Preserve the original meaning in the corresponding translation catalog. Polish: msgid \"Save changes\" msgstr \"Zapisz zmiany\" German: msgid \"Save changes\" msgstr \"Änderungen speichern\" Apply this approach to every configured non-English locale.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "choose-the-correct-api",
-    "headingTitle": "Choose the correct API",
-    "text": "Choose the correct API Use the simplest appropriate translation mechanism. Prefer Signal translations when the value should react to language changes: label = this.t.signal.gettext('Save'); Use normal synchronous translations when reactivity is unnecessary: label = this.t.gettext('Save'); Use Observable translations only when the translation naturally belongs to an existing RxJS stream: label$ = source$.pipe( switchMap(() => this.t.$.gettext('Save')), ); Do NOT create an Observable solely for translation. For simple template text, use the project's supported template translation mechanism when appropriate: <!-- needs TranslateDirective and \"t\" field inside component class --> <span translate>No results found</span> or: <!-- PREFERED WAY, needs only \"t\" field inside component class --> <span>{{ t.gettext('No results found') }}</span> Follow existing project conventions when deciding between these approaches.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "translation-parameters",
-    "headingTitle": "Translation parameters",
-    "text": "Translation parameters Do NOT construct translated sentences by concatenating translated and dynamic fragments when the whole sentence can be translated. Avoid: this.t.gettext('Hello') + ' ' + username; Prefer: this.t.gettext('Hello [[ username ]]', { username, }); This allows translators to translate the complete sentence correctly.",
-    "api": false
-  },
-  {
-    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "backend",
-    "headingTitle": "Backend",
-    "text": "Backend Inspect backend code for user-facing text returned or sent to users. Examples include: API response messages validation messages authentication messages emails notifications user-facing errors For controller request translation, use the request-specific t provided by Taon: return async (req, res, { t }) => { return t.gettext('Something went wrong'); }; Do NOT create: const t = Translation.for( Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP, ); for controller request translation. Backend controller translations must use the t supplied through: (req, res, { t }) Use only synchronous translation APIs there. Do NOT use: t.signal t.$ on the backend.",
+    "headingId": "2-identify-what-requires-translation",
+    "headingTitle": "2. Identify What Requires Translation",
+    "text": "2. Identify What Requires Translation Systematically inspect the entire /src directory, including: Angular components, templates, services, and directives. Backend controllers, services, and shared code. Buttons, labels, menus, titles, and placeholders. Tooltips, accessibility labels, and image alternative text. Forms and validation messages. Dialogs and confirmation messages. Notifications, alerts, and user-facing errors. Loading, progress, and empty-state messages. Table headers, pagination labels, and displayed status labels. API response messages intended for users. Emails and other user-facing communications. User-facing application configuration. Do not translate strings blindly. Determine their purpose by inspecting their usage.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
     "headingId": "what-not-to-translate",
     "headingTitle": "What NOT to translate",
-    "text": "What NOT to translate Do NOT translate strings that are internal implementation details. Examples: 'GET' 'POST' '/api/users' 'userId' 'accessToken' 'profile-picture' 'WINDOW' 'admin' 'localhost' Also do NOT translate: enum values object/property names database column names entity names used internally API paths route paths file paths CSS classes selectors IDs storage keys configuration keys environment variable names event names logging/debugging messages intended only for developers protocol values MIME types Material icon names code identifiers test data unless it represents actual user-visible UI text For example: <mat-icon>delete</mat-icon> delete is a Material icon identifier and MUST NOT be translated. Likewise: path: 'users' is a route path and MUST NOT be translated. But: menuItem: 'Users' is user-visible and SHOULD be translated if the API supports translated values there.",
+    "text": "What NOT to translate Preserve internal and machine-readable values, including: Enum values and technical constants. Object properties and code identifiers. Database table and column names. API paths, route paths, and file paths. CSS classes and selectors. IDs, storage keys, and configuration keys. Environment variable names and event names. Error codes, protocol values, and MIME types. Material icon names. Developer-only logging and debugging messages. Regular expressions and technical test fixtures. Brand names, personal names, and proper nouns that should remain unchanged. User-generated content and content managed through separate CMS or database localization mechanisms. For example: <mat-icon>delete</mat-icon> The value delete is an icon identifier and must remain unchanged. Similarly: path: 'users' Must remain unchanged, while: menuItem: 'Users' Should be translated if the receiving API supports translated values. When translating displayed enum or status labels, preserve their underlying programmatic values.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "preserve-behavior",
-    "headingTitle": "Preserve behavior",
-    "text": "Preserve behavior This task is an i18n migration, not a refactoring task. Do NOT: redesign components change business logic change application behavior rename unrelated variables reorganize files introduce new architecture modify APIs unnecessarily perform unrelated cleanup Make only changes required to correctly internationalize user-visible text.",
+    "headingId": "3-frontend-internationalization",
+    "headingTitle": "3. Frontend Internationalization",
+    "text": "3. Frontend Internationalization Reuse existing translation infrastructure. If a file already contains: const t = Translation.for(...); Or: t = t.for(this); Reuse it rather than introducing duplicate translation helpers. Inspect nearby files and the existing implementation when uncertain about Taon APIs.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "scope-restrictions",
-    "headingTitle": "Scope restrictions",
-    "text": "Scope restrictions Follow the project's general coding rules. In particular: modify files only inside /src do NOT modify package.json do NOT modify taon.jsonc do NOT modify project configuration do NOT create tests do NOT create *.spec.ts do NOT create *.test.ts do NOT create test configuration do NOT build the project do NOT publish anything do NOT release anything do NOT initialize anything",
+    "headingId": "choose-the-appropriate-translation-api",
+    "headingTitle": "Choose the appropriate translation API",
+    "text": "Choose the appropriate translation API Prefer Signal translations when values must react to language changes: label = this.t.signal.gettext('Save'); Use synchronous translations when reactivity is unnecessary: label = this.t.gettext('Save'); Use Observable translations only when translation naturally belongs to an existing RxJS stream: label$ = source$.pipe( switchMap(() => this.t.$.gettext('Save')), ); Do not create Observables solely for translation.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "existing-translations",
-    "headingTitle": "Existing translations",
-    "text": "Existing translations Before changing a file, inspect how translation is already implemented in that file and nearby files. If a file already has: const t = Translation.for(...); or: t = t.for(this); reuse the existing setup. Do NOT create duplicate translation helpers. Preserve existing translated strings unless they are clearly incorrect.",
+    "headingId": "template-translations",
+    "headingTitle": "Template translations",
+    "text": "Template translations For simple template text, prefer: <span>{{ t.gettext('No results found') }}</span> Alternatively, use the existing translation directive when appropriate: <span translate>No results found</span> Ensure that the required translation field, directive imports, and configuration are present. Also translate user-facing attribute values: <input [placeholder]=\"t.gettext('Enter your name')\" /> <button [matTooltip]=\"t.gettext('Delete this item')\"> <mat-icon>delete</mat-icon> </button>",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
-    "headingId": "work-systematically",
-    "headingTitle": "Work systematically",
-    "text": "Work systematically Process the complete /src tree. Do not stop after converting a few obvious components. For each applicable file: inspect the file for user-visible text distinguish user-visible strings from internal/programmatic strings apply the appropriate Taon translation mechanism preserve dynamic parameters using [[ parameter ]] preserve existing behavior continue to the next file The task is complete only after the entire /src tree has been inspected for applicable user-visible strings. When uncertain whether a string is user-visible, inspect its usage before modifying it. Do not translate strings blindly based only on their English-looking content.",
+    "headingId": "translation-parameters-and-extraction-compatibility",
+    "headingTitle": "Translation parameters and extraction compatibility",
+    "text": "Translation parameters and extraction compatibility Translate complete sentences instead of concatenating translated fragments. Avoid: this.t.gettext('Hello') + ' ' + username; Prefer: this.t.gettext('Hello [[ username ]]', { username, }); Use explicit string literals compatible with the Taon translation extractor. Avoid: this.t.gettext(`Save ${entityName}`); Prefer: this.t.gettext('Save [[ entityName ]]', { entityName, }); Use the existing Taon pluralization and formatting mechanisms when applicable. Do not invent translation APIs.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "initialization-and-type-safety",
+    "headingTitle": "Initialization and type safety",
+    "text": "Initialization and type safety Initialize translation helpers before accessing them. Preserve existing property, input, output, and return types. Do not replace a string with a Signal<string> or Observable<string> unless the consuming code supports it. Ensure signals are consumed correctly. Ensure reactive translations update when the active language changes. Avoid permanently capturing translated values during initialization when they must remain reactive.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "4-backend-and-isomorphic-internationalization",
+    "headingTitle": "4. Backend and Isomorphic Internationalization",
+    "text": "4. Backend and Isomorphic Internationalization For backend controller request translations, use the request-specific t provided by Taon: return async (req, res, { t }) => { return t.gettext('Something went wrong'); }; Do NOT create a separate translation helper for controller request translation: const t = Translation.for( Taon.__FILE_RELATIVE_PATH, Taon.LANG_IMPORT_MAP, ); Use only synchronous translation APIs on the backend. Do not use: t.signal t.$ Never store request-specific translation instances in global or shared application state. For backend code outside controller request handlers, follow existing Taon mechanisms for obtaining the appropriate translation context.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "preserve-api-contracts",
+    "headingTitle": "Preserve API contracts",
+    "text": "Preserve API contracts Translate human-readable messages without changing machine-readable values. return { code: 'USER_NOT_FOUND', message: t.gettext('User not found'), }; Before translating a response string, verify that it is not used for comparisons, branching, or error identification.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "preserve-isomorphic-architecture",
+    "headingTitle": "Preserve isomorphic architecture",
+    "text": "Preserve isomorphic architecture Preserve Taon browser/backend region markers and decorators. Preserve platform-specific import conventions. Do not introduce Angular-specific APIs into backend-only code. Do not introduce backend-only dependencies into browser code. Reuse translation mechanisms compatible with the relevant execution environment. Do not duplicate business logic to introduce translations.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "5-mandatory-translation-extraction",
+    "headingTitle": "5. Mandatory Translation Extraction",
+    "text": "5. Mandatory Translation Extraction Whenever translation-related source files are created, modified, deleted, moved, or renamed, run: taon lang:extract Execute the command from the root of each affected standalone Taon project.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "required-workflow",
+    "headingTitle": "Required workflow",
+    "text": "Required workflow Inspect and internationalize a logical batch of source files. Run taon lang:extract. Inspect the resulting translation catalog changes. Complete missing translations for every configured non-English locale. Resolve extraction-related issues. Continue with the remaining source files. Always run a final extraction after the last translation-related source modification, followed by a final translation catalog review. If additional source changes are made, repeat extraction. Do not merely recommend running the command. Execute it yourself. Do not replace extraction with manually creating translation source entries. Do not run a project build instead of extraction. Do not silently ignore extraction failures. Successful translation extraction is mandatory for task completion.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "6-complete-all-configured-translations",
+    "headingTitle": "6. Complete All Configured Translations",
+    "text": "6. Complete All Configured Translations Running taon lang:extract alone is NOT sufficient. After extraction, manually review and complete the .po translation catalogs for every non-English locale configured in generateTranslationsFor. For example: en-US: preserve English source strings and existing English catalog conventions. pl-PL: provide complete Polish translations. de-DE: provide complete German translations. es-ES: provide complete Spanish translations. Apply this dynamically to the actual project configuration.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "translation-quality-requirements",
+    "headingTitle": "Translation quality requirements",
+    "text": "Translation quality requirements Translate all missing and newly extracted entries. Correct clearly incorrect, incomplete, or poor-quality existing translations. Use natural, grammatically correct language. Preserve the original meaning and intent. Maintain consistent terminology throughout the application. Preserve translation parameters, interpolation variables, HTML, Markdown, and special syntax. Preserve valid .po structure, headers, metadata, encoding, and pluralization rules. Complete all required plural translation forms. Preserve existing high-quality translations. Remove fuzzy flags only after verifying the corresponding translations. Do not leave unintentionally empty msgstr entries in active non-English translation catalogs. Do not copy English source strings into non-English translations as a shortcut. Identical values are acceptable only when linguistically appropriate. When correcting an existing source string, preserve or migrate its existing translations to the corrected msgid. Do not modify catalogs for unconfigured locales.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "generated-files",
+    "headingTitle": "Generated files",
+    "text": "Generated files Translation catalogs (.po files) are an explicit exception to the restriction on manually editing generated files. Agents MUST manually maintain their translated content. Do not manually modify generated translation import maps or other generated translation infrastructure.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "7-scope-safety-and-systematic-execution",
+    "headingTitle": "7. Scope, Safety, and Systematic Execution",
+    "text": "7. Scope, Safety, and Systematic Execution This task must preserve existing application behavior and architecture.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "allowed-changes",
+    "headingTitle": "Allowed changes",
+    "text": "Allowed changes Application source files inside /src that require internationalization. Translation catalogs for configured locales. Necessary files automatically maintained by taon lang:extract. Initialization-related changes required by existing project instructions.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "restrictions",
+    "headingTitle": "Restrictions",
+    "text": "Restrictions Do not: Change business logic, routing, database schemas, or API contracts. Redesign components or introduce new architecture. Rename unrelated variables or reorganize files. Introduce alternative internationalization libraries. Perform unrelated cleanup or formatting. Modify package.json, taon.jsonc, or unrelated project configuration. Install dependencies. Create or modify tests or test configuration. Build or start the application. Publish or release anything. Initialize new projects or repeat initialization unnecessarily. Modify unrelated projects. Manually modify generated application source files. Revert unrelated user changes. Commit, stash, reset, or restore files without explicit permission. When generated content contains untranslated strings, locate its original source or supported generation workflow. If the original source cannot be modified within the permitted scope, report it as an outstanding issue.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "systematic-execution",
+    "headingTitle": "Systematic execution",
+    "text": "Systematic execution Before modifying source files, enumerate all applicable files and organize them into logical groups by directory, feature, or module. Maintain an internal progress checklist throughout the task. Inspect every applicable source file. Do not rely exclusively on searching for common English words. Include files containing non-English text. Process large projects incrementally. Do not mark directories as completed until all applicable files have been inspected. Resume from the last incomplete group if interrupted or context is compacted. Do not create additional progress-tracking files in the repository. Do not stop after internationalizing a few obvious components.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/apply-translations.md",
+    "headingId": "8-final-verification-and-definition-of-done",
+    "headingTitle": "8. Final Verification and Definition of Done",
+    "text": "8. Final Verification and Definition of Done Before completing the task: Verify that the entire applicable /src tree has been inspected. Search again for remaining hardcoded user-facing strings. Verify translation initialization, imports, types, and reactivity. Verify backend request-specific translation contexts. Verify translation parameters and plural forms. Verify that internal identifiers and application behavior remain unchanged. Verify that existing user modifications have been preserved. Review the final diff for unrelated changes. Run the final: taon lang:extract After extraction, review all configured translation catalogs and complete any remaining missing translations. The task is complete only when: All applicable user-facing source strings have been internationalized. Canonical source strings are written in correct English. Supported locales have been determined from taon.jsonc. Every configured non-English locale has complete, natural, and accurate translations. No active non-English translation entries are unintentionally untranslated. The final translation extraction has succeeded. Translation catalogs are synchronized with the final source code. Existing valid translations and application behavior have been preserved. No unrelated modifications have been introduced. Provide a concise final summary containing: Detected locales. Areas and files inspected. Source files modified. Translation catalogs updated. Translation extraction results. Intentionally skipped strings and reasons. Remaining issues or limitations. Do not claim that the internationalization migration is complete if any mandatory completion condition remains unresolved.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "review-and-fix-project-translations",
+    "headingTitle": "Review and Fix Project Translations",
+    "text": "Review and Fix Project Translations Review and correct all translations for the languages configured in the project's taon.jsonc file.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "1-determine-supported-languages",
+    "headingTitle": "1. Determine Supported Languages",
+    "text": "1. Determine Supported Languages Before making any changes, read the generateTranslationsFor property in taon.jsonc. For example: \"generateTranslationsFor\": [\"en-US\", \"pl-PL\", \"de-DE\"] This property defines the languages that must be reviewed and maintained. Do NOT assume which languages are supported. Do NOT hardcode a list of target locales. Review all configured locales, including the source language if a corresponding .po file exists. Do NOT modify translation catalogs for languages that are not configured. Do NOT introduce new languages. Do NOT modify taon.jsonc. If generateTranslationsFor is missing, empty, or invalid, report the issue instead of guessing which languages should be maintained.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "2-review-translation-catalogs",
+    "headingTitle": "2. Review Translation Catalogs",
+    "text": "2. Review Translation Catalogs Review all applicable .po files for the configured locales. Identify and correct: Missing translations. Incorrect translations. Incomplete translations. Poor-quality or unnatural translations. Spelling and grammar mistakes. Incorrect punctuation. Inconsistent terminology. Incorrect plural forms. Untranslated entries. Fuzzy translations that require correction or verification. Translations should sound natural to native speakers and be appropriate for a professional application. Preserve the meaning, intent, and context of the original source strings. Where necessary, inspect the corresponding source code to understand how a translated string is used. Maintain consistent terminology across the entire project, especially for buttons, menus, forms, notifications, validation messages, and administrative interfaces.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "3-preserve-translation-syntax",
+    "headingTitle": "3. Preserve Translation Syntax",
+    "text": "3. Preserve Translation Syntax Preserve all technical elements within translation strings, including: Translation parameters such as [[ username ]]. Interpolation variables. HTML markup. Markdown formatting. Escape sequences. Special characters. Line breaks. Pluralization syntax. For example: msgid \"Project [[ projectName ]] was deleted\" msgstr \"Projekt [[ projectName ]] został usunięty\" Parameter names and syntax must remain unchanged, although their position within the translated sentence may change to accommodate the grammar of the target language. Preserve valid .po file structure, encoding, headers, metadata, source references, and pluralization configuration. Remove fuzzy flags only after the corresponding translation has been reviewed and verified.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "4-review-translatable-source-strings",
+    "headingTitle": "4. Review Translatable Source Strings",
+    "text": "4. Review Translatable Source Strings Review .ts and .html files inside /src for clear language mistakes in existing user-facing and translatable source strings. Correct only: Obvious typos. Misspellings. Clear grammatical mistakes. Incorrect punctuation. Accidental duplicate words. Clearly incorrect word usage. Do NOT rewrite or rephrase correctly written text merely for stylistic reasons. Do NOT perform a general internationalization migration or introduce translations for previously untranslated source strings as part of this task. Do NOT change: Application logic. TypeScript functionality. HTML structure. Angular bindings. Variables or identifiers. Translation parameters. Existing translation mechanisms. Component styling. Unrelated formatting. Make only the minimum source-code changes necessary to correct the affected text.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "5-mandatory-translation-extraction",
+    "headingTitle": "5. Mandatory Translation Extraction",
+    "text": "5. Mandatory Translation Extraction Whenever a translatable source string is modified in a .ts or .html file, run the following command from the root of the affected Taon project: taon lang:extract This is mandatory whenever source translation strings change. After extraction: Inspect the updated .po files. Locate newly extracted or corrected source strings. Restore or update their corresponding translations for every configured locale. Ensure that valid existing translations have not been lost. Verify that corrected source strings and their translations remain consistent. If additional source translation strings are modified after extraction, run taon lang:extract again. The final translation extraction must occur after the last source translation string modification and before the final translation catalog review. If only .po translations are modified and no source strings have changed, extraction is not required. Do NOT merely recommend running the extraction command. Execute it yourself when required. Do NOT silently ignore extraction failures.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "6-preserve-existing-translations",
+    "headingTitle": "6. Preserve Existing Translations",
+    "text": "6. Preserve Existing Translations When correcting a source translation string, remember that changing its msgid may cause the translation extractor to treat it as a new entry. Ensure that: Existing valid translations are carried over to the corrected source string. Translations remain consistent across all configured locales. Previously translated entries do not become untranslated because of source corrections. Translation parameters remain compatible. Existing high-quality translations are not unnecessarily rewritten. Do NOT replace correct translations simply because an alternative wording is possible.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "7-allowed-files",
+    "headingTitle": "7. Allowed Files",
+    "text": "7. Allowed Files You may manually modify only: .po files belonging to locales configured in generateTranslationsFor. .ts files inside /src containing translatable source strings that require correction. .html files inside /src containing translatable source strings that require correction. Files automatically maintained by taon lang:extract are permitted exceptions when their changes are necessary for translation synchronization. Do NOT manually modify generated translation infrastructure. Do NOT modify: taon.jsonc. package.json. Project configuration. Translation catalogs for unconfigured locales. Unrelated source files. Tests. Stylesheets. Documentation. Do NOT build, initialize, start, publish, or release the project.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/docs/usefull-prompts/translate-po-files-and-fix-typos.md",
+    "headingId": "8-definition-of-done",
+    "headingTitle": "8. Definition of Done",
+    "text": "8. Definition of Done The task is complete only when: Supported locales have been determined from taon.jsonc. All applicable .po files for the configured locales have been reviewed. Missing, incorrect, and poor-quality translations have been corrected. Obvious language mistakes in existing translatable source strings have been corrected. Translation parameters and special syntax have been preserved. taon lang:extract has been executed successfully if source translation strings were modified. All configured translation catalogs are consistent with the final source strings. No unrelated files or application functionality have been modified. Provide a concise summary containing: Detected locales. Translation catalogs reviewed and modified. Source strings corrected. Translation extraction results, if applicable. Remaining translation issues or limitations. Do not claim that the task is complete if any mandatory requirement remains unresolved.",
     "api": false
   },
   {
@@ -3649,13 +3796,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "taon/src/lib/taon-migrations/taon-migrations.md",
-    "headingId": "taon-migration-engine",
-    "headingTitle": "Taon Migration Engine",
-    "text": "Taon Migration Engine",
-    "api": false
-  },
-  {
     "filePath": "taon/TODO.md",
     "headingId": "taon-v22-x-x",
     "headingTitle": "Taon v22.X.X",
@@ -3702,6 +3842,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "taon-firedev-v16-x-x",
     "headingTitle": "Taon (Firedev) v16.X.X",
     "text": "Taon (Firedev) v16.X.X ✅ angular v16 support ✅ global packages container isomorphic library build ✅ normal and websql app build ✅ release/build/deploy websql or normal app to github pages ✅ electron app build ✅ prettier, eslint ✅ taon git commands ✅ global sources linked inside import src/ ✅ auto impors fix from 'isomorphic-lib/lib' to 'isomorphic-lib/src'",
+    "api": false
+  },
+  {
+    "filePath": "taon/src/lib/taon-migrations/taon-migrations.md",
+    "headingId": "taon-migration-engine",
+    "headingTitle": "Taon Migration Engine",
+    "text": "Taon Migration Engine",
     "api": false
   },
   {
@@ -3856,6 +4003,27 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "important-avoid-conflicting-extensions",
     "headingTitle": "Important: Avoid Conflicting Extensions",
     "text": "Important: Avoid Conflicting Extensions Do not use taon-dev.taon and taon-dev.tnp simultaneously. When developing Taon itself, use the taon-dev.tnp extension instead of taon-dev.taon to avoid potential conflicts.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "tnp-cli-part-of-taon-framework",
+    "headingTitle": "tnp -> CLI part of taon framework",
+    "text": "tnp -> CLI part of taon framework",
+    "api": false
+  },
+  {
+    "filePath": "tnp/README.md",
+    "headingId": "purpose-of-this-project",
+    "headingTitle": "Purpose of this project",
+    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
+    "api": false
+  },
+  {
+    "filePath": "tnp/TODO.md",
+    "headingId": "todo",
+    "headingTitle": "TODO",
+    "text": "TODO",
     "api": false
   },
   {
@@ -4902,20 +5070,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "tnp/README.md",
-    "headingId": "tnp-cli-part-of-taon-framework",
-    "headingTitle": "tnp -> CLI part of taon framework",
-    "text": "tnp -> CLI part of taon framework",
-    "api": false
-  },
-  {
-    "filePath": "tnp/README.md",
-    "headingId": "purpose-of-this-project",
-    "headingTitle": "Purpose of this project",
-    "text": "Purpose of this project this project is a core part of https://github.com/darekf77/taon local development of taon (tnp means \"typescript-npm-project\" - old name of taon framework) TAON DEVELOPER GUIDE - HOW TO USE TNP",
-    "api": false
-  },
-  {
     "filePath": "tnp/src/lib/project/abstract/artifacts/npm-lib-and-cli-tool/tools/build-isomorphic-lib/build-isomorphic-lib.md",
     "headingId": "build-isomorphi-lib",
     "headingTitle": "Build isomorphi lib:",
@@ -4951,20 +5105,6 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "tnp/TODO.md",
-    "headingId": "todo",
-    "headingTitle": "TODO",
-    "text": "TODO",
-    "api": false
-  },
-  {
-    "filePath": "tnp-core/docs/START.md",
-    "headingId": "tnp-core-docs",
-    "headingTitle": "tnp-core docs",
-    "text": "tnp-core docs",
-    "api": false
-  },
-  {
     "filePath": "tnp-core/README.md",
     "headingId": "taon-core-tnp-core",
     "headingTitle": "taon-core ( tnp-core )",
@@ -4979,17 +5119,24 @@ export const TaonDev__DocsDocsIndexData = [
     "api": false
   },
   {
-    "filePath": "tnp-core/src/lib/lowdb/examples/README.md",
-    "headingId": "examples",
-    "headingTitle": "Examples",
-    "text": "Examples cli.ts - Simple CLI using JSONFileSync adapter server.ts - Express example using JSONFile adapter browser.ts - LocalStorage adapter example in-memory.ts - Example showing how to use in-memory adapter to write fast tests",
-    "api": false
-  },
-  {
     "filePath": "tnp-core/TODO.md",
     "headingId": "todo",
     "headingTitle": "TODO",
     "text": "TODO 🔲 helpers refactor to docs 🔲 additional docs",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/docs/START.md",
+    "headingId": "tnp-core-docs",
+    "headingTitle": "tnp-core docs",
+    "text": "tnp-core docs",
+    "api": false
+  },
+  {
+    "filePath": "tnp-core/src/lib/lowdb/examples/README.md",
+    "headingId": "examples",
+    "headingTitle": "Examples",
+    "text": "Examples cli.ts - Simple CLI using JSONFileSync adapter server.ts - Express example using JSONFile adapter browser.ts - LocalStorage adapter example in-memory.ts - Example showing how to use in-memory adapter to write fast tests",
     "api": false
   },
   {

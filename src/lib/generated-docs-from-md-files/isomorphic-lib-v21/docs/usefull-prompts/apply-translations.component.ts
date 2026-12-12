@@ -24,107 +24,159 @@ export class IsomorphicLibV21DocsUsefullPromptsApplyTranslationsMdComponent exte
 // @taonSkipNextLineCut
 codeblock0: "/src",
 // @taonSkipNextLineCut
-codeblock1: "/src",
+codeblock1: "taon init",
 // @taonSkipNextLineCut
-codeblock2: "/src",
+codeblock2: "generateTranslationsFor",
 // @taonSkipNextLineCut
-codeblock3: "label = 'Save';\ntitle = 'Edit user';\ntooltip = 'Delete this item';\nmessage = 'Operation completed successfully';\n",
+codeblock3: "taon.jsonc",
 // @taonSkipNextLineCut
-codeblock3Html: "label = <span class=\"hljs-string\">&#x27;Save&#x27;</span>;\ntitle = <span class=\"hljs-string\">&#x27;Edit user&#x27;</span>;\ntooltip = <span class=\"hljs-string\">&#x27;Delete this item&#x27;</span>;\nmessage = <span class=\"hljs-string\">&#x27;Operation completed successfully&#x27;</span>;\n",
+codeblock4: "\"generateTranslationsFor\": [\"en-US\", \"pl-PL\", \"de-DE\"]\n",
 // @taonSkipNextLineCut
-codeblock4: "<button>Save</button>\n<h2>Edit user</h2>\n<span>No results found</span>\n",
+codeblock5: "taon.jsonc",
 // @taonSkipNextLineCut
-codeblock4Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">button</span>&gt;</span>Save<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">button</span>&gt;</span>\n<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">h2</span>&gt;</span>Edit user<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">h2</span>&gt;</span>\n<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">span</span>&gt;</span>No results found<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">span</span>&gt;</span>\n",
+codeblock6: "label = 'Zapisz zmiany';\n",
 // @taonSkipNextLineCut
-codeblock5: "label = this.t.signal.gettext('Save');\n",
+codeblock6Html: "label = <span class=\"hljs-string\">&#x27;Zapisz zmiany&#x27;</span>;\n",
 // @taonSkipNextLineCut
-codeblock5Html: "label = <span class=\"hljs-built_in\">this</span>.t.signal.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>);\n",
+codeblock7: "label = this.t.gettext('Save changes');\n",
 // @taonSkipNextLineCut
-codeblock6: "label = this.t.gettext('Save');\n",
+codeblock7Html: "label = <span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Save changes&#x27;</span>);\n",
 // @taonSkipNextLineCut
-codeblock6Html: "label = <span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>);\n",
+codeblock8: "msgid \"Save changes\"\nmsgstr \"Zapisz zmiany\"\n",
 // @taonSkipNextLineCut
-codeblock7: "label$ = source$.pipe(\n  switchMap(() => this.t.$.gettext('Save')),\n);\n",
+codeblock9: "msgid \"Save changes\"\nmsgstr \"Änderungen speichern\"\n",
 // @taonSkipNextLineCut
-codeblock7Html: "label$ = source$.pipe(\n  switchMap(<span class=\"hljs-function\">() =&gt;</span> <span class=\"hljs-built_in\">this</span>.t.$.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>)),\n);\n",
+codeblock10: "/src",
 // @taonSkipNextLineCut
-codeblock8: "<!-- needs TranslateDirective and \"t\" field inside component class -->\n<span translate>No results found</span>\n",
+codeblock11: "<mat-icon>delete</mat-icon>\n",
 // @taonSkipNextLineCut
-codeblock8Html: "<span class=\"hljs-comment\">&lt;!-- needs TranslateDirective and &quot;t&quot; field inside component class --&gt;</span>\n<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">span</span> <span class=\"hljs-attr\">translate</span>&gt;</span>No results found<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">span</span>&gt;</span>\n",
+codeblock11Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">mat-icon</span>&gt;</span>delete<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">mat-icon</span>&gt;</span>\n",
 // @taonSkipNextLineCut
-codeblock9: "<!-- PREFERED WAY, needs only \"t\" field inside component class -->\n<span>{{ t.gettext('No results found') }}</span>\n",
+codeblock12: "delete",
 // @taonSkipNextLineCut
-codeblock9Html: "<span class=\"hljs-comment\">&lt;!-- PREFERED WAY, needs only &quot;t&quot; field inside component class --&gt;</span>\n<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">span</span>&gt;</span>{{ t.gettext(&#x27;No results found&#x27;) }}<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">span</span>&gt;</span>\n",
+codeblock13: "path: 'users'\n",
 // @taonSkipNextLineCut
-codeblock10: "this.t.gettext('Hello') + ' ' + username;\n",
+codeblock13Html: "path: <span class=\"hljs-string\">&#x27;users&#x27;</span>\n",
 // @taonSkipNextLineCut
-codeblock10Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Hello&#x27;</span>) + <span class=\"hljs-string\">&#x27; &#x27;</span> + username;\n",
+codeblock14: "menuItem: 'Users'\n",
 // @taonSkipNextLineCut
-codeblock11: "this.t.gettext('Hello [[ username ]]', {\n  username,\n});\n",
+codeblock14Html: "menuItem: <span class=\"hljs-string\">&#x27;Users&#x27;</span>\n",
 // @taonSkipNextLineCut
-codeblock11Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Hello [[ username ]]&#x27;</span>, {\n  username,\n});\n",
+codeblock15: "const t = Translation.for(...);\n",
 // @taonSkipNextLineCut
-codeblock12: "t",
+codeblock15Html: "<span class=\"hljs-keyword\">const</span> t = Translation.for(...);\n",
 // @taonSkipNextLineCut
-codeblock13: "return async (req, res, { t }) => {\n  return t.gettext('Something went wrong');\n};\n",
+codeblock16: "t = t.for(this);\n",
 // @taonSkipNextLineCut
-codeblock13Html: "<span class=\"hljs-keyword\">return</span> <span class=\"hljs-keyword\">async</span> (req, res, { t }) =&gt; {\n  <span class=\"hljs-keyword\">return</span> t.gettext(<span class=\"hljs-string\">&#x27;Something went wrong&#x27;</span>);\n};\n",
+codeblock16Html: "t = t.for(<span class=\"hljs-built_in\">this</span>);\n",
 // @taonSkipNextLineCut
-codeblock14: "const t = Translation.for(\n  Taon.__FILE_RELATIVE_PATH,\n  Taon.LANG_IMPORT_MAP,\n);\n",
+codeblock17: "label = this.t.signal.gettext('Save');\n",
 // @taonSkipNextLineCut
-codeblock14Html: "<span class=\"hljs-keyword\">const</span> t = Translation.for(\n  Taon.__FILE_RELATIVE_PATH,\n  Taon.LANG_IMPORT_MAP,\n);\n",
+codeblock17Html: "label = <span class=\"hljs-built_in\">this</span>.t.signal.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>);\n",
 // @taonSkipNextLineCut
-codeblock15: "t",
+codeblock18: "label = this.t.gettext('Save');\n",
 // @taonSkipNextLineCut
-codeblock16: "(req, res, { t })\n",
+codeblock18Html: "label = <span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>);\n",
 // @taonSkipNextLineCut
-codeblock16Html: "(req, res, { t })\n",
+codeblock19: "label$ = source$.pipe(\n  switchMap(() => this.t.$.gettext('Save')),\n);\n",
 // @taonSkipNextLineCut
-codeblock17: "t.signal\nt.$\n",
+codeblock19Html: "label$ = source$.pipe(\n  switchMap(<span class=\"hljs-function\">() =&gt;</span> <span class=\"hljs-built_in\">this</span>.t.$.gettext(<span class=\"hljs-string\">&#x27;Save&#x27;</span>)),\n);\n",
 // @taonSkipNextLineCut
-codeblock17Html: "t.signal\nt.$\n",
+codeblock20: "<span>{{ t.gettext('No results found') }}</span>\n",
 // @taonSkipNextLineCut
-codeblock18: "'GET'\n'POST'\n'/api/users'\n'userId'\n'accessToken'\n'profile-picture'\n'WINDOW'\n'admin'\n'localhost'\n",
+codeblock20Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">span</span>&gt;</span>{{ t.gettext(&#x27;No results found&#x27;) }}<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">span</span>&gt;</span>\n",
 // @taonSkipNextLineCut
-codeblock18Html: "<span class=\"hljs-string\">&#x27;GET&#x27;</span>\n<span class=\"hljs-string\">&#x27;POST&#x27;</span>\n<span class=\"hljs-string\">&#x27;/api/users&#x27;</span>\n<span class=\"hljs-string\">&#x27;userId&#x27;</span>\n<span class=\"hljs-string\">&#x27;accessToken&#x27;</span>\n<span class=\"hljs-string\">&#x27;profile-picture&#x27;</span>\n<span class=\"hljs-string\">&#x27;WINDOW&#x27;</span>\n<span class=\"hljs-string\">&#x27;admin&#x27;</span>\n<span class=\"hljs-string\">&#x27;localhost&#x27;</span>\n",
+codeblock21: "<span translate>No results found</span>\n",
 // @taonSkipNextLineCut
-codeblock19: "<mat-icon>delete</mat-icon>\n",
+codeblock21Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">span</span> <span class=\"hljs-attr\">translate</span>&gt;</span>No results found<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">span</span>&gt;</span>\n",
 // @taonSkipNextLineCut
-codeblock19Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">mat-icon</span>&gt;</span>delete<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">mat-icon</span>&gt;</span>\n",
+codeblock22: "<input [placeholder]=\"t.gettext('Enter your name')\" />\n\n<button [matTooltip]=\"t.gettext('Delete this item')\">\n  <mat-icon>delete</mat-icon>\n</button>\n",
 // @taonSkipNextLineCut
-codeblock20: "delete",
+codeblock22Html: "<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">input</span> [<span class=\"hljs-attr\">placeholder</span>]=<span class=\"hljs-string\">&quot;t.gettext(&#x27;Enter your name&#x27;)&quot;</span> /&gt;</span>\n\n<span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">button</span> [<span class=\"hljs-attr\">matTooltip</span>]=<span class=\"hljs-string\">&quot;t.gettext(&#x27;Delete this item&#x27;)&quot;</span>&gt;</span>\n  <span class=\"hljs-tag\">&lt;<span class=\"hljs-name\">mat-icon</span>&gt;</span>delete<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">mat-icon</span>&gt;</span>\n<span class=\"hljs-tag\">&lt;/<span class=\"hljs-name\">button</span>&gt;</span>\n",
 // @taonSkipNextLineCut
-codeblock21: "path: 'users'\n",
+codeblock23: "this.t.gettext('Hello') + ' ' + username;\n",
 // @taonSkipNextLineCut
-codeblock21Html: "path: <span class=\"hljs-string\">&#x27;users&#x27;</span>\n",
+codeblock23Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Hello&#x27;</span>) + <span class=\"hljs-string\">&#x27; &#x27;</span> + username;\n",
 // @taonSkipNextLineCut
-codeblock22: "menuItem: 'Users'\n",
+codeblock24: "this.t.gettext('Hello [[ username ]]', {\n  username,\n});\n",
 // @taonSkipNextLineCut
-codeblock22Html: "menuItem: <span class=\"hljs-string\">&#x27;Users&#x27;</span>\n",
+codeblock24Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Hello [[ username ]]&#x27;</span>, {\n  username,\n});\n",
 // @taonSkipNextLineCut
-codeblock23: "/src",
+codeblock25: "this.t.gettext(`Save ${entityName}`);\n",
 // @taonSkipNextLineCut
-codeblock24: "package.json",
+codeblock25Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">`Save <span class=\"hljs-subst\">${entityName}</span>`</span>);\n",
 // @taonSkipNextLineCut
-codeblock25: "taon.jsonc",
+codeblock26: "this.t.gettext('Save [[ entityName ]]', {\n  entityName,\n});\n",
 // @taonSkipNextLineCut
-codeblock26: "*.spec.ts",
+codeblock26Html: "<span class=\"hljs-built_in\">this</span>.t.gettext(<span class=\"hljs-string\">&#x27;Save [[ entityName ]]&#x27;</span>, {\n  entityName,\n});\n",
 // @taonSkipNextLineCut
-codeblock27: "*.test.ts",
+codeblock27: "string",
 // @taonSkipNextLineCut
-codeblock28: "const t = Translation.for(...);\n",
+codeblock28: "Signal<string>",
 // @taonSkipNextLineCut
-codeblock28Html: "<span class=\"hljs-keyword\">const</span> t = Translation.for(...);\n",
+codeblock29: "Observable<string>",
 // @taonSkipNextLineCut
-codeblock29: "t = t.for(this);\n",
+codeblock30: "t",
 // @taonSkipNextLineCut
-codeblock29Html: "t = t.for(<span class=\"hljs-built_in\">this</span>);\n",
+codeblock31: "return async (req, res, { t }) => {\n  return t.gettext('Something went wrong');\n};\n",
 // @taonSkipNextLineCut
-codeblock30: "/src",
+codeblock31Html: "<span class=\"hljs-keyword\">return</span> <span class=\"hljs-keyword\">async</span> (req, res, { t }) =&gt; {\n  <span class=\"hljs-keyword\">return</span> t.gettext(<span class=\"hljs-string\">&#x27;Something went wrong&#x27;</span>);\n};\n",
 // @taonSkipNextLineCut
-codeblock31: "[[ parameter ]]",
+codeblock32: "const t = Translation.for(\n  Taon.__FILE_RELATIVE_PATH,\n  Taon.LANG_IMPORT_MAP,\n);\n",
 // @taonSkipNextLineCut
-codeblock32: "/src"
+codeblock32Html: "<span class=\"hljs-keyword\">const</span> t = Translation.for(\n  Taon.__FILE_RELATIVE_PATH,\n  Taon.LANG_IMPORT_MAP,\n);\n",
+// @taonSkipNextLineCut
+codeblock33: "t.signal\nt.$\n",
+// @taonSkipNextLineCut
+codeblock33Html: "t.signal\nt.$\n",
+// @taonSkipNextLineCut
+codeblock34: "return {\n  code: 'USER_NOT_FOUND',\n  message: t.gettext('User not found'),\n};\n",
+// @taonSkipNextLineCut
+codeblock34Html: "<span class=\"hljs-keyword\">return</span> {\n  <span class=\"hljs-attr\">code</span>: <span class=\"hljs-string\">&#x27;USER_NOT_FOUND&#x27;</span>,\n  <span class=\"hljs-attr\">message</span>: t.gettext(<span class=\"hljs-string\">&#x27;User not found&#x27;</span>),\n};\n",
+// @taonSkipNextLineCut
+codeblock35: "taon lang:extract\n",
+// @taonSkipNextLineCut
+codeblock35Html: "taon lang:extract\n",
+// @taonSkipNextLineCut
+codeblock36: "taon lang:extract",
+// @taonSkipNextLineCut
+codeblock37: "taon lang:extract",
+// @taonSkipNextLineCut
+codeblock38: ".po",
+// @taonSkipNextLineCut
+codeblock39: "generateTranslationsFor",
+// @taonSkipNextLineCut
+codeblock40: "en-US",
+// @taonSkipNextLineCut
+codeblock41: "pl-PL",
+// @taonSkipNextLineCut
+codeblock42: "de-DE",
+// @taonSkipNextLineCut
+codeblock43: "es-ES",
+// @taonSkipNextLineCut
+codeblock44: ".po",
+// @taonSkipNextLineCut
+codeblock45: "msgstr",
+// @taonSkipNextLineCut
+codeblock46: "msgid",
+// @taonSkipNextLineCut
+codeblock47: ".po",
+// @taonSkipNextLineCut
+codeblock48: "/src",
+// @taonSkipNextLineCut
+codeblock49: "taon lang:extract",
+// @taonSkipNextLineCut
+codeblock50: "package.json",
+// @taonSkipNextLineCut
+codeblock51: "taon.jsonc",
+// @taonSkipNextLineCut
+codeblock52: "/src",
+// @taonSkipNextLineCut
+codeblock53: "taon lang:extract\n",
+// @taonSkipNextLineCut
+codeblock53Html: "taon lang:extract\n",
+// @taonSkipNextLineCut
+codeblock54: "taon.jsonc"
   };
 
   headings: DocsHeading[] = [
@@ -134,53 +186,113 @@ codeblock32: "/src"
     "level": 1
   },
   {
-    "id": "goal",
-    "title": "Goal",
+    "id": "1-preparation-and-supported-languages",
+    "title": "1. Preparation and Supported Languages",
     "level": 2
   },
   {
-    "id": "frontend",
-    "title": "Frontend",
-    "level": 2
-  },
-  {
-    "id": "choose-the-correct-api",
-    "title": "Choose the correct API",
+    "id": "canonical-source-language",
+    "title": "Canonical source language",
     "level": 3
   },
   {
-    "id": "translation-parameters",
-    "title": "Translation parameters",
-    "level": 3
-  },
-  {
-    "id": "backend",
-    "title": "Backend",
+    "id": "2-identify-what-requires-translation",
+    "title": "2. Identify What Requires Translation",
     "level": 2
   },
   {
     "id": "what-not-to-translate",
     "title": "What NOT to translate",
+    "level": 3
+  },
+  {
+    "id": "3-frontend-internationalization",
+    "title": "3. Frontend Internationalization",
     "level": 2
   },
   {
-    "id": "preserve-behavior",
-    "title": "Preserve behavior",
+    "id": "choose-the-appropriate-translation-api",
+    "title": "Choose the appropriate translation API",
+    "level": 3
+  },
+  {
+    "id": "template-translations",
+    "title": "Template translations",
+    "level": 3
+  },
+  {
+    "id": "translation-parameters-and-extraction-compatibility",
+    "title": "Translation parameters and extraction compatibility",
+    "level": 3
+  },
+  {
+    "id": "initialization-and-type-safety",
+    "title": "Initialization and type safety",
+    "level": 3
+  },
+  {
+    "id": "4-backend-and-isomorphic-internationalization",
+    "title": "4. Backend and Isomorphic Internationalization",
     "level": 2
   },
   {
-    "id": "scope-restrictions",
-    "title": "Scope restrictions",
+    "id": "preserve-api-contracts",
+    "title": "Preserve API contracts",
+    "level": 3
+  },
+  {
+    "id": "preserve-isomorphic-architecture",
+    "title": "Preserve isomorphic architecture",
+    "level": 3
+  },
+  {
+    "id": "5-mandatory-translation-extraction",
+    "title": "5. Mandatory Translation Extraction",
     "level": 2
   },
   {
-    "id": "existing-translations",
-    "title": "Existing translations",
+    "id": "required-workflow",
+    "title": "Required workflow",
+    "level": 3
+  },
+  {
+    "id": "6-complete-all-configured-translations",
+    "title": "6. Complete All Configured Translations",
     "level": 2
   },
   {
-    "id": "work-systematically",
-    "title": "Work systematically",
+    "id": "translation-quality-requirements",
+    "title": "Translation quality requirements",
+    "level": 3
+  },
+  {
+    "id": "generated-files",
+    "title": "Generated files",
+    "level": 3
+  },
+  {
+    "id": "7-scope-safety-and-systematic-execution",
+    "title": "7. Scope, Safety, and Systematic Execution",
+    "level": 2
+  },
+  {
+    "id": "allowed-changes",
+    "title": "Allowed changes",
+    "level": 3
+  },
+  {
+    "id": "restrictions",
+    "title": "Restrictions",
+    "level": 3
+  },
+  {
+    "id": "systematic-execution",
+    "title": "Systematic execution",
+    "level": 3
+  },
+  {
+    "id": "8-final-verification-and-definition-of-done",
+    "title": "8. Final Verification and Definition of Done",
     "level": 2
   }
 ];

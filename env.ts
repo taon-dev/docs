@@ -1,6 +1,6 @@
 import type { EnvOptions } from 'tnp/src';
 
-const env: Partial<EnvOptions> = {
+const env = {
   website: {
     domain: 'docs.example.domain.com',
     title: 'Docs',
@@ -12,5 +12,6 @@ const env: Partial<EnvOptions> = {
       loader: { name: 'lds-default' },
     },
   },
-};
+  build: {}
+} satisfies Partial<EnvOptions>;
 export default env;

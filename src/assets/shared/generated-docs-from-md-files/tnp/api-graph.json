@@ -61814,7 +61814,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 86,
+          "line": 91,
           "column": 1
         }
       ],
@@ -61862,7 +61862,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 91,
+          "line": 96,
           "column": 11
         }
       ],
@@ -61895,7 +61895,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 105,
+          "line": 110,
           "column": 11
         }
       ],
@@ -61928,7 +61928,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 106,
+          "line": 111,
           "column": 11
         }
       ],
@@ -61961,7 +61961,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 107,
+          "line": 112,
           "column": 16
         }
       ],
@@ -61991,7 +61991,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 108,
+          "line": 113,
           "column": 13
         }
       ],
@@ -62024,27 +62024,27 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 195,
+          "line": 200,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 218,
+          "line": 223,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 693,
+          "line": 698,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 951,
+          "line": 956,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1302,
+          "line": 1305,
           "column": 13
         }
       ],
@@ -62077,7 +62077,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 237,
+          "line": 242,
           "column": 11
         }
       ],
@@ -62108,7 +62108,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 238,
+          "line": 243,
           "column": 11
         }
       ],
@@ -62139,7 +62139,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 251,
+          "line": 256,
           "column": 11
         }
       ],
@@ -62170,7 +62170,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 280,
+          "line": 285,
           "column": 11
         }
       ],
@@ -62201,7 +62201,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 308,
+          "line": 313,
           "column": 11
         }
       ],
@@ -62232,7 +62232,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 367,
+          "line": 372,
           "column": 11
         }
       ],
@@ -62265,27 +62265,27 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 416,
+          "line": 421,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 535,
+          "line": 540,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 547,
+          "line": 552,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 591,
+          "line": 596,
           "column": 16
         },
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1334,
+          "line": 1337,
           "column": 16
         }
       ],
@@ -62315,7 +62315,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 422,
+          "line": 427,
           "column": 13
         }
       ],
@@ -62346,7 +62346,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 435,
+          "line": 440,
           "column": 13
         }
       ],
@@ -62379,7 +62379,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 448,
+          "line": 453,
           "column": 18
         }
       ],
@@ -62411,7 +62411,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 460,
+          "line": 465,
           "column": 11
         }
       ],
@@ -62442,7 +62442,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 461,
+          "line": 466,
           "column": 13
         }
       ],
@@ -62473,7 +62473,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 464,
+          "line": 469,
           "column": 18
         }
       ],
@@ -62503,7 +62503,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 548,
+          "line": 553,
           "column": 13
         }
       ],
@@ -62534,7 +62534,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 549,
+          "line": 554,
           "column": 18
         }
       ],
@@ -62564,7 +62564,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 599,
+          "line": 604,
           "column": 18
         }
       ],
@@ -62596,7 +62596,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 642,
+          "line": 647,
           "column": 11
         }
       ],
@@ -62635,7 +62635,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 988,
+          "line": 993,
           "column": 11
         }
       ],
@@ -62668,7 +62668,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 996,
+          "line": 1001,
           "column": 17
         }
       ],
@@ -62699,7 +62699,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1004,
+          "line": 1009,
           "column": 18
         }
       ],
@@ -62731,7 +62731,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1005,
+          "line": 1010,
           "column": 13
         }
       ],
@@ -62764,7 +62764,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1031,
+          "line": 1036,
           "column": 15
         }
       ],
@@ -62797,7 +62797,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1043,
+          "line": 1048,
           "column": 15
         }
       ],
@@ -62831,7 +62831,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1074,
+          "line": 1079,
           "column": 9
         }
       ],
@@ -62863,7 +62863,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1077,
+          "line": 1082,
           "column": 11
         }
       ],
@@ -62896,7 +62896,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1078,
+          "line": 1083,
           "column": 13
         }
       ],
@@ -62930,7 +62930,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1203,
+          "line": 1208,
           "column": 9
         }
       ],
@@ -62961,7 +62961,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1232,
+          "line": 1237,
           "column": 13
         }
       ],
@@ -62992,7 +62992,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1237,
+          "line": 1242,
           "column": 18
         }
       ],
@@ -63022,7 +63022,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1258,
+          "line": 1263,
           "column": 19
         }
       ],
@@ -63042,7 +63042,7 @@
         "text": "{ origin: string; url: string; }[]",
         "symbolIds": []
       },
-      "value": "UtilsGit.allOrigins(\n              this.project.location,\n            )",
+      "value": "UtilsGit.allOrigins(this.project.location)",
       "taonCategory": "other"
     },
     "src/lib/project/abstract/artifacts/artifacts-manager.ts#customOrigin": {
@@ -63053,7 +63053,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1261,
+          "line": 1264,
           "column": 24
         }
       ],
@@ -63083,7 +63083,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1299,
+          "line": 1302,
           "column": 11
         }
       ],
@@ -63114,7 +63114,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1301,
+          "line": 1304,
           "column": 14
         }
       ],
@@ -63145,7 +63145,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1344,
+          "line": 1347,
           "column": 15
         }
       ],
@@ -63178,7 +63178,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1350,
+          "line": 1353,
           "column": 15
         }
       ],
@@ -63209,7 +63209,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1376,
+          "line": 1379,
           "column": 11
         }
       ],
@@ -63242,7 +63242,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1390,
+          "line": 1393,
           "column": 15
         }
       ],
@@ -63273,7 +63273,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1391,
+          "line": 1394,
           "column": 15
         }
       ],
@@ -63304,7 +63304,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1397,
+          "line": 1400,
           "column": 17
         }
       ],
@@ -63335,7 +63335,7 @@
       "locations": [
         {
           "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-          "line": 1455,
+          "line": 1459,
           "column": 13
         }
       ],
@@ -177687,7 +177687,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 87,
+        "line": 92,
         "column": 3
       },
       "signatures": [],
@@ -177715,7 +177715,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 89,
+        "line": 94,
         "column": 3
       },
       "signatures": [
@@ -177765,7 +177765,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 123,
+        "line": 128,
         "column": 3
       },
       "signatures": [
@@ -177850,7 +177850,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 141,
+        "line": 146,
         "column": 3
       },
       "signatures": [
@@ -177899,7 +177899,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 194,
+        "line": 199,
         "column": 3
       },
       "signatures": [
@@ -177948,7 +177948,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 206,
+        "line": 211,
         "column": 3
       },
       "signatures": [
@@ -178000,7 +178000,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 217,
+        "line": 222,
         "column": 3
       },
       "signatures": [
@@ -178049,7 +178049,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 227,
+        "line": 232,
         "column": 3
       },
       "signatures": [
@@ -178097,7 +178097,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 378,
+        "line": 383,
         "column": 3
       },
       "signatures": [
@@ -178149,7 +178149,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 692,
+        "line": 697,
         "column": 3
       },
       "signatures": [
@@ -178203,7 +178203,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 729,
+        "line": 734,
         "column": 3
       },
       "signatures": [
@@ -178252,7 +178252,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 928,
+        "line": 933,
         "column": 3
       },
       "signatures": [
@@ -178317,7 +178317,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 961,
+        "line": 966,
         "column": 3
       },
       "signatures": [
@@ -178366,7 +178366,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 972,
+        "line": 977,
         "column": 3
       },
       "signatures": [
@@ -178429,7 +178429,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 1294,
+        "line": 1297,
         "column": 3
       },
       "signatures": [
@@ -178494,7 +178494,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 1324,
+        "line": 1327,
         "column": 3
       },
       "signatures": [
@@ -178571,7 +178571,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/project/abstract/artifacts/artifacts-manager.ts",
-        "line": 1374,
+        "line": 1377,
         "column": 3
       },
       "signatures": [

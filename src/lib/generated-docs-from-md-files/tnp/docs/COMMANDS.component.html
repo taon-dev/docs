@@ -54,47 +54,27 @@
 <hr>
 <h2 id="2-supported-build-artifacts" translate="" [translate-t]="t">2. Supported Build Artifacts</h2>
 <p translate="" [translate-t]="t">Taon can produce multiple artifact types from a shared project architecture.</p>
-<table>
-<thead>
-<tr>
-<th>Artifact</th>
-<th>Entry point</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>NPM library</td>
-<td><code>{{ context.codeblock9 }}</code></td>
-</tr>
-<tr>
-<td>CLI tool</td>
-<td><code>{{ context.codeblock10 }}</code></td>
-</tr>
-<tr>
-<td>Angular / Node.js application</td>
-<td><code>{{ context.codeblock11 }}</code></td>
-</tr>
-<tr>
-<td>Electron desktop application</td>
-<td><code>{{ context.codeblock12 }}</code></td>
-</tr>
-<tr>
-<td>VS Code extension</td>
-<td><code>{{ context.codeblock13 }}</code></td>
-</tr>
-<tr>
-<td>Mobile application (planned)</td>
-<td><code>{{ context.codeblock14 }}</code></td>
-</tr>
-</tbody>
-</table>
+<p translate="" [translate-t]="t">| Artifact | Entry point |</p>
+<p translate="" [translate-t]="t">|---|---|</p>
+<p><span translate="" [translate-t]="t">| NPM library | </span><code>{{ context.codeblock9 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| CLI tool | </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Angular / Node.js application | </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Electron desktop application | </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| VS Code extension | </span><code>{{ context.codeblock13 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Mobile application (Android / iOS) | Angular application served by </span><code>{{ context.codeblock14 }}</code><span translate="" [translate-t]="t"> |</span></p>
 <p translate="" [translate-t]="t">A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.</p>
 <h3 id="documentation" translate="" [translate-t]="t">Documentation</h3>
 <p><span translate="" [translate-t]="t">Taon does not have a dedicated release artifact for documentation. However, with </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t">, you can use the baseline documentation template to create your own modern, interactive documentation for isomorphic applications and libraries.</span></p>
 <ul>
-<li><strong>MkDocs-style documentation</strong> — generated from Markdown (<code>{{ context.codeblock16 }}</code>) files using <code>{{ context.codeblock17 }}</code>.</li>
-<li><strong>Compodoc-like API documentation</strong> — automatically generated using <code>{{ context.codeblock18 }}</code>.</li>
-<li><strong>Storybook-like component playground (WORK IN PROGRESS)</strong> — will use native Angular <code>{{ context.codeblock19 }}</code> files instead of Storybook's <code>{{ context.codeblock20 }}</code> files, with interactive component previews and copy-ready source code.</li>
+<li>
+<p><span translate="" [translate-t]="t" translate-html=""><strong>MkDocs-style documentation</strong> — generated from Markdown (</span><code>{{ context.codeblock16 }}</code><span translate="" [translate-t]="t">) files using </span><code>{{ context.codeblock17 }}</code><span translate="" [translate-t]="t">.</span></p>
+</li>
+<li>
+<p><span translate="" [translate-t]="t" translate-html=""><strong>Compodoc-like API documentation</strong> — automatically generated using </span><code>{{ context.codeblock18 }}</code><span translate="" [translate-t]="t">.</span></p>
+</li>
+<li>
+<p><span translate="" [translate-t]="t" translate-html=""><strong>Storybook-like component playground (WORK IN PROGRESS)</strong> — will use native Angular </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> files instead of Storybook's </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t"> files, with interactive component previews and copy-ready source code.</span></p>
+</li>
 </ul>
 <hr>
 <h2 id="3-building-projects" translate="" [translate-t]="t">3. Building Projects</h2>
@@ -156,8 +136,8 @@
 <p translate="" [translate-t]="t">Watches project source files and rebuilds the library when changes are detected.</p>
 <p translate="" [translate-t]="t">This is useful when developing an application and its reusable library functionality simultaneously.</p>
 <h3 id="docs-extract" translate="" [translate-t]="t">Docs extract</h3>
-<p><span translate="" [translate-t]="t">Extract docs of projects from </span><code>{{ context.codeblock29 }}</code><span translate="" [translate-t]="t"> property inside </span><code>{{ context.codeblock30 }}</code><span translate="" [translate-t]="t">.
-Taon will automatically find project if it is linked inside package (source is a symlink to real project location after </span><code>{{ context.codeblock31 }}</code><span translate="" [translate-t]="t">)</span></p>
+<p><span translate="" [translate-t]="t">Extract docs of projects from </span><code>{{ context.codeblock29 }}</code><span translate="" [translate-t]="t"> property inside </span><code>{{ context.codeblock30 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p><span translate="" [translate-t]="t">Taon will automatically find project if it is linked inside package (source is a symlink to real project location after </span><code>{{ context.codeblock31 }}</code><span translate="" [translate-t]="t">)</span></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock32, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
@@ -188,37 +168,12 @@ Taon will automatically find project if it is linked inside package (source is a
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock36Html"></code></pre></div>
 <p><span translate="" [translate-t]="t">Usually, you should have two terminals open (using a split terminal is a good idea). Run </span><code>{{ context.codeblock37 }}</code><span translate="" [translate-t]="t"> in one terminal and, for example, </span><code>{{ context.codeblock38 }}</code><span translate="" [translate-t]="t"> in the other.</span></p>
 <h3 id="application-commands" translate="" [translate-t]="t">Application Commands</h3>
-<table>
-<thead>
-<tr>
-<th>Command</th>
-<th>Alias</th>
-<th>Purpose</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><code>{{ context.codeblock39 }}</code></td>
-<td><code>{{ context.codeblock40 }}</code></td>
-<td>Run Angular development server with Node.js backend</td>
-</tr>
-<tr>
-<td><code>{{ context.codeblock41 }}</code></td>
-<td><code>{{ context.codeblock42 }}</code></td>
-<td>Run application with local Cloudflare backend development</td>
-</tr>
-<tr>
-<td><code>{{ context.codeblock43 }}</code></td>
-<td><code>{{ context.codeblock44 }}</code></td>
-<td>Run application in browser-based WebSQL mode</td>
-</tr>
-<tr>
-<td><code>{{ context.codeblock45 }}</code></td>
-<td><code>{{ context.codeblock46 }}</code></td>
-<td>Run Electron desktop application</td>
-</tr>
-</tbody>
-</table>
+<p translate="" [translate-t]="t">| Command | Alias | Purpose |</p>
+<p translate="" [translate-t]="t">|---|---|---|</p>
+<p><span translate="" [translate-t]="t">| </span><code>{{ context.codeblock39 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock40 }}</code><span translate="" [translate-t]="t"> | Run Angular development server with Node.js backend |</span></p>
+<p><span translate="" [translate-t]="t">| </span><code>{{ context.codeblock41 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock42 }}</code><span translate="" [translate-t]="t"> | Run application with local Cloudflare backend development |</span></p>
+<p><span translate="" [translate-t]="t">| </span><code>{{ context.codeblock43 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock44 }}</code><span translate="" [translate-t]="t"> | Run application in browser-based WebSQL mode |</span></p>
+<p><span translate="" [translate-t]="t">| </span><code>{{ context.codeblock45 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock46 }}</code><span translate="" [translate-t]="t"> | Run Electron desktop application |</span></p>
 <h3 id="normal-web-application" translate="" [translate-t]="t">Normal Web Application</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock47, $event)">
@@ -248,6 +203,32 @@ Taon will automatically find project if it is linked inside package (source is a
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock50Html"></code></pre></div>
 <p translate="" [translate-t]="t">Starts the Electron application development workflow.</p>
+<h3 id="native-mobile-development-android-and-ios" translate="" [translate-t]="t">Native Mobile Development (Android and iOS)</h3>
+<p translate="" [translate-t]="t">Taon uses Capacitor to run the existing Angular application inside a native mobile application.</p>
+<table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Alias</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{{ context.codeblock51 }}</code></td>
+<td><code>{{ context.codeblock52 }}</code></td>
+<td>Build and launch the Android application</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock53 }}</code></td>
+<td><code>{{ context.codeblock54 }}</code></td>
+<td>Build and launch the iOS application</td>
+</tr>
+</tbody>
+</table>
+<p><span translate="" [translate-t]="t">Unlike </span><code>{{ context.codeblock55 }}</code><span translate="" [translate-t]="t"> commands, </span><code>{{ context.codeblock56 }}</code><span translate="" [translate-t]="t"> commands do not start a separate Angular development server. They automatically detect the port assigned to the running </span><code>{{ context.codeblock57 }}</code><span translate="" [translate-t]="t"> development server and configure the native application to connect to it.</span></p>
+<p translate="" [translate-t]="t">Taon automatically prepares native project files, synchronizes Capacitor plugins and configuration, builds the native application, and launches it on the selected emulator or simulator. No manual Capacitor commands are required.</p>
+<p translate="" [translate-t]="t">Android development requires an Android SDK, JDK and configured emulator. iOS development requires macOS with Xcode and an available simulator.</p>
 <hr>
 <h2 id="5-recommended-development-workflows" translate="" [translate-t]="t">5. Recommended Development Workflows</h2>
 <p translate="" [translate-t]="t">For workflows involving both an application and a reusable library, build the library before starting the application.</p>
@@ -255,152 +236,189 @@ Taon will automatically find project if it is linked inside package (source is a
 <p translate="" [translate-t]="t">Use two terminals.</p>
 <p translate="" [translate-t]="t" translate-html=""><strong>Terminal 1 — Start the library watch build</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock51, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock58, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock51Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock58Html"></code></pre></div>
 <p translate="" [translate-t]="t">Wait for the initial library build to complete.</p>
 <p translate="" [translate-t]="t" translate-html=""><strong>Terminal 2 — Start the web application</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock52, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock59, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock52Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock59Html"></code></pre></div>
 <p translate="" [translate-t]="t">This allows you to develop library functionality and the web application together.</p>
 <h3 id="scenario-2-electron-application-and-npm-library" translate="" [translate-t]="t">Scenario 2: Electron Application and NPM Library</h3>
 <p translate="" [translate-t]="t">Use two terminals.</p>
 <p translate="" [translate-t]="t" translate-html=""><strong>Terminal 1 — Start the library-only watch build</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock53, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock60, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock53Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock60Html"></code></pre></div>
 <p translate="" [translate-t]="t">Wait for the initial library build to complete.</p>
 <p translate="" [translate-t]="t" translate-html=""><strong>Terminal 2 — Start Electron</strong></p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock54, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock54Html"></code></pre></div>
-<p translate="" [translate-t]="t">This workflow allows library changes to be rebuilt while developing the Electron application.</p>
-<h3 id="scenario-3-vs-code-extension-and-npm-library" translate="" [translate-t]="t">Scenario 3: VS Code Extension and NPM Library</h3>
-<p translate="" [translate-t]="t" translate-html=""><strong>Terminal 1 — Start the library-only watch build</strong></p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock55, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock55Html"></code></pre></div>
-<p translate="" [translate-t]="t">Wait for the initial library build to complete.</p>
-<p translate="" [translate-t]="t">Then start the VS Code debugger using the project's launch configuration.</p>
-<p translate="" [translate-t]="t">Each debugger start recreates the extension's menu options.</p>
-<hr>
-<h2 id="6-releasing-projects" translate="" [translate-t]="t">6. Releasing Projects</h2>
-<p translate="" [translate-t]="t">Taon provides both interactive and automated release workflows.</p>
-<h3 id="interactive-release-menu" translate="" [translate-t]="t">Interactive Release Menu</h3>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock56, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock56Html"></code></pre></div>
-<p translate="" [translate-t]="t">Alias:</p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock57, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock57Html"></code></pre></div>
-<p translate="" [translate-t]="t">Opens the terminal interface for selecting a release operation.</p>
-<h3 id="automated-releases" translate="" [translate-t]="t">Automated Releases</h3>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock58, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock58Html"></code></pre></div>
-<p translate="" [translate-t]="t">Runs the configured automatic release workflow.</p>
-<p><span translate="" [translate-t]="t">Release tasks are defined in </span><code>{{ context.codeblock59 }}</code><span translate="" [translate-t]="t"> using </span><code>{{ context.codeblock60 }}</code><span translate="" [translate-t]="t">.</span></p>
-<p translate="" [translate-t]="t">To execute a specific task:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock61, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock61Html"></code></pre></div>
-<h3 id="npm-release" translate="" [translate-t]="t">NPM Release</h3>
-<p translate="" [translate-t]="t">The default automated release configuration includes an NPM release task.</p>
+<p translate="" [translate-t]="t">This workflow allows library changes to be rebuilt while developing the Electron application.</p>
+<h3 id="scenario-3-vs-code-extension-and-npm-library" translate="" [translate-t]="t">Scenario 3: VS Code Extension and NPM Library</h3>
+<p translate="" [translate-t]="t" translate-html=""><strong>Terminal 1 — Start the library-only watch build</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock62, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock62Html"></code></pre></div>
-<p translate="" [translate-t]="t">This works with standalone projects and container organizations.</p>
-<h3 id="cloudflare-production-release" translate="" [translate-t]="t">Cloudflare Production Release</h3>
-<p translate="" [translate-t]="t">For projects configured for Cloudflare deployment:</p>
+<p translate="" [translate-t]="t">Wait for the initial library build to complete.</p>
+<p translate="" [translate-t]="t">Then start the VS Code debugger using the project's launch configuration.</p>
+<p translate="" [translate-t]="t">Each debugger start recreates the extension's menu options.</p>
+<h3 id="scenario-4-native-mobile-application-and-npm-library" translate="" [translate-t]="t">Scenario 4: Native Mobile Application and NPM Library</h3>
+<p translate="" [translate-t]="t">Use three terminals.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Terminal 1 — Start the library watch build</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock63, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock63Html"></code></pre></div>
-<p translate="" [translate-t]="t">Taon executes the corresponding configured release task.</p>
-<h3 id="auto-release-and-watch-build-at-the-same-time" translate="" [translate-t]="t">Auto-release and watch build at the same time</h3>
-<p translate="" [translate-t]="t">Normally, starting a release stops your watch build and creates
-Git tags, release commits, etc. This is useful in CI environments,
-but not ideal when you simply want to quickly deploy a new version
-of your application to a server or Cloudflare Workers.</p>
-<p translate="" [translate-t]="t">For example, use the following command:</p>
+<p translate="" [translate-t]="t">Wait for the initial library build to complete.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Terminal 2 — Start the normal Angular development server</strong></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock64, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock64Html"></code></pre></div>
-<p translate="" [translate-t]="t">Or its shorter alias:</p>
+<p translate="" [translate-t]="t">Wait for the development server to become available.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Terminal 3 — Launch the native mobile application</strong></p>
+<p translate="" [translate-t]="t">For Android:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock65, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock65Html"></code></pre></div>
-<p translate="" [translate-t]="t">This runs the release process inside a temporary project created
-from your current project.</p>
-<p translate="" [translate-t]="t">This way, you can deploy your application without interrupting
-your watch build or modifying your original project's Git history
-with release commits and tags.</p>
-<hr>
-<h2 id="7-linking-projects-and-cli-tools" translate="" [translate-t]="t">7. Linking Projects and CLI Tools</h2>
-<p><span translate="" [translate-t]="t">Taon provides linking commands similar to </span><code>{{ context.codeblock66 }}</code><span translate="" [translate-t]="t">, allowing locally developed CLI tools and libraries to be used without publishing them first.</span></p>
-<h3 id="interactive-linking" translate="" [translate-t]="t">Interactive Linking</h3>
-<p translate="" [translate-t]="t">Linking menu</p>
+<p translate="" [translate-t]="t">For iOS (macOS only):</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock67, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock66, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock67Html"></code></pre></div>
-<p translate="" [translate-t]="t">Links the CLI created in the current repository.</p>
-<h3 id="global-development-linking" translate="" [translate-t]="t">Global Development Linking</h3>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock66Html"></code></pre></div>
+<p translate="" [translate-t]="t">Both mobile targets reuse the same normal Angular development server, including its live reload functionality. You can run Android and iOS simultaneously in separate terminals on a suitably configured macOS machine.</p>
+<p><span translate="" [translate-t]="t">Native code or plugin changes may require restarting the corresponding </span><code>{{ context.codeblock67 }}</code><span translate="" [translate-t]="t"> command.</span></p>
+<hr>
+<h2 id="6-releasing-projects" translate="" [translate-t]="t">6. Releasing Projects</h2>
+<p translate="" [translate-t]="t">Taon provides both interactive and automated release workflows.</p>
+<h3 id="interactive-release-menu" translate="" [translate-t]="t">Interactive Release Menu</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock68, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock68Html"></code></pre></div>
-<hr>
-<h2 id="8-branding-and-pwa-assets" translate="" [translate-t]="t">8. Branding and PWA Assets</h2>
-<p><span translate="" [translate-t]="t">Taon can generate branding assets from a project's </span><code>{{ context.codeblock69 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">Alias:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock69, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock69Html"></code></pre></div>
+<p translate="" [translate-t]="t">Opens the terminal interface for selecting a release operation.</p>
+<h3 id="automated-releases" translate="" [translate-t]="t">Automated Releases</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock70, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock70Html"></code></pre></div>
+<p translate="" [translate-t]="t">Runs the configured automatic release workflow.</p>
+<p><span translate="" [translate-t]="t">Release tasks are defined in </span><code>{{ context.codeblock71 }}</code><span translate="" [translate-t]="t"> using </span><code>{{ context.codeblock72 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p translate="" [translate-t]="t">To execute a specific task:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock73, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock73Html"></code></pre></div>
+<h3 id="npm-release" translate="" [translate-t]="t">NPM Release</h3>
+<p translate="" [translate-t]="t">The default automated release configuration includes an NPM release task.</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock74, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock74Html"></code></pre></div>
+<p translate="" [translate-t]="t">This works with standalone projects and container organizations.</p>
+<h3 id="cloudflare-production-release" translate="" [translate-t]="t">Cloudflare Production Release</h3>
+<p translate="" [translate-t]="t">For projects configured for Cloudflare deployment:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock75, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock75Html"></code></pre></div>
+<p translate="" [translate-t]="t">Taon executes the corresponding configured release task.</p>
+<h3 id="auto-release-and-watch-build-at-the-same-time" translate="" [translate-t]="t">Auto-release and watch build at the same time</h3>
+<p translate="" [translate-t]="t">Normally, starting a release stops your watch build and creates</p>
+<p translate="" [translate-t]="t">Git tags, release commits, etc. This is useful in CI environments,</p>
+<p translate="" [translate-t]="t">but not ideal when you simply want to quickly deploy a new version</p>
+<p translate="" [translate-t]="t">of your application to a server or Cloudflare Workers.</p>
+<p translate="" [translate-t]="t">For example, use the following command:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock76, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock76Html"></code></pre></div>
+<p translate="" [translate-t]="t">Or its shorter alias:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock77, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock77Html"></code></pre></div>
+<p translate="" [translate-t]="t">This runs the release process inside a temporary project created</p>
+<p translate="" [translate-t]="t">from your current project.</p>
+<p translate="" [translate-t]="t">This way, you can deploy your application without interrupting</p>
+<p translate="" [translate-t]="t">your watch build or modifying your original project's Git history</p>
+<p translate="" [translate-t]="t">with release commits and tags.</p>
+<hr>
+<h2 id="7-linking-projects-and-cli-tools" translate="" [translate-t]="t">7. Linking Projects and CLI Tools</h2>
+<p><span translate="" [translate-t]="t">Taon provides linking commands similar to </span><code>{{ context.codeblock78 }}</code><span translate="" [translate-t]="t">, allowing locally developed CLI tools and libraries to be used without publishing them first.</span></p>
+<h3 id="interactive-linking" translate="" [translate-t]="t">Interactive Linking</h3>
+<p translate="" [translate-t]="t">Linking menu</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock79, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock79Html"></code></pre></div>
+<p translate="" [translate-t]="t">Links the CLI created in the current repository.</p>
+<h3 id="global-development-linking" translate="" [translate-t]="t">Global Development Linking</h3>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock80, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock80Html"></code></pre></div>
+<hr>
+<h2 id="8-branding-and-pwa-assets" translate="" [translate-t]="t">8. Branding and PWA Assets</h2>
+<p><span translate="" [translate-t]="t">Taon can generate branding assets from a project's </span><code>{{ context.codeblock81 }}</code><span translate="" [translate-t]="t">.</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock82, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock82Html"></code></pre></div>
 <p translate="" [translate-t]="t">This recreates assets such as favicons and Progressive Web App icons.</p>
 <p translate="" [translate-t]="t">It helps keep branding consistent across supported application targets.</p>
 <hr>
 <h2 id="9-automated-code-refactoring" translate="" [translate-t]="t">9. Automated Code Refactoring</h2>
 <p translate="" [translate-t]="t">Taon provides a project-wide refactoring command.</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock71, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock83, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock71Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock83Html"></code></pre></div>
 <p translate="" [translate-t]="t">The command processes project files to:</p>
 <ul>
-<li>Apply Prettier formatting.</li>
-<li>Apply ESLint fixes.</li>
-<li>Organize imports into regions.</li>
+<li>
+<p translate="" [translate-t]="t">Apply Prettier formatting.</p>
+</li>
+<li>
+<p translate="" [translate-t]="t">Apply ESLint fixes.</p>
+</li>
+<li>
+<p translate="" [translate-t]="t">Organize imports into regions.</p>
+</li>
 </ul>
 <p translate="" [translate-t]="t">This helps maintain consistent code formatting across projects and reduces repetitive maintenance work.</p>
 <hr>
@@ -409,176 +427,77 @@ with release commits and tags.</p>
 <p translate="" [translate-t]="t">These can be used to extend a Taon application with additional Cloudflare-specific functionality.</p>
 <h3 id="add-a-subproject" translate="" [translate-t]="t">Add a Subproject</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock72, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock84, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock72Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">Creates a subproject inside the project's </span><code>{{ context.codeblock73 }}</code><span translate="" [translate-t]="t"> directory.</span></p>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock84Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Creates a subproject inside the project's </span><code>{{ context.codeblock85 }}</code><span translate="" [translate-t]="t"> directory.</span></p>
 <h3 id="example-structure" translate="" [translate-t]="t">Example Structure</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock74, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock86, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock74Html"></code></pre></div>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock86Html"></code></pre></div>
 <h3 id="remove-a-subproject" translate="" [translate-t]="t">Remove a Subproject</h3>
 <p translate="" [translate-t]="t">To remove a subproject, delete its directory.</p>
 <p translate="" [translate-t]="t">For example:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock75, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock87, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock75Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock87Html"></code></pre></div>
 <h3 id="deploy-subprojects-manually" translate="" [translate-t]="t">Deploy Subprojects Manually</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock76, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock88, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock76Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock88Html"></code></pre></div>
 <p translate="" [translate-t]="t">Deploys the configured Cloudflare subproject.</p>
 <p translate="" [translate-t]="t">Manual deployment is usually unnecessary because the main Taon release workflow can handle deployment.</p>
 <h3 id="local-cloudflare-worker-development" translate="" [translate-t]="t">Local Cloudflare Worker Development</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock77, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock89, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock77Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock89Html"></code></pre></div>
 <p translate="" [translate-t]="t">Starts the local development environment for Cloudflare subprojects.</p>
 <p translate="" [translate-t]="t">When developing an Angular application connected to a local Cloudflare Worker, start the Worker development environment first.</p>
 <p translate="" [translate-t]="t">Then start the Angular application in a separate terminal:</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock78, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock90, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock78Html"></code></pre></div>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock90Html"></code></pre></div>
 <p translate="" [translate-t]="t">This allows the Angular application to communicate with the locally running Cloudflare backend.</p>
 <hr>
 <h2 id="11-quick-command-reference" translate="" [translate-t]="t">11. Quick Command Reference</h2>
-<table>
-<thead>
-<tr>
-<th>Category</th>
-<th>Command</th>
-<th>Alias</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>New project</td>
-<td><code>{{ context.codeblock79 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Development build</td>
-<td><code>{{ context.codeblock80 }}</code></td>
-<td><code>{{ context.codeblock81 }}</code></td>
-</tr>
-<tr>
-<td>Clean build</td>
-<td><code>{{ context.codeblock82 }}</code></td>
-<td><code>{{ context.codeblock83 }}</code></td>
-</tr>
-<tr>
-<td>Production build</td>
-<td><code>{{ context.codeblock84 }}</code></td>
-<td><code>{{ context.codeblock85 }}</code></td>
-</tr>
-<tr>
-<td>Watch build</td>
-<td><code>{{ context.codeblock86 }}</code></td>
-<td><code>{{ context.codeblock87 }}</code></td>
-</tr>
-<tr>
-<td>Application menu</td>
-<td><code>{{ context.codeblock88 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Web application</td>
-<td><code>{{ context.codeblock89 }}</code></td>
-<td><code>{{ context.codeblock90 }}</code></td>
-</tr>
-<tr>
-<td>Cloudflare application</td>
-<td><code>{{ context.codeblock91 }}</code></td>
-<td><code>{{ context.codeblock92 }}</code></td>
-</tr>
-<tr>
-<td>WebSQL application</td>
-<td><code>{{ context.codeblock93 }}</code></td>
-<td><code>{{ context.codeblock94 }}</code></td>
-</tr>
-<tr>
-<td>Electron application</td>
-<td><code>{{ context.codeblock95 }}</code></td>
-<td><code>{{ context.codeblock96 }}</code></td>
-</tr>
-<tr>
-<td>Release menu</td>
-<td><code>{{ context.codeblock97 }}</code></td>
-<td><code>{{ context.codeblock98 }}</code></td>
-</tr>
-<tr>
-<td>Automated release</td>
-<td><code>{{ context.codeblock99 }}</code></td>
-<td><code>{{ context.codeblock100 }}</code></td>
-</tr>
-<tr>
-<td>Global development link</td>
-<td><code>{{ context.codeblock101 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Branding</td>
-<td><code>{{ context.codeblock102 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Code refactoring</td>
-<td><code>{{ context.codeblock103 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Add Cloudflare subproject</td>
-<td><code>{{ context.codeblock104 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Deploy Cloudflare subproject</td>
-<td><code>{{ context.codeblock105 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Local Cloudflare Worker</td>
-<td><code>{{ context.codeblock106 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Unit tests (isomorphic, *.test.ts)</td>
-<td><code>{{ context.codeblock107 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Angular tests (frontend only, *.spec.ts )</td>
-<td><code>{{ context.codeblock108 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>E2E (*.e2e.ts files) <span style="color:red">NOT READY YET</span></td>
-<td><code>{{ context.codeblock109 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Lint (all files in src)</td>
-<td><code>{{ context.codeblock110 }}</code></td>
-<td>—</td>
-</tr>
-<tr>
-<td>Prettier (all files in src)</td>
-<td><code>{{ context.codeblock111 }}</code></td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
+<p translate="" [translate-t]="t">| Category | Command | Alias |</p>
+<p translate="" [translate-t]="t">|---|---|---|</p>
+<p><span translate="" [translate-t]="t">| New project | </span><code>{{ context.codeblock91 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Development build | </span><code>{{ context.codeblock92 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock93 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Clean build | </span><code>{{ context.codeblock94 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock95 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Production build | </span><code>{{ context.codeblock96 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock97 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Watch build | </span><code>{{ context.codeblock98 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock99 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Application menu | </span><code>{{ context.codeblock100 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Web application | </span><code>{{ context.codeblock101 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock102 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Cloudflare application | </span><code>{{ context.codeblock103 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock104 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| WebSQL application | </span><code>{{ context.codeblock105 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock106 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Electron application | </span><code>{{ context.codeblock107 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock108 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| iOS application | </span><code>{{ context.codeblock109 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock110 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Android application | </span><code>{{ context.codeblock111 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock112 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Release menu | </span><code>{{ context.codeblock113 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock114 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Automated release | </span><code>{{ context.codeblock115 }}</code><span translate="" [translate-t]="t"> | </span><code>{{ context.codeblock116 }}</code><span translate="" [translate-t]="t"> |</span></p>
+<p><span translate="" [translate-t]="t">| Global development link | </span><code>{{ context.codeblock117 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Branding | </span><code>{{ context.codeblock118 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Code refactoring | </span><code>{{ context.codeblock119 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Add Cloudflare subproject | </span><code>{{ context.codeblock120 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Deploy Cloudflare subproject | </span><code>{{ context.codeblock121 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Local Cloudflare Worker | </span><code>{{ context.codeblock122 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Unit tests (isomorphic, *.test.ts) | </span><code>{{ context.codeblock123 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Angular tests (frontend only, *.spec.ts ) | </span><code>{{ context.codeblock124 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| E2E (*.e2e.ts files) <span style="color:red">NOT READY YET</span> | </span><code>{{ context.codeblock125 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Lint (all files in src) | </span><code>{{ context.codeblock126 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
+<p><span translate="" [translate-t]="t">| Prettier (all files in src) | </span><code>{{ context.codeblock127 }}</code><span translate="" [translate-t]="t"> | — |</span></p>
 <hr>
 <h2 id="summary" translate="" [translate-t]="t">Summary</h2>
 <p translate="" [translate-t]="t">Taon CLI provides a consistent workflow for managing the entire development lifecycle:</p>

@@ -14,6 +14,7 @@
         "BUILD_BASE_HREF",
         "PROJECT_NPM_NAME",
         "CURRENT_PACKAGE_TAON_VERSION",
+        "CURRENT_TAON_ANGULAR_VERSION_NUM",
         "CURRENT_PACKAGE_VERSION"
       ],
       "symbolIds": [
@@ -22,6 +23,7 @@
         "src/lib/build-info._auto-generated_.ts#BUILD_BASE_HREF",
         "src/lib/build-info._auto-generated_.ts#PROJECT_NPM_NAME",
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_TAON_VERSION",
+        "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM",
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
       ]
     },
@@ -1316,6 +1318,9 @@
       "symbolIds": [
         "src/lib/utils-network.ts#UtilsNetwork",
         "src/lib/utils-network.ts#UtilsNetwork.PingResult",
+        "src/lib/utils-network.ts#UtilsNetwork.isPrivateIp",
+        "src/lib/utils-network.ts#parts",
+        "src/lib/utils-network.ts#octets",
         "src/lib/utils-network.ts#UtilsNetwork.checkPing",
         "src/lib/utils-network.ts#platform",
         "src/lib/utils-network.ts#args",
@@ -1376,7 +1381,10 @@
         "src/lib/utils-network.ts#ip",
         "src/lib/utils-network.ts#data",
         "src/lib/utils-network.ts#match",
-        "src/lib/utils-network.ts#e"
+        "src/lib/utils-network.ts#e",
+        "src/lib/utils-network.ts#UtilsNetwork.getLocalIpOrigins",
+        "src/lib/utils-network.ts#origins",
+        "src/lib/utils-network.ts#addrs"
       ]
     },
     "src/lib/utils-etc-hosts.ts": {
@@ -1477,6 +1485,7 @@
         "reflect-metadata",
         "fs",
         "fs-extra",
+        "minimatch",
         "./constants",
         "./core-imports",
         "./core-imports",
@@ -1542,9 +1551,17 @@
         "src/lib/utils-files-folders.ts#tempDestination",
         "src/lib/utils-files-folders.ts#exitOnError",
         "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.filterDontCopy",
+        "src/lib/utils-files-folders.ts#basePath",
+        "src/lib/utils-files-folders.ts#patterns",
+        "src/lib/utils-files-folders.ts#relativePath",
         "src/lib/utils-files-folders.ts#baseFolder",
-        "src/lib/utils-files-folders.ts#isAllowed",
+        "src/lib/utils-files-folders.ts#isPattern",
         "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.filterOnlyCopy",
+        "src/lib/utils-files-folders.ts#options",
+        "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.isBinaryFile",
+        "src/lib/utils-files-folders.ts#fd",
+        "src/lib/utils-files-folders.ts#bytesRead",
+        "src/lib/utils-files-folders.ts#sample",
         "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.copyFile",
         "src/lib/utils-files-folders.ts#destDirPath",
         "src/lib/utils-files-folders.ts#newDestinationPath",
@@ -2253,9 +2270,14 @@
         "src/lib/utils-secret-env.ts#UtilsSecretEnv.TAON_ENCRYPTED_END",
         "src/lib/utils-secret-env.ts#VERSION",
         "src/lib/utils-secret-env.ts#PBKDF2_ITERATIONS",
+        "src/lib/utils-secret-env.ts#MAX_PORTABLE_PBKDF2_ITERATIONS",
+        "src/lib/utils-secret-env.ts#CRYPTO_TIMEOUT_MS",
         "src/lib/utils-secret-env.ts#SALT_LENGTH",
         "src/lib/utils-secret-env.ts#IV_LENGTH",
         "src/lib/utils-secret-env.ts#KEY_LENGTH",
+        "src/lib/utils-secret-env.ts#isCloudflareWorker",
+        "src/lib/utils-secret-env.ts#withTimeout",
+        "src/lib/utils-secret-env.ts#timer",
         "src/lib/utils-secret-env.ts#bytesToBase64",
         "src/lib/utils-secret-env.ts#binary",
         "src/lib/utils-secret-env.ts#byte",
@@ -2458,21 +2480,23 @@
         "src/lib/utils-crypto.ts#value"
       ]
     },
-    "src/lib/decode-env.ts": {
-      "id": "src/lib/decode-env.ts",
+    "src/lib/decode-encode-env.ts": {
+      "id": "src/lib/decode-encode-env.ts",
       "imports": [
         "./global-storage",
         "./helpers",
         "./utils-secret-env"
       ],
       "exports": [
-        "decodeEnv"
+        "decodeEnv",
+        "encodeEnv"
       ],
       "symbolIds": [
-        "src/lib/decode-env.ts#decodeEnv",
-        "src/lib/decode-env.ts#masterKey",
-        "src/lib/decode-env.ts#error",
-        "src/lib/decode-env.ts#payload"
+        "src/lib/decode-encode-env.ts#decodeEnv",
+        "src/lib/decode-encode-env.ts#masterKey",
+        "src/lib/decode-encode-env.ts#error",
+        "src/lib/decode-encode-env.ts#payload",
+        "src/lib/decode-encode-env.ts#encodeEnv"
       ]
     },
     "src/lib/lowdb/core/Low.ts": {
@@ -2798,6 +2822,7 @@
         "UtilsCloudflare",
         "UtilsCrypto",
         "decodeEnv",
+        "encodeEnv",
         "Memory",
         "MemorySync",
         "Adapter",
@@ -2983,6 +3008,7 @@
       "id": "src/lib/utils-os.ts",
       "imports": [
         "reflect-metadata",
+        "@capacitor/core",
         "node-notifier/notifiers/notificationcenter",
         "./constants",
         "./core-imports",
@@ -3003,6 +3029,9 @@
       ],
       "symbolIds": [
         "src/lib/utils-os.ts#UtilsOs",
+        "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitor",
+        "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorAndroid",
+        "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorIos",
         "src/lib/utils-os.ts#UtilsOs.isRunningInBrowser",
         "src/lib/utils-os.ts#UtilsOs.isRunningInNode",
         "src/lib/utils-os.ts#UtilsOs.isRunningInWebSQL",
@@ -3778,6 +3807,26 @@
       "exports": [],
       "symbolIds": []
     },
+    "src/lib/utils-files-folders.test.ts": {
+      "id": "src/lib/utils-files-folders.test.ts",
+      "imports": [
+        "./core-imports",
+        "./utils-files-folders"
+      ],
+      "exports": [],
+      "symbolIds": [
+        "src/lib/utils-files-folders.test.ts#basePath",
+        "src/lib/utils-files-folders.test.ts#destPath",
+        "src/lib/utils-files-folders.test.ts#filter",
+        "src/lib/utils-files-folders.test.ts#shouldCopy",
+        "src/lib/utils-files-folders.test.ts#globalFilter",
+        "src/lib/utils-files-folders.test.ts#excludedPaths",
+        "src/lib/utils-files-folders.test.ts#relativePath",
+        "src/lib/utils-files-folders.test.ts#exactFilter",
+        "src/lib/utils-files-folders.test.ts#emptyFilter",
+        "src/lib/utils-files-folders.test.ts#check"
+      ]
+    },
     "src/lib/utils-imports.test.ts": {
       "id": "src/lib/utils-imports.test.ts",
       "imports": [],
@@ -4019,6 +4068,39 @@
       "value": "'v21'",
       "taonCategory": "other"
     },
+    "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM": {
+      "id": "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "name": "CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "kind": "variable",
+      "fileId": "src/lib/build-info._auto-generated_.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/build-info._auto-generated_.ts",
+          "line": 25,
+          "column": 14
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/build-info._auto-generated_.ts"
+      ],
+      "docs": {
+        "description": "Taon angular version number for package",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "21",
+        "symbolIds": []
+      },
+      "value": "21",
+      "taonCategory": "other"
+    },
     "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION": {
       "id": "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION",
       "name": "CURRENT_PACKAGE_VERSION",
@@ -4027,7 +4109,7 @@
       "locations": [
         {
           "fileId": "src/lib/build-info._auto-generated_.ts",
-          "line": 25,
+          "line": 29,
           "column": 14
         }
       ],
@@ -4046,10 +4128,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.203\"",
+        "text": "\"21.0.205\"",
         "symbolIds": []
       },
-      "value": "'21.0.203'",
+      "value": "'21.0.205'",
       "taonCategory": "other"
     },
     "src/lib/utils-http.ts#UtilsHttp": {
@@ -21327,7 +21409,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/jsonc-parser/lib/umd/main\").EditResult",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/jsonc-parser/lib/umd/main\").EditResult",
         "symbolIds": []
       },
       "value": "modify(content, path, value, {\n      formattingOptions: jsoncFormattingOptions,\n    })",
@@ -26822,6 +26904,134 @@
       "signatures": [],
       "taonCategory": "other"
     },
+    "src/lib/utils-network.ts#UtilsNetwork.isPrivateIp": {
+      "id": "src/lib/utils-network.ts#UtilsNetwork.isPrivateIp",
+      "name": "isPrivateIp",
+      "kind": "function",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 37,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "Examples\n\n10.0.0.0/8\tYes\n172.16.0.0/12\tYes\n192.168.0.0/16\tYes\n127.0.0.1\tNo — loopback\n8.8.8.8\tNo — public",
+        "tags": [
+          {
+            "name": "param",
+            "text": "ip"
+          },
+          {
+            "name": "returns",
+            "text": ""
+          }
+        ]
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(ip: string): boolean",
+          "parameters": [
+            {
+              "name": "ip",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": [
+                  {
+                    "name": "param",
+                    "text": "ip"
+                  }
+                ]
+              }
+            }
+          ],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-network.ts#parts": {
+      "id": "src/lib/utils-network.ts#parts",
+      "name": "parts",
+      "kind": "variable",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 42,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string[]",
+        "symbolIds": []
+      },
+      "value": "ip.trim().split('.')",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-network.ts#octets": {
+      "id": "src/lib/utils-network.ts#octets",
+      "name": "octets",
+      "kind": "variable",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 48,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "number[]",
+        "symbolIds": []
+      },
+      "value": "parts.map(Number)",
+      "taonCategory": "other"
+    },
     "src/lib/utils-network.ts#UtilsNetwork.checkPing": {
       "id": "src/lib/utils-network.ts#UtilsNetwork.checkPing",
       "name": "checkPing",
@@ -26830,7 +27040,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 25,
+          "line": 61,
           "column": 3
         }
       ],
@@ -26899,7 +27109,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 31,
+          "line": 67,
           "column": 13
         }
       ],
@@ -26930,7 +27140,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 34,
+          "line": 70,
           "column": 11
         }
       ],
@@ -26961,7 +27171,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 40,
+          "line": 76,
           "column": 15
         }
       ],
@@ -26992,7 +27202,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 44,
+          "line": 80,
           "column": 13
         }
       ],
@@ -27023,7 +27233,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 46,
+          "line": 82,
           "column": 11
         }
       ],
@@ -27054,7 +27264,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 50,
+          "line": 86,
           "column": 13
         }
       ],
@@ -27087,7 +27297,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 51,
+          "line": 87,
           "column": 15
         }
       ],
@@ -27118,7 +27328,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 52,
+          "line": 88,
           "column": 15
         }
       ],
@@ -27149,7 +27359,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 56,
+          "line": 92,
           "column": 13
         }
       ],
@@ -27180,7 +27390,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 69,
+          "line": 105,
           "column": 16
         }
       ],
@@ -27213,7 +27423,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 74,
+          "line": 110,
           "column": 11
         }
       ],
@@ -27246,7 +27456,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 82,
+          "line": 118,
           "column": 16
         }
       ],
@@ -27279,7 +27489,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 88,
+          "line": 124,
           "column": 11
         }
       ],
@@ -27310,7 +27520,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 90,
+          "line": 126,
           "column": 13
         }
       ],
@@ -27341,7 +27551,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 92,
+          "line": 128,
           "column": 13
         }
       ],
@@ -27374,7 +27584,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 111,
+          "line": 147,
           "column": 16
         }
       ],
@@ -27407,7 +27617,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 126,
+          "line": 162,
           "column": 16
         }
       ],
@@ -27440,7 +27650,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 137,
+          "line": 173,
           "column": 11
         }
       ],
@@ -27471,7 +27681,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 140,
+          "line": 176,
           "column": 11
         }
       ],
@@ -27502,7 +27712,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 164,
+          "line": 200,
           "column": 16
         }
       ],
@@ -27535,12 +27745,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 172,
+          "line": 208,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 426,
+          "line": 462,
           "column": 16
         }
       ],
@@ -27570,7 +27780,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 173,
+          "line": 209,
           "column": 11
         }
       ],
@@ -27601,12 +27811,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 183,
+          "line": 219,
           "column": 16
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 187,
+          "line": 223,
           "column": 18
         }
       ],
@@ -27636,7 +27846,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 192,
+          "line": 228,
           "column": 15
         }
       ],
@@ -27667,7 +27877,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 203,
+          "line": 239,
           "column": 16
         }
       ],
@@ -27700,7 +27910,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 210,
+          "line": 246,
           "column": 16
         }
       ],
@@ -27733,7 +27943,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 216,
+          "line": 252,
           "column": 11
         }
       ],
@@ -27764,7 +27974,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 222,
+          "line": 258,
           "column": 9
         }
       ],
@@ -27795,7 +28005,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 235,
+          "line": 271,
           "column": 11
         }
       ],
@@ -27826,7 +28036,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 247,
+          "line": 283,
           "column": 16
         }
       ],
@@ -27864,7 +28074,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 255,
+          "line": 291,
           "column": 16
         }
       ],
@@ -27902,7 +28112,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 263,
+          "line": 299,
           "column": 16
         }
       ],
@@ -27940,7 +28150,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 272,
+          "line": 308,
           "column": 16
         }
       ],
@@ -27978,7 +28188,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 277,
+          "line": 313,
           "column": 16
         }
       ],
@@ -28011,12 +28221,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 279,
+          "line": 315,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 286,
+          "line": 322,
           "column": 9
         }
       ],
@@ -28049,7 +28259,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 284,
+          "line": 320,
           "column": 16
         }
       ],
@@ -28082,7 +28292,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 297,
+          "line": 333,
           "column": 16
         }
       ],
@@ -28120,7 +28330,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 308,
+          "line": 344,
           "column": 3
         }
       ],
@@ -28154,7 +28364,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 318,
+          "line": 354,
           "column": 9
         }
       ],
@@ -28187,12 +28397,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 319,
+          "line": 355,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 333,
+          "line": 369,
           "column": 11
         }
       ],
@@ -28223,7 +28433,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 332,
+          "line": 368,
           "column": 9
         }
       ],
@@ -28256,7 +28466,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 347,
+          "line": 383,
           "column": 9
         }
       ],
@@ -28289,7 +28499,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 348,
+          "line": 384,
           "column": 11
         }
       ],
@@ -28322,7 +28532,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 349,
+          "line": 385,
           "column": 11
         }
       ],
@@ -28353,7 +28563,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 350,
+          "line": 386,
           "column": 11
         }
       ],
@@ -28384,7 +28594,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 354,
+          "line": 390,
           "column": 11
         }
       ],
@@ -28415,7 +28625,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 355,
+          "line": 391,
           "column": 11
         }
       ],
@@ -28446,7 +28656,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 358,
+          "line": 394,
           "column": 11
         }
       ],
@@ -28479,7 +28689,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 361,
+          "line": 397,
           "column": 11
         }
       ],
@@ -28510,7 +28720,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 373,
+          "line": 409,
           "column": 16
         }
       ],
@@ -28543,7 +28753,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 375,
+          "line": 411,
+          "column": 11
+        },
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 500,
           "column": 11
         }
       ],
@@ -28574,12 +28789,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 376,
+          "line": 412,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 406,
+          "line": 442,
           "column": 11
         }
       ],
@@ -28612,7 +28827,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 380,
+          "line": 416,
+          "column": 18
+        },
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 508,
           "column": 18
         }
       ],
@@ -28642,7 +28862,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 402,
+          "line": 438,
           "column": 16
         }
       ],
@@ -28675,7 +28895,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 418,
+          "line": 454,
           "column": 16
         }
       ],
@@ -28708,7 +28928,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 420,
+          "line": 456,
           "column": 11
         }
       ],
@@ -28739,7 +28959,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 428,
+          "line": 464,
           "column": 15
         }
       ],
@@ -28770,7 +28990,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 431,
+          "line": 467,
           "column": 19
         }
       ],
@@ -28801,7 +29021,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 435,
+          "line": 471,
           "column": 25
         }
       ],
@@ -28832,12 +29052,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 441,
+          "line": 477,
           "column": 26
         },
         {
           "fileId": "src/lib/utils-network.ts",
-          "line": 450,
+          "line": 486,
           "column": 16
         }
       ],
@@ -28855,6 +29075,100 @@
       "signatures": [],
       "type": {
         "text": "any",
+        "symbolIds": []
+      },
+      "taonCategory": "other"
+    },
+    "src/lib/utils-network.ts#UtilsNetwork.getLocalIpOrigins": {
+      "id": "src/lib/utils-network.ts#UtilsNetwork.getLocalIpOrigins",
+      "name": "getLocalIpOrigins",
+      "kind": "variable",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 498,
+          "column": 16
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "() => string[]",
+        "symbolIds": [
+          "src/lib/utils-network.ts#getLocalIpOrigins"
+        ]
+      },
+      "value": "(): string[] => {\n    //#region @backendFunc\n    const interfaces = os.networkInterfaces();\n    const origins = new Set<string>();\n\n    for (const addrs of Object.values(interfaces)) {\n      if (!addrs) {\n        continue;\n      }\n\n      for (const addr of addrs) {\n        if (addr.internal || addr.family !== 'IPv4') {\n          continue;\n        }\n\n        if (!UtilsNetwork.isPrivateIp(addr.address)) {\n          continue;\n        }\n\n        origins.add(`http://${addr.address}`);\n        origins.add(`https://${addr.address}`);\n      }\n    }\n\n    return [...origins];\n    //#endregion\n  }",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-network.ts#origins": {
+      "id": "src/lib/utils-network.ts#origins",
+      "name": "origins",
+      "kind": "variable",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 501,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "Set<string>",
+        "symbolIds": []
+      },
+      "value": "new Set<string>()",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-network.ts#addrs": {
+      "id": "src/lib/utils-network.ts#addrs",
+      "name": "addrs",
+      "kind": "variable",
+      "fileId": "src/lib/utils-network.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-network.ts",
+          "line": 503,
+          "column": 16
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "import(\"os\").NetworkInterfaceInfo[]",
         "symbolIds": []
       },
       "taonCategory": "other"
@@ -29885,7 +30199,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Subscription",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Subscription",
         "symbolIds": []
       },
       "value": "options.triggerRevertChangesToEtcHosts.subscribe(() => {\n          if (closing) {\n            return;\n          }\n          revertChanges();\n          sub.unsubscribe();\n        })",
@@ -30875,7 +31189,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 23,
+          "line": 24,
           "column": 1
         }
       ],
@@ -30906,7 +31220,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 25,
+          "line": 26,
           "column": 16
         }
       ],
@@ -30937,7 +31251,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 45,
+          "line": 46,
           "column": 16
         }
       ],
@@ -30970,7 +31284,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 72,
+          "line": 73,
           "column": 11
         }
       ],
@@ -31003,7 +31317,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 78,
+          "line": 79,
           "column": 9
         }
       ],
@@ -31034,12 +31348,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 80,
+          "line": 81,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 221,
+          "line": 222,
           "column": 13
         }
       ],
@@ -31070,7 +31384,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 108,
+          "line": 109,
           "column": 16
         }
       ],
@@ -31103,7 +31417,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 131,
+          "line": 132,
           "column": 11
         }
       ],
@@ -31134,27 +31448,27 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 179,
+          "line": 180,
           "column": 16
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 760,
+          "line": 761,
           "column": 18
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1058,
+          "line": 1127,
           "column": 16
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1119,
+          "line": 1188,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1136,
+          "line": 1205,
           "column": 14
         }
       ],
@@ -31184,7 +31498,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 205,
+          "line": 206,
           "column": 15
         }
       ],
@@ -31215,7 +31529,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 214,
+          "line": 215,
           "column": 11
         }
       ],
@@ -31248,7 +31562,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 243,
+          "line": 244,
           "column": 3
         }
       ],
@@ -31280,7 +31594,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 253,
+          "line": 254,
           "column": 9
         }
       ],
@@ -31313,7 +31627,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 264,
+          "line": 265,
           "column": 11
         }
       ],
@@ -31344,7 +31658,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 265,
+          "line": 266,
           "column": 11
         }
       ],
@@ -31375,7 +31689,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 267,
+          "line": 268,
           "column": 11
         }
       ],
@@ -31408,7 +31722,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 275,
+          "line": 276,
           "column": 13
         }
       ],
@@ -31439,7 +31753,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 294,
+          "line": 295,
           "column": 11
         }
       ],
@@ -31472,7 +31786,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 295,
+          "line": 296,
           "column": 11
         }
       ],
@@ -31502,7 +31816,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 305,
+          "line": 306,
           "column": 11
         }
       ],
@@ -31532,12 +31846,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 312,
+          "line": 313,
           "column": 18
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 669,
+          "line": 670,
           "column": 20
         }
       ],
@@ -31567,7 +31881,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 313,
+          "line": 314,
           "column": 15
         }
       ],
@@ -31598,7 +31912,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 317,
+          "line": 318,
           "column": 15
         }
       ],
@@ -31628,7 +31942,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 324,
+          "line": 325,
           "column": 15
         }
       ],
@@ -31658,7 +31972,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 377,
+          "line": 378,
           "column": 16
         }
       ],
@@ -31691,12 +32005,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 385,
+          "line": 386,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 411,
+          "line": 412,
           "column": 11
         }
       ],
@@ -31727,7 +32041,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 403,
+          "line": 404,
           "column": 16
         }
       ],
@@ -31760,7 +32074,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 427,
+          "line": 428,
           "column": 16
         }
       ],
@@ -31793,7 +32107,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 461,
+          "line": 462,
           "column": 16
         }
       ],
@@ -31826,7 +32140,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 498,
+          "line": 499,
           "column": 11
         }
       ],
@@ -31857,7 +32171,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 502,
+          "line": 503,
           "column": 11
         }
       ],
@@ -31888,7 +32202,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 536,
+          "line": 537,
           "column": 11
         }
       ],
@@ -31919,7 +32233,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 551,
+          "line": 552,
           "column": 11
         }
       ],
@@ -31952,7 +32266,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 552,
+          "line": 553,
           "column": 13
         }
       ],
@@ -31983,7 +32297,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 561,
+          "line": 562,
           "column": 11
         }
       ],
@@ -32016,7 +32330,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 568,
+          "line": 569,
           "column": 11
         }
       ],
@@ -32049,7 +32363,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 575,
+          "line": 576,
           "column": 11
         }
       ],
@@ -32082,7 +32396,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 597,
+          "line": 598,
+          "column": 13
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 918,
           "column": 13
         }
       ],
@@ -32099,10 +32418,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "NonSharedBuffer",
+        "text": "Buffer<ArrayBuffer>",
         "symbolIds": []
       },
-      "value": "fse.readFileSync(from)",
+      "value": "Buffer.alloc(8192)",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#original": {
@@ -32113,7 +32432,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 607,
+          "line": 608,
           "column": 13
         }
       ],
@@ -32144,7 +32463,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 608,
+          "line": 609,
           "column": 13
         }
       ],
@@ -32175,12 +32494,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 618,
+          "line": 619,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 639,
+          "line": 640,
           "column": 13
         }
       ],
@@ -32211,7 +32530,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 629,
+          "line": 630,
           "column": 11
         }
       ],
@@ -32244,7 +32563,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 643,
+          "line": 644,
           "column": 17
         }
       ],
@@ -32275,7 +32594,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 688,
+          "line": 689,
           "column": 11
         }
       ],
@@ -32308,7 +32627,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 695,
+          "line": 696,
           "column": 13
         }
       ],
@@ -32339,7 +32658,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 700,
+          "line": 701,
           "column": 18
         }
       ],
@@ -32369,7 +32688,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 722,
+          "line": 723,
           "column": 11
         }
       ],
@@ -32402,7 +32721,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 737,
+          "line": 738,
           "column": 11
         }
       ],
@@ -32435,7 +32754,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 741,
+          "line": 742,
           "column": 19
         }
       ],
@@ -32466,7 +32785,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 761,
+          "line": 762,
           "column": 17
         }
       ],
@@ -32497,7 +32816,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 813,
+          "line": 814,
           "column": 16
         }
       ],
@@ -32514,28 +32833,100 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(basePathFoldersTosSkip: string[], projectOrBasepath: string) => (src: string, dest: string) => boolean",
+        "text": "(basePathFoldersOrPatternTosSkip: string[], projectOrBasepath: string) => any",
         "symbolIds": [
           "src/lib/utils-files-folders.ts#filterDontCopy"
         ]
       },
-      "value": "(\n    basePathFoldersTosSkip: string[],\n    projectOrBasepath: string,\n  ) => {\n    //#region @backendFunc\n    return (src: string, dest: string): boolean => {\n      // console.log('src', src)\n      src = crossPlatformPath(src);\n      const baseFolder = _.first(\n        crossPlatformPath(src)\n          .replace(crossPlatformPath(projectOrBasepath), '')\n          .replace(/^\\//, '')\n          .split('/'),\n      );\n\n      // console.log('baseFolder', baseFolder)\n      if (!baseFolder || baseFolder.trim() === '') {\n        return true;\n      }\n      const isAllowed = _.isUndefined(\n        basePathFoldersTosSkip.find(f =>\n          baseFolder.startsWith(crossPlatformPath(f)),\n        ),\n      );\n\n      // console.log('isAllowed', isAllowed)\n      return isAllowed;\n    };\n    //#endregion\n  }",
+      "value": "(\n    basePathFoldersOrPatternTosSkip: string[],\n    projectOrBasepath: string,\n  ) => {\n    //#region @backendFunc\n    //#region @esmRemove\n    const basePath = crossPlatformPath(projectOrBasepath);\n\n    const patterns = basePathFoldersOrPatternTosSkip.map(pattern =>\n      crossPlatformPath(pattern).replace(/^\\/+|\\/+$/g, ''),\n    );\n\n    return (src: string, dest: string): boolean => {\n      const relativePath = crossPlatformPath(\n        path.relative(basePath, crossPlatformPath(src)),\n      );\n\n      if (!relativePath || relativePath === '.') {\n        return true;\n      }\n\n      const baseFolder = relativePath.split('/')[0];\n\n      return !patterns.some(pattern => {\n        const isPattern = /[*?[\\]{}()]/.test(pattern);\n\n        // Preserve existing behavior for simple folder names.\n        if (!isPattern && !pattern.includes('/')) {\n          return baseFolder.startsWith(pattern);\n        }\n\n        // Support relative paths and glob patterns.\n        return (\n          minimatch(relativePath, pattern, { dot: true }) ||\n          minimatch(relativePath, `${pattern}/**`, { dot: true })\n        );\n      });\n    };\n    //#endregion\n    return void 0 as any;\n    //#endregion\n  }",
       "taonCategory": "other"
     },
-    "src/lib/utils-files-folders.ts#baseFolder": {
-      "id": "src/lib/utils-files-folders.ts#baseFolder",
-      "name": "baseFolder",
+    "src/lib/utils-files-folders.ts#basePath": {
+      "id": "src/lib/utils-files-folders.ts#basePath",
+      "name": "basePath",
       "kind": "variable",
       "fileId": "src/lib/utils-files-folders.ts",
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 821,
+          "line": 820,
+          "column": 11
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 865,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
+        "symbolIds": []
+      },
+      "value": "crossPlatformPath(projectOrBasepath)",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#patterns": {
+      "id": "src/lib/utils-files-folders.ts#patterns",
+      "name": "patterns",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 822,
+          "column": 11
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 867,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string[]",
+        "symbolIds": []
+      },
+      "value": "basePathFoldersOrPatternOnlyToInclude.map(pattern =>\n      crossPlatformPath(pattern).replace(/^\\/+|\\/+$/g, ''),\n    )",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#relativePath": {
+      "id": "src/lib/utils-files-folders.ts#relativePath",
+      "name": "relativePath",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 827,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 853,
+          "line": 872,
           "column": 13
         }
       ],
@@ -32555,24 +32946,60 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "_.first(\n        crossPlatformPath(src)\n          .replace(crossPlatformPath(projectOrBasepath), '')\n          .replace(/^\\//, '')\n          .split('/'),\n      )",
+      "value": "crossPlatformPath(\n        path.relative(basePath, crossPlatformPath(src)),\n      )",
       "taonCategory": "other"
     },
-    "src/lib/utils-files-folders.ts#isAllowed": {
-      "id": "src/lib/utils-files-folders.ts#isAllowed",
-      "name": "isAllowed",
+    "src/lib/utils-files-folders.ts#baseFolder": {
+      "id": "src/lib/utils-files-folders.ts#baseFolder",
+      "name": "baseFolder",
       "kind": "variable",
       "fileId": "src/lib/utils-files-folders.ts",
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 832,
+          "line": 835,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 863,
+          "line": 880,
           "column": 13
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
+        "symbolIds": []
+      },
+      "value": "relativePath.split('/')[0]",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#isPattern": {
+      "id": "src/lib/utils-files-folders.ts#isPattern",
+      "name": "isPattern",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 838,
+          "column": 15
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 883,
+          "column": 15
         }
       ],
       "exported": false,
@@ -32591,7 +33018,7 @@
         "text": "boolean",
         "symbolIds": []
       },
-      "value": "!_.isUndefined(\n        basePathFoldersOnlyToInclude.find(f =>\n          baseFolder.startsWith(crossPlatformPath(f)),\n        ),\n      )",
+      "value": "/[*?[\\]{}()]/.test(pattern)",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.filterOnlyCopy": {
@@ -32602,7 +33029,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 846,
+          "line": 859,
           "column": 16
         }
       ],
@@ -32619,12 +33046,190 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(basePathFoldersOnlyToInclude: string[], projectOrBasepath: string) => (src: string, dest: string) => boolean",
+        "text": "(basePathFoldersOrPatternOnlyToInclude: string[], projectOrBasepath: string) => any",
         "symbolIds": [
           "src/lib/utils-files-folders.ts#filterOnlyCopy"
         ]
       },
-      "value": "(\n    basePathFoldersOnlyToInclude: string[],\n    projectOrBasepath: string,\n  ) => {\n    //#region @backendFunc\n    return (src: string, dest: string): boolean => {\n      src = crossPlatformPath(src);\n      const baseFolder = _.first(\n        crossPlatformPath(src)\n          .replace(crossPlatformPath(projectOrBasepath), '')\n          .replace(/^\\//, '')\n          .split('/'),\n      );\n\n      if (!baseFolder || baseFolder.trim() === '') {\n        return true;\n      }\n      const isAllowed = !_.isUndefined(\n        basePathFoldersOnlyToInclude.find(f =>\n          baseFolder.startsWith(crossPlatformPath(f)),\n        ),\n      );\n\n      return isAllowed;\n    };\n    //#endregion\n  }",
+      "value": "(\n    basePathFoldersOrPatternOnlyToInclude: string[],\n    projectOrBasepath: string,\n  ) => {\n    //#region @backendFunc\n    //#region @esmRemove\n    const basePath = crossPlatformPath(projectOrBasepath);\n\n    const patterns = basePathFoldersOrPatternOnlyToInclude.map(pattern =>\n      crossPlatformPath(pattern).replace(/^\\/+|\\/+$/g, ''),\n    );\n\n    return (src: string, dest: string): boolean => {\n      const relativePath = crossPlatformPath(\n        path.relative(basePath, crossPlatformPath(src)),\n      );\n\n      if (!relativePath || relativePath === '.') {\n        return true;\n      }\n\n      const baseFolder = relativePath.split('/')[0];\n\n      return patterns.some(pattern => {\n        const isPattern = /[*?[\\]{}()]/.test(pattern);\n\n        // Preserve existing behavior for simple folder names.\n        if (!isPattern && !pattern.includes('/')) {\n          return baseFolder.startsWith(pattern);\n        }\n\n        const options = { dot: true };\n\n        return (\n          // Match the path itself.\n          minimatch(relativePath, pattern, options) ||\n          // Allow descendants of matched directories.\n          minimatch(relativePath, `${pattern}/**`, options) ||\n          // Allow traversal through potential parent directories.\n          minimatch(relativePath, pattern, {\n            ...options,\n            partial: true,\n          })\n        );\n      });\n    };\n    //#endregion\n    return void 0 as any;\n    //#endregion\n  }",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#options": {
+      "id": "src/lib/utils-files-folders.ts#options",
+      "name": "options",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 890,
+          "column": 15
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "{ dot: boolean; }",
+        "symbolIds": [
+          "src/lib/utils-files-folders.ts#options"
+        ]
+      },
+      "value": "{ dot: true }",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.isBinaryFile": {
+      "id": "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.isBinaryFile",
+      "name": "isBinaryFile",
+      "kind": "function",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 912,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(filePath: string): boolean",
+          "parameters": [
+            {
+              "name": "filePath",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            }
+          ],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#fd": {
+      "id": "src/lib/utils-files-folders.ts#fd",
+      "name": "fd",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 915,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "number",
+        "symbolIds": []
+      },
+      "value": "fse.openSync(filePath, 'r')",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#bytesRead": {
+      "id": "src/lib/utils-files-folders.ts#bytesRead",
+      "name": "bytesRead",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 919,
+          "column": 13
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "number",
+        "symbolIds": []
+      },
+      "value": "fse.readSync(fd, buffer, 0, buffer.length, 0)",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.ts#sample": {
+      "id": "src/lib/utils-files-folders.ts#sample",
+      "name": "sample",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.ts",
+          "line": 920,
+          "column": 13
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "Buffer<ArrayBuffer>",
+        "symbolIds": []
+      },
+      "value": "buffer.subarray(0, bytesRead)",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.copyFile": {
@@ -32635,7 +33240,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 876,
+          "line": 944,
           "column": 16
         }
       ],
@@ -32652,12 +33257,12 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(sourcePath: string | string[], destinationPath: string | string[], options?: { transformTextFn?: (input: string) => string; debugMode?: boolean; fast?: boolean; dontCopySameContent?: boolean; }) => boolean",
+        "text": "(sourcePath: string | string[], destinationPath: string | string[], options?: { transformTextFn?: (input: string) => string; debugMode?: boolean; dontCopySameContent?: boolean; }) => boolean",
         "symbolIds": [
           "src/lib/utils-files-folders.ts#copyFile"
         ]
       },
-      "value": "(\n    sourcePath: string | string[],\n    destinationPath: string | string[],\n    options?: {\n      transformTextFn?: (input: string) => string;\n      debugMode?: boolean;\n      fast?: boolean;\n      dontCopySameContent?: boolean;\n    },\n  ): boolean => {\n    //#region @backendFunc\n    sourcePath = crossPlatformPath(sourcePath);\n    destinationPath = crossPlatformPath(destinationPath);\n    if (_.isUndefined(options)) {\n      options = {} as any;\n    }\n    if (_.isUndefined(options.debugMode)) {\n      options.debugMode = false;\n    }\n    if (_.isUndefined(options.debugMode)) {\n      options.fast = true;\n    }\n    if (_.isUndefined(options.dontCopySameContent)) {\n      options.dontCopySameContent = true;\n    }\n    const { debugMode, fast, transformTextFn, dontCopySameContent } = options;\n    if (_.isFunction(transformTextFn) && fast) {\n      Helpers.error(\n        `[taon-helpers][copyFile] You cannot use  transformTextFn in fast mode`,\n      );\n    }\n\n    if (!fse.existsSync(sourcePath)) {\n      Helpers.logWarn(\n        `[taon-helpers][copyFile] No able to find source of ${sourcePath}`,\n      );\n      return false;\n    }\n    if (fse.lstatSync(sourcePath).isDirectory()) {\n      Helpers.warn(\n        `[taon-helpers][copyFile] Trying to copy directory as file: ${sourcePath}`,\n        false,\n      );\n      return false;\n    }\n\n    if (sourcePath === destinationPath) {\n      Helpers.warn(\n        `[taon-helpers][copyFile] Trying to copy same file ${sourcePath}`,\n      );\n      return false;\n    }\n    let destDirPath = path.dirname(destinationPath);\n\n    if (Helpers.isFolder(destinationPath)) {\n      Helpers.removeFolderIfExists(destinationPath);\n    }\n\n    if (\n      !Helpers.isSymlinkFileExitedOrUnexisted(destDirPath) &&\n      !fse.existsSync(destDirPath)\n    ) {\n      Helpers.mkdirp(destDirPath);\n    }\n\n    //#region it is good code\n    if (Helpers.isExistedSymlink(destDirPath)) {\n      destDirPath = fse.realpathSync(destDirPath);\n      const newDestinationPath = crossPlatformPath(\n        path.join(destDirPath, path.basename(destinationPath)),\n      );\n      if (Helpers.isFolder(newDestinationPath)) {\n        Helpers.removeFolderIfExists(newDestinationPath);\n      }\n\n      destinationPath = newDestinationPath;\n    }\n    //#endregion\n\n    if (dontCopySameContent && fse.existsSync(destinationPath)) {\n      const destinationContent = Helpers.readFile(destinationPath);\n      const sourceContent = Helpers.readFile(sourcePath).toString();\n      if (destinationContent === sourceContent) {\n        // @REMEMBER uncomment if any problem\n        // Helpers.log(`Destination has the same content as source: ${path.basename(sourcePath)}`);\n        return false;\n      }\n    }\n\n    debugMode &&\n      Helpers.log(`path.extname(sourcePath) ${path.extname(sourcePath)}`);\n\n    if (fast || !extAllowedToReplace.includes(path.extname(sourcePath))) {\n      fse.copyFileSync(sourcePath, destinationPath);\n    } else {\n      let sourceData = Helpers.readFile(sourcePath).toString();\n      if (_.isFunction(transformTextFn)) {\n        sourceData = transformTextFn(sourceData);\n      }\n\n      debugMode &&\n        Helpers.log(`\n      [taon-helpers][copyFile] Write to: ${destinationPath} file:\n============================================================================================\n${sourceData}\n============================================================================================\n        `);\n\n      Helpers.writeFile(destinationPath, sourceData);\n    }\n\n    return true;\n    //#endregion\n  }",
+      "value": "(\n    sourcePath: string | string[],\n    destinationPath: string | string[],\n    options?: {\n      transformTextFn?: (input: string) => string;\n      debugMode?: boolean;\n      dontCopySameContent?: boolean;\n    },\n  ): boolean => {\n    //#region @backendFunc\n    sourcePath = crossPlatformPath(sourcePath);\n    destinationPath = crossPlatformPath(destinationPath);\n    options = options || {};\n    if (_.isUndefined(options.debugMode)) {\n      options.debugMode = false;\n    }\n    if (_.isUndefined(options.dontCopySameContent)) {\n      options.dontCopySameContent = true;\n    }\n    let { debugMode, transformTextFn, dontCopySameContent } = options;\n\n    if (!fse.existsSync(sourcePath)) {\n      Helpers.warn(\n        `[taon-helpers][copyFile] No able to find source of ${sourcePath}`,\n      );\n      return false;\n    }\n    if (fse.lstatSync(sourcePath).isDirectory()) {\n      Helpers.warn(\n        `[taon-helpers][copyFile] Trying to copy directory as file: ${sourcePath}`,\n        false,\n      );\n      return false;\n    }\n\n    if (sourcePath === destinationPath) {\n      Helpers.warn(\n        `[taon-helpers][copyFile] Trying to copy same file ${sourcePath}`,\n      );\n      return false;\n    }\n    let destDirPath = path.dirname(destinationPath);\n\n    if (Helpers.isFolder(destinationPath)) {\n      Helpers.removeFolderIfExists(destinationPath);\n    }\n\n    if (\n      !Helpers.isSymlinkFileExitedOrUnexisted(destDirPath) &&\n      !fse.existsSync(destDirPath)\n    ) {\n      Helpers.mkdirp(destDirPath);\n    }\n\n    //#region it is good code\n    if (Helpers.isExistedSymlink(destDirPath)) {\n      destDirPath = fse.realpathSync(destDirPath);\n      const newDestinationPath = crossPlatformPath(\n        path.join(destDirPath, path.basename(destinationPath)),\n      );\n      if (Helpers.isFolder(newDestinationPath)) {\n        Helpers.removeFolderIfExists(newDestinationPath);\n      }\n\n      destinationPath = newDestinationPath;\n    }\n    //#endregion\n\n    if (\n      !transformTextFn &&\n      dontCopySameContent &&\n      fse.existsSync(destinationPath)\n    ) {\n      const destinationContent =\n        UtilsFilesFoldersSync.readFile(destinationPath);\n      const sourceContent = UtilsFilesFoldersSync.readFile(sourcePath);\n      if (\n        typeof destinationContent === typeof sourceContent &&\n        destinationContent === sourceContent\n      ) {\n        // @REMEMBER uncomment if any problem\n        Helpers.log(\n          `Destination has the same content as source: ${path.basename(sourcePath)}`,\n        );\n        return false;\n      }\n    }\n\n    debugMode &&\n      Helpers.log(`path.extname(sourcePath) ${path.extname(sourcePath)}`);\n\n    if (isBinaryFile(sourcePath)) {\n      Helpers.log(`fast copy ${path.basename(sourcePath)}`);\n      fse.copyFileSync(sourcePath, destinationPath);\n    } else {\n      Helpers.log(`slow ${path.basename(sourcePath)}`);\n      let sourceData = UtilsFilesFoldersSync.readFile(sourcePath).toString();\n      if (_.isFunction(transformTextFn)) {\n        sourceData = transformTextFn(sourceData);\n      }\n\n      debugMode &&\n        Helpers.log(`\n      [taon-helpers][copyFile] Write to: ${destinationPath} file:\n============================================================================================\n${sourceData}\n============================================================================================\n        `);\n\n      UtilsFilesFoldersSync.writeFile(destinationPath, sourceData);\n    }\n\n    return true;\n    //#endregion\n  }",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#destDirPath": {
@@ -32668,7 +33273,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 928,
+          "line": 985,
           "column": 9
         }
       ],
@@ -32699,7 +33304,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 944,
+          "line": 1001,
           "column": 13
         }
       ],
@@ -32730,7 +33335,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 956,
+          "line": 1017,
           "column": 13
         }
       ],
@@ -32750,7 +33355,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "Helpers.readFile(destinationPath)",
+      "value": "UtilsFilesFoldersSync.readFile(destinationPath)",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#sourceContent": {
@@ -32761,7 +33366,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 957,
+          "line": 1019,
           "column": 13
         }
       ],
@@ -32781,7 +33386,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "Helpers.readFile(sourcePath).toString()",
+      "value": "UtilsFilesFoldersSync.readFile(sourcePath)",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#sourceData": {
@@ -32792,7 +33397,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 971,
+          "line": 1040,
           "column": 11
         }
       ],
@@ -32812,7 +33417,7 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "Helpers.readFile(sourcePath).toString()",
+      "value": "UtilsFilesFoldersSync.readFile(sourcePath).toString()",
       "taonCategory": "other"
     },
     "src/lib/utils-files-folders.ts#UtilsFilesFoldersSync.move": {
@@ -32823,7 +33428,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1000,
+          "line": 1069,
           "column": 16
         }
       ],
@@ -32861,7 +33466,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1092,
+          "line": 1161,
           "column": 1
         }
       ],
@@ -32901,7 +33506,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1097,
+          "line": 1166,
           "column": 16
         }
       ],
@@ -32932,7 +33537,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1102,
+          "line": 1171,
           "column": 3
         }
       ],
@@ -32961,7 +33566,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1112,
+          "line": 1181,
           "column": 9
         }
       ],
@@ -32994,7 +33599,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1129,
+          "line": 1198,
           "column": 9
         }
       ],
@@ -33027,7 +33632,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1143,
+          "line": 1212,
           "column": 3
         }
       ],
@@ -33095,7 +33700,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1215,
+          "line": 1284,
           "column": 9
         }
       ],
@@ -33133,7 +33738,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1227,
+          "line": 1296,
           "column": 3
         }
       ],
@@ -33165,7 +33770,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1237,
+          "line": 1306,
           "column": 9
         }
       ],
@@ -33203,7 +33808,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1250,
+          "line": 1319,
           "column": 9
         }
       ],
@@ -33241,7 +33846,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-files-folders.ts",
-          "line": 1261,
+          "line": 1330,
           "column": 9
         }
       ],
@@ -33759,7 +34364,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(() => void) & import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
+        "text": "(() => void) & import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
         "symbolIds": [
           "src/lib/utils-process-logger.ts#(Anonymous function)"
         ]
@@ -36406,7 +37011,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "(() => Promise<void>) & import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
+        "text": "(() => Promise<void>) & import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@types/lodash/index\").Cancelable",
         "symbolIds": [
           "src/lib/start-async.ts#(Anonymous function)"
         ]
@@ -42697,7 +43302,7 @@
             {
               "name": "contentType",
               "type": {
-                "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+                "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
                 "symbolIds": [
                   "src/lib/utils-http.ts#UtilsHttp.ContentType"
                 ]
@@ -42953,7 +43558,7 @@
             {
               "name": "contentTypeOverride",
               "type": {
-                "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+                "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
                 "symbolIds": [
                   "src/lib/utils-http.ts#UtilsHttp.ContentType"
                 ]
@@ -43000,7 +43605,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+        "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
         "symbolIds": [
           "src/lib/utils-http.ts#UtilsHttp.ContentType"
         ]
@@ -43909,7 +44514,7 @@
             {
               "name": "contentTypeOverride",
               "type": {
-                "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+                "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
                 "symbolIds": [
                   "src/lib/utils-http.ts#UtilsHttp.ContentType"
                 ]
@@ -44287,7 +44892,7 @@
             {
               "name": "type",
               "type": {
-                "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+                "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
                 "symbolIds": [
                   "src/lib/utils-http.ts#UtilsHttp.ContentType"
                 ]
@@ -44409,7 +45014,7 @@
             {
               "name": "type",
               "type": {
-                "text": "import(\"/home/dfilipiak/projects/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
+                "text": "import(\"/Users/dfilipiak/npm/taon-dev/tnp-core/src/lib/utils-http\").UtilsHttp.ContentType",
                 "symbolIds": [
                   "src/lib/utils-http.ts#UtilsHttp.ContentType"
                 ]
@@ -49425,6 +50030,68 @@
       "value": "60_000",
       "taonCategory": "other"
     },
+    "src/lib/utils-secret-env.ts#MAX_PORTABLE_PBKDF2_ITERATIONS": {
+      "id": "src/lib/utils-secret-env.ts#MAX_PORTABLE_PBKDF2_ITERATIONS",
+      "name": "MAX_PORTABLE_PBKDF2_ITERATIONS",
+      "kind": "variable",
+      "fileId": "src/lib/utils-secret-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-secret-env.ts",
+          "line": 13,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "100000",
+        "symbolIds": []
+      },
+      "value": "100_000",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-secret-env.ts#CRYPTO_TIMEOUT_MS": {
+      "id": "src/lib/utils-secret-env.ts#CRYPTO_TIMEOUT_MS",
+      "name": "CRYPTO_TIMEOUT_MS",
+      "kind": "variable",
+      "fileId": "src/lib/utils-secret-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-secret-env.ts",
+          "line": 14,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "5000",
+        "symbolIds": []
+      },
+      "value": "5_000",
+      "taonCategory": "other"
+    },
     "src/lib/utils-secret-env.ts#SALT_LENGTH": {
       "id": "src/lib/utils-secret-env.ts#SALT_LENGTH",
       "name": "SALT_LENGTH",
@@ -49433,7 +50100,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 13,
+          "line": 16,
           "column": 9
         }
       ],
@@ -49464,7 +50131,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 14,
+          "line": 17,
           "column": 9
         }
       ],
@@ -49495,7 +50162,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 15,
+          "line": 18,
           "column": 9
         }
       ],
@@ -49518,6 +50185,159 @@
       "value": "256",
       "taonCategory": "other"
     },
+    "src/lib/utils-secret-env.ts#isCloudflareWorker": {
+      "id": "src/lib/utils-secret-env.ts#isCloudflareWorker",
+      "name": "isCloudflareWorker",
+      "kind": "function",
+      "fileId": "src/lib/utils-secret-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-secret-env.ts",
+          "line": 22,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(): boolean",
+          "parameters": [],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-secret-env.ts#withTimeout": {
+      "id": "src/lib/utils-secret-env.ts#withTimeout",
+      "name": "withTimeout",
+      "kind": "function",
+      "fileId": "src/lib/utils-secret-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-secret-env.ts",
+          "line": 26,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "async"
+      ],
+      "typeParameters": [
+        "T"
+      ],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "<T>(promise: Promise<T>, message: string, timeoutMs?: number): Promise<T>",
+          "parameters": [
+            {
+              "name": "promise",
+              "type": {
+                "text": "Promise<T>",
+                "symbolIds": [
+                  "src/lib/utils-secret-env.ts#T"
+                ]
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            },
+            {
+              "name": "message",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            },
+            {
+              "name": "timeoutMs",
+              "type": {
+                "text": "number",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "defaultValue": "CRYPTO_TIMEOUT_MS",
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            }
+          ],
+          "returnType": {
+            "text": "Promise<T>",
+            "symbolIds": [
+              "src/lib/utils-secret-env.ts#T"
+            ]
+          },
+          "typeParameters": [
+            "T"
+          ]
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-secret-env.ts#timer": {
+      "id": "src/lib/utils-secret-env.ts#timer",
+      "name": "timer",
+      "kind": "variable",
+      "fileId": "src/lib/utils-secret-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-secret-env.ts",
+          "line": 31,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "NodeJS.Timeout",
+        "symbolIds": []
+      },
+      "taonCategory": "other"
+    },
     "src/lib/utils-secret-env.ts#bytesToBase64": {
       "id": "src/lib/utils-secret-env.ts#bytesToBase64",
       "name": "bytesToBase64",
@@ -49526,7 +50346,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 19,
+          "line": 47,
           "column": 3
         }
       ],
@@ -49576,12 +50396,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 20,
+          "line": 48,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 30,
+          "line": 58,
           "column": 11
         }
       ],
@@ -49612,12 +50432,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 22,
+          "line": 50,
           "column": 16
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 506,
+          "line": 548,
           "column": 18
         }
       ],
@@ -49647,7 +50467,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 29,
+          "line": 57,
           "column": 3
         }
       ],
@@ -49697,22 +50517,22 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 31,
+          "line": 59,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 258,
+          "line": 300,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 322,
+          "line": 364,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 495,
+          "line": 537,
           "column": 9
         }
       ],
@@ -49743,22 +50563,22 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 33,
+          "line": 61,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 260,
+          "line": 302,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 324,
+          "line": 366,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 411,
+          "line": 453,
           "column": 14
         }
       ],
@@ -49789,7 +50609,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 40,
+          "line": 68,
           "column": 3
         }
       ],
@@ -49854,17 +50674,17 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 44,
+          "line": 72,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 88,
+          "line": 119,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 145,
+          "line": 184,
           "column": 11
         }
       ],
@@ -49895,12 +50715,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 46,
+          "line": 74,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 147,
+          "line": 186,
           "column": 11
         }
       ],
@@ -49931,7 +50751,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 84,
+          "line": 115,
           "column": 3
         }
       ],
@@ -49997,12 +50817,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 90,
+          "line": 121,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 141,
+          "line": 180,
           "column": 11
         }
       ],
@@ -50033,12 +50853,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 92,
+          "line": 123,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 142,
+          "line": 181,
           "column": 11
         }
       ],
@@ -50069,12 +50889,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 94,
+          "line": 125,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 155,
+          "line": 194,
           "column": 11
         }
       ],
@@ -50094,7 +50914,7 @@
         "text": "CryptoKey",
         "symbolIds": []
       },
-      "value": "await crypto.subtle.deriveKey(\n      {\n        name: 'PBKDF2',\n        // @ts-ignore\n        salt,\n        iterations,\n        hash: 'SHA-256',\n      },\n      passwordKey,\n      {\n        name: 'AES-GCM',\n        length: KEY_LENGTH,\n      },\n      false,\n      ['decrypt'],\n    )",
+      "value": "await withTimeout(\n      crypto.subtle.deriveKey(\n        {\n          name: 'PBKDF2',\n          // @ts-ignore\n          salt,\n          iterations,\n          hash: 'SHA-256',\n        },\n        passwordKey,\n        {\n          name: 'AES-GCM',\n          length: KEY_LENGTH,\n        },\n        false,\n        ['decrypt'],\n      ),\n      `[Taon] PBKDF2 key derivation timed out (${iterations} iterations).`,\n    )",
       "taonCategory": "other"
     },
     "src/lib/utils-secret-env.ts#encrypted": {
@@ -50105,7 +50925,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 96,
+          "line": 127,
           "column": 11
         }
       ],
@@ -50136,7 +50956,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 118,
+          "line": 149,
           "column": 3
         }
       ],
@@ -50202,7 +51022,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 122,
+          "line": 153,
           "column": 11
         }
       ],
@@ -50233,7 +51053,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 135,
+          "line": 166,
           "column": 11
         }
       ],
@@ -50264,7 +51084,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 143,
+          "line": 182,
           "column": 11
         }
       ],
@@ -50295,7 +51115,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 173,
+          "line": 215,
           "column": 13
         }
       ],
@@ -50326,7 +51146,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 210,
+          "line": 252,
           "column": 3
         }
       ],
@@ -50378,7 +51198,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 213,
+          "line": 255,
           "column": 11
         }
       ],
@@ -50409,7 +51229,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 219,
+          "line": 261,
           "column": 9
         }
       ],
@@ -50440,7 +51260,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 255,
+          "line": 297,
           "column": 3
         }
       ],
@@ -50490,12 +51310,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 256,
+          "line": 298,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 408,
+          "line": 450,
           "column": 9
         }
       ],
@@ -50525,17 +51345,17 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 261,
+          "line": 303,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 325,
+          "line": 367,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 412,
+          "line": 454,
           "column": 13
         }
       ],
@@ -50566,17 +51386,17 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 274,
+          "line": 316,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 336,
+          "line": 378,
           "column": 15
         },
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 409,
+          "line": 451,
           "column": 9
         }
       ],
@@ -50607,7 +51427,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 319,
+          "line": 361,
           "column": 3
         }
       ],
@@ -50657,7 +51477,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 320,
+          "line": 362,
           "column": 11
         }
       ],
@@ -50688,7 +51508,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 375,
+          "line": 417,
           "column": 15
         }
       ],
@@ -50719,7 +51539,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 381,
+          "line": 423,
           "column": 15
         }
       ],
@@ -50750,7 +51570,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 383,
+          "line": 425,
           "column": 15
         }
       ],
@@ -50781,7 +51601,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 407,
+          "line": 449,
           "column": 3
         }
       ],
@@ -50844,7 +51664,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 449,
+          "line": 491,
           "column": 3
         }
       ],
@@ -50894,7 +51714,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 488,
+          "line": 530,
           "column": 3
         }
       ],
@@ -50947,7 +51767,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 489,
+          "line": 531,
           "column": 11
         }
       ],
@@ -50978,7 +51798,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 499,
+          "line": 541,
           "column": 11
         }
       ],
@@ -51009,7 +51829,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-secret-env.ts",
-          "line": 502,
+          "line": 544,
           "column": 13
         }
       ],
@@ -52884,7 +53704,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@cloudflare/workers-types/index\").R2Object",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@cloudflare/workers-types/index\").R2Object",
         "symbolIds": []
       },
       "taonCategory": "other"
@@ -52914,7 +53734,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/@cloudflare/workers-types/index\").R2ObjectBody",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/@cloudflare/workers-types/index\").R2ObjectBody",
         "symbolIds": []
       },
       "value": "await storage.get(object.key)",
@@ -54823,21 +55643,21 @@
       "value": "char === 'x' ? random : (random & 0x3) | 0x8",
       "taonCategory": "other"
     },
-    "src/lib/decode-env.ts#decodeEnv": {
-      "id": "src/lib/decode-env.ts#decodeEnv",
+    "src/lib/decode-encode-env.ts#decodeEnv": {
+      "id": "src/lib/decode-encode-env.ts#decodeEnv",
       "name": "decodeEnv",
       "kind": "function",
-      "fileId": "src/lib/decode-env.ts",
+      "fileId": "src/lib/decode-encode-env.ts",
       "locations": [
         {
-          "fileId": "src/lib/decode-env.ts",
+          "fileId": "src/lib/decode-encode-env.ts",
           "line": 5,
           "column": 1
         }
       ],
       "exported": true,
       "exportPaths": [
-        "src/lib/decode-env.ts",
+        "src/lib/decode-encode-env.ts",
         "src/lib/index.ts"
       ],
       "docs": {
@@ -54854,7 +55674,7 @@
       "members": [],
       "signatures": [
         {
-          "text": "(encryptedValue: string | any): Promise<string>",
+          "text": "(encryptedValue: string | any, masterPasswordParam?: string): Promise<string>",
           "parameters": [
             {
               "name": "encryptedValue",
@@ -54864,6 +55684,20 @@
               },
               "optional": false,
               "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            },
+            {
+              "name": "masterPasswordParam",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "defaultValue": "''",
               "docs": {
                 "description": "",
                 "tags": []
@@ -54879,15 +55713,15 @@
       ],
       "taonCategory": "other"
     },
-    "src/lib/decode-env.ts#masterKey": {
-      "id": "src/lib/decode-env.ts#masterKey",
+    "src/lib/decode-encode-env.ts#masterKey": {
+      "id": "src/lib/decode-encode-env.ts#masterKey",
       "name": "masterKey",
       "kind": "variable",
-      "fileId": "src/lib/decode-env.ts",
+      "fileId": "src/lib/decode-encode-env.ts",
       "locations": [
         {
-          "fileId": "src/lib/decode-env.ts",
-          "line": 13,
+          "fileId": "src/lib/decode-encode-env.ts",
+          "line": 16,
           "column": 9
         }
       ],
@@ -54907,18 +55741,18 @@
         "text": "string",
         "symbolIds": []
       },
-      "value": "''",
+      "value": "masterPasswordParam || ''",
       "taonCategory": "other"
     },
-    "src/lib/decode-env.ts#error": {
-      "id": "src/lib/decode-env.ts#error",
+    "src/lib/decode-encode-env.ts#error": {
+      "id": "src/lib/decode-encode-env.ts#error",
       "name": "error",
       "kind": "variable",
-      "fileId": "src/lib/decode-env.ts",
+      "fileId": "src/lib/decode-encode-env.ts",
       "locations": [
         {
-          "fileId": "src/lib/decode-env.ts",
-          "line": 19,
+          "fileId": "src/lib/decode-encode-env.ts",
+          "line": 23,
           "column": 14
         }
       ],
@@ -54940,15 +55774,15 @@
       },
       "taonCategory": "other"
     },
-    "src/lib/decode-env.ts#payload": {
-      "id": "src/lib/decode-env.ts#payload",
+    "src/lib/decode-encode-env.ts#payload": {
+      "id": "src/lib/decode-encode-env.ts#payload",
       "name": "payload",
       "kind": "variable",
-      "fileId": "src/lib/decode-env.ts",
+      "fileId": "src/lib/decode-encode-env.ts",
       "locations": [
         {
-          "fileId": "src/lib/decode-env.ts",
-          "line": 28,
+          "fileId": "src/lib/decode-encode-env.ts",
+          "line": 32,
           "column": 11
         }
       ],
@@ -54969,6 +55803,75 @@
         "symbolIds": []
       },
       "value": "encryptedValue.slice(\n      UtilsSecretEnv.TAON_ENCRYPTED_START.length,\n      -UtilsSecretEnv.TAON_ENCRYPTED_END.length,\n    )",
+      "taonCategory": "other"
+    },
+    "src/lib/decode-encode-env.ts#encodeEnv": {
+      "id": "src/lib/decode-encode-env.ts#encodeEnv",
+      "name": "encodeEnv",
+      "kind": "function",
+      "fileId": "src/lib/decode-encode-env.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/decode-encode-env.ts",
+          "line": 42,
+          "column": 1
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/decode-encode-env.ts",
+        "src/lib/index.ts"
+      ],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export",
+        "async"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(value: string, password: string): Promise<string>",
+          "parameters": [
+            {
+              "name": "value",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            },
+            {
+              "name": "password",
+              "type": {
+                "text": "string",
+                "symbolIds": []
+              },
+              "optional": false,
+              "rest": false,
+              "docs": {
+                "description": "",
+                "tags": []
+              }
+            }
+          ],
+          "returnType": {
+            "text": "Promise<string>",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
       "taonCategory": "other"
     },
     "src/lib/lowdb/core/Low.ts#Adapter": {
@@ -57835,7 +58738,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "{ default: typeof import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\"); simpleFilter(pattern: string, array: string[]): string[]; test(pattern: string, inputString: string): boolean; match(pattern: string, inputString: string, opts?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").MatchOptions): import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").MatchResult; filter<T>(pattern: string, arr: T[], opts?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterOptions<T>): import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterResult<T>[]; }",
+        "text": "{ default: typeof import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\"); simpleFilter(pattern: string, array: string[]): string[]; test(pattern: string, inputString: string): boolean; match(pattern: string, inputString: string, opts?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").MatchOptions): import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").MatchResult; filter<T>(pattern: string, arr: T[], opts?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterOptions<T>): import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterResult<T>[]; }",
         "symbolIds": []
       },
       "value": "await import('fuzzy')",
@@ -57996,7 +58899,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterResult<unknown>[]",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/fuzzy/lib/fuzzy\").FilterResult<unknown>[]",
         "symbolIds": []
       },
       "value": "fuzzy.filter(\n                  input,\n                  choices.map(f => f.name),\n                )",
@@ -58890,7 +59793,7 @@
           "src/lib/utils-terminal.ts#confirm"
         ]
       },
-      "value": "async (options?: {\n    /**\n     * default: Are you sure?\n     */\n    message?: string;\n    callbackTrue?: () => any;\n    callbackFalse?: () => any;\n    /**\n     * default: true\n     */\n    defaultValue?: boolean;\n    engine?: 'inquirer-toggle' | 'prompts' | 'enquirer' | '@inquirer/prompts';\n  }) => {\n    //#region @backendFunc\n    options = options || ({} as any);\n    options.defaultValue = _.isBoolean(options.defaultValue)\n      ? options.defaultValue\n      : true;\n\n    options.message = options.message || 'Are you sure?';\n    options.engine = options.engine || 'inquirer-toggle';\n    const {\n      defaultValue,\n      message,\n      // mustAnswerQuestion,\n      callbackFalse,\n      callbackTrue,\n    } = options;\n\n    let response = {\n      value: defaultValue,\n    };\n    if (global.taonNonInteractive) {\n      Helpers.info(`${message} - AUTORESPONSE: ${defaultValue ? 'YES' : 'NO'}`);\n    } else {\n      if (options.engine === 'inquirer-toggle') {\n        if (await canUseInteractiveToggle()) {\n          if (UtilsOs.isRunningInCloudflareWorker()) {\n            throw new Error(\n              `[tnp-core][confirm][inquirer-toggle] No supported in esm`,\n            );\n          }\n          //#region @esmRemove\n          try {\n            const inquirerToggle = (await import('inquirer-toggle')).default;\n            const answer = await inquirerToggle({\n              message,\n              default: defaultValue,\n              theme: {\n                style: {\n                  highlight: chalk.bold.cyan.underline,\n                },\n              },\n            });\n            response = {\n              value: answer,\n            };\n          } catch (error: any) {\n            console.warn(\n              'Interactive toggle unavailable; using a standard yes/no prompt.',\n            );\n\n            const answer = await basicYesNo(message, defaultValue);\n\n            response = {\n              value: answer,\n            };\n          }\n          //#endregion\n        } else {\n          console.warn(\n            'Interactive toggle not allwoed - using a standard yes/no prompt.',\n          );\n\n          const answer = await basicYesNo(message, defaultValue);\n\n          response = {\n            value: answer,\n          };\n        }\n      } else if (options.engine === '@inquirer/prompts') {\n        if (UtilsOs.isRunningInCloudflareWorker()) {\n          throw new Error(\n            `[tnp-core][confirm][@inquirer/prompts] No supported in esm`,\n          );\n        }\n        //#region @esmRemove\n        // @ts-ignore\n        const { confirm } = await import('@inquirer/prompts');\n        const answer = await confirm({\n          message,\n          default: defaultValue,\n        });\n        response = {\n          value: answer,\n        };\n        //#endregion\n      } else if (options.engine === 'prompts') {\n        const prompts = require('prompts');\n        response = await prompts({\n          type: 'toggle',\n          name: 'value',\n          message,\n          initial: defaultValue,\n          active: 'yes',\n          inactive: 'no',\n        });\n      } else if (options.engine === 'enquirer') {\n        const { Select } = require('enquirer');\n        const choices = defaultValue ? ['yes', 'no'] : ['no', 'yes'];\n        const prompt = new Select({\n          name: 'question',\n          message,\n          choices,\n        });\n        response = {\n          value: (await prompt.run()) === 'yes',\n        };\n      }\n    }\n    if (response.value) {\n      if (callbackTrue) {\n        await Helpers.runSyncOrAsync({ functionFn: callbackTrue });\n      }\n    } else {\n      if (callbackFalse) {\n        await Helpers.runSyncOrAsync({ functionFn: callbackFalse });\n      }\n    }\n    return response.value;\n    //#endregion\n  }",
+      "value": "async (options?: {\n    /**\n     * default: Are you sure?\n     */\n    message?: string;\n    callbackTrue?: () => any;\n    callbackFalse?: () => any;\n    /**\n     * default: true\n     */\n    defaultValue?: boolean;\n    engine?: 'inquirer-toggle' | 'prompts' | 'enquirer' | '@inquirer/prompts';\n  }): Promise<boolean> => {\n    //#region @backendFunc\n    options = options || ({} as any);\n    options.defaultValue = _.isBoolean(options.defaultValue)\n      ? options.defaultValue\n      : true;\n\n    options.message = options.message || 'Are you sure?';\n    options.engine = options.engine || 'inquirer-toggle';\n    const {\n      defaultValue,\n      message,\n      // mustAnswerQuestion,\n      callbackFalse,\n      callbackTrue,\n    } = options;\n\n    let response = {\n      value: defaultValue,\n    };\n    if (global.taonNonInteractive) {\n      Helpers.info(`${message} - AUTORESPONSE: ${defaultValue ? 'YES' : 'NO'}`);\n    } else {\n      if (options.engine === 'inquirer-toggle') {\n        if (await canUseInteractiveToggle()) {\n          if (UtilsOs.isRunningInCloudflareWorker()) {\n            throw new Error(\n              `[tnp-core][confirm][inquirer-toggle] No supported in esm`,\n            );\n          }\n          //#region @esmRemove\n          try {\n            const inquirerToggle = (await import('inquirer-toggle')).default;\n            const answer = await inquirerToggle({\n              message,\n              default: defaultValue,\n              theme: {\n                style: {\n                  highlight: chalk.bold.cyan.underline,\n                },\n              },\n            });\n            response = {\n              value: answer,\n            };\n          } catch (error: any) {\n            console.warn(\n              'Interactive toggle unavailable; using a standard yes/no prompt.',\n            );\n\n            const answer = await basicYesNo(message, defaultValue);\n\n            response = {\n              value: answer,\n            };\n          }\n          //#endregion\n        } else {\n          console.warn(\n            'Interactive toggle not allwoed - using a standard yes/no prompt.',\n          );\n\n          const answer = await basicYesNo(message, defaultValue);\n\n          response = {\n            value: answer,\n          };\n        }\n      } else if (options.engine === '@inquirer/prompts') {\n        if (UtilsOs.isRunningInCloudflareWorker()) {\n          throw new Error(\n            `[tnp-core][confirm][@inquirer/prompts] No supported in esm`,\n          );\n        }\n        //#region @esmRemove\n        // @ts-ignore\n        const { confirm } = await import('@inquirer/prompts');\n        const answer = await confirm({\n          message,\n          default: defaultValue,\n        });\n        response = {\n          value: answer,\n        };\n        //#endregion\n      } else if (options.engine === 'prompts') {\n        const prompts = require('prompts');\n        response = await prompts({\n          type: 'toggle',\n          name: 'value',\n          message,\n          initial: defaultValue,\n          active: 'yes',\n          inactive: 'no',\n        });\n      } else if (options.engine === 'enquirer') {\n        const { Select } = require('enquirer');\n        const choices = defaultValue ? ['yes', 'no'] : ['no', 'yes'];\n        const prompt = new Select({\n          name: 'question',\n          message,\n          choices,\n        });\n        response = {\n          value: (await prompt.run()) === 'yes',\n        };\n      }\n    }\n    if (response.value) {\n      if (callbackTrue) {\n        await Helpers.runSyncOrAsync({ functionFn: callbackTrue });\n      }\n    } else {\n      if (callbackFalse) {\n        await Helpers.runSyncOrAsync({ functionFn: callbackFalse });\n      }\n    }\n    return response.value;\n    //#endregion\n  }",
       "taonCategory": "other"
     },
     "src/lib/utils-terminal.ts#inquirerToggle": {
@@ -58918,7 +59821,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/type/dist/cjs/types/inquirer\").Prompt<boolean, { message: string; default?: boolean; theme?: { active?: string; inactive?: string; prefix?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"prefix\"]; style?: { message?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"message\"]; answer?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"answer\"]; highlight?: import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"highlight\"]; }; }; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/type/dist/cjs/types/inquirer\").Prompt<boolean, { message: string; default?: boolean; theme?: { active?: string; inactive?: string; prefix?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"prefix\"]; style?: { message?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"message\"]; answer?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"answer\"]; highlight?: import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/inquirer-toggle/node_modules/@inquirer/core/dist/cjs/types/index\").Theme[\"style\"][\"highlight\"]; }; }; }>",
         "symbolIds": []
       },
       "value": "(await import('inquirer-toggle')).default",
@@ -60333,7 +61236,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 24,
+          "line": 25,
           "column": 1
         }
       ],
@@ -60356,6 +61259,120 @@
       "signatures": [],
       "taonCategory": "other"
     },
+    "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitor": {
+      "id": "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitor",
+      "name": "isRunningInCapacitor",
+      "kind": "function",
+      "fileId": "src/lib/utils-os.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-os.ts",
+          "line": 26,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(): boolean",
+          "parameters": [],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorAndroid": {
+      "id": "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorAndroid",
+      "name": "isRunningInCapacitorAndroid",
+      "kind": "function",
+      "fileId": "src/lib/utils-os.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-os.ts",
+          "line": 36,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(): boolean",
+          "parameters": [],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
+    "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorIos": {
+      "id": "src/lib/utils-os.ts#UtilsOs.isRunningInCapacitorIos",
+      "name": "isRunningInCapacitorIos",
+      "kind": "function",
+      "fileId": "src/lib/utils-os.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-os.ts",
+          "line": 46,
+          "column": 3
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [
+        "export"
+      ],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [
+        {
+          "text": "(): boolean",
+          "parameters": [],
+          "returnType": {
+            "text": "boolean",
+            "symbolIds": []
+          },
+          "typeParameters": []
+        }
+      ],
+      "taonCategory": "other"
+    },
     "src/lib/utils-os.ts#UtilsOs.isRunningInBrowser": {
       "id": "src/lib/utils-os.ts#UtilsOs.isRunningInBrowser",
       "name": "isRunningInBrowser",
@@ -60364,7 +61381,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 31,
+          "line": 62,
           "column": 16
         }
       ],
@@ -60397,7 +61414,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 44,
+          "line": 75,
           "column": 16
         }
       ],
@@ -60430,7 +61447,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 58,
+          "line": 89,
           "column": 16
         }
       ],
@@ -60463,7 +61480,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 71,
+          "line": 102,
           "column": 16
         }
       ],
@@ -60496,7 +61513,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 81,
+          "line": 112,
           "column": 16
         }
       ],
@@ -60529,7 +61546,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 91,
+          "line": 122,
           "column": 16
         }
       ],
@@ -60562,7 +61579,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 123,
+          "line": 154,
           "column": 16
         }
       ],
@@ -60595,7 +61612,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 126,
+          "line": 157,
           "column": 13
         }
       ],
@@ -60626,32 +61643,32 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 128,
+          "line": 159,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 485,
+          "line": 516,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 521,
+          "line": 552,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 643,
+          "line": 674,
           "column": 18
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 650,
+          "line": 681,
           "column": 18
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 990,
+          "line": 1020,
           "column": 14
         }
       ],
@@ -60681,7 +61698,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 142,
+          "line": 173,
           "column": 16
         }
       ],
@@ -60714,7 +61731,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 160,
+          "line": 191,
           "column": 14
         }
       ],
@@ -60744,7 +61761,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 168,
+          "line": 199,
           "column": 16
         }
       ],
@@ -60777,12 +61794,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 175,
+          "line": 206,
           "column": 13
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1412,
+          "line": 1442,
           "column": 11
         }
       ],
@@ -60815,7 +61832,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 214,
+          "line": 245,
           "column": 16
         }
       ],
@@ -60848,7 +61865,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 224,
+          "line": 255,
           "column": 16
         }
       ],
@@ -60881,7 +61898,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 238,
+          "line": 269,
           "column": 16
         }
       ],
@@ -60914,7 +61931,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 260,
+          "line": 291,
           "column": 15
         }
       ],
@@ -60945,7 +61962,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 268,
+          "line": 299,
           "column": 15
         }
       ],
@@ -60976,7 +61993,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 276,
+          "line": 307,
           "column": 15
         }
       ],
@@ -61007,22 +62024,22 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 284,
+          "line": 315,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1154,
+          "line": 1184,
           "column": 14
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1368,
+          "line": 1398,
           "column": 16
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1439,
+          "line": 1469,
           "column": 16
         }
       ],
@@ -61052,7 +62069,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 295,
+          "line": 326,
           "column": 16
         }
       ],
@@ -61085,7 +62102,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 312,
+          "line": 343,
           "column": 11
         }
       ],
@@ -61116,12 +62133,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 314,
+          "line": 345,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1313,
+          "line": 1343,
           "column": 15
         }
       ],
@@ -61152,7 +62169,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 318,
+          "line": 349,
           "column": 11
         }
       ],
@@ -61183,7 +62200,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 332,
+          "line": 363,
           "column": 16
         }
       ],
@@ -61216,7 +62233,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 345,
+          "line": 376,
           "column": 16
         }
       ],
@@ -61249,7 +62266,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 362,
+          "line": 393,
           "column": 16
         }
       ],
@@ -61282,7 +62299,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 376,
+          "line": 407,
           "column": 16
         }
       ],
@@ -61315,7 +62332,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 388,
+          "line": 419,
           "column": 9
         }
       ],
@@ -61348,7 +62365,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 390,
+          "line": 421,
           "column": 11
         }
       ],
@@ -61379,7 +62396,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 392,
+          "line": 423,
           "column": 13
         }
       ],
@@ -61410,7 +62427,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 424,
+          "line": 455,
           "column": 16
         }
       ],
@@ -61456,7 +62473,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 435,
+          "line": 466,
           "column": 11
         }
       ],
@@ -61487,7 +62504,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 440,
+          "line": 471,
           "column": 16
         }
       ],
@@ -61517,7 +62534,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 455,
+          "line": 486,
           "column": 16
         }
       ],
@@ -61550,7 +62567,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 461,
+          "line": 492,
           "column": 11
         }
       ],
@@ -61581,7 +62598,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 480,
+          "line": 511,
           "column": 16
         }
       ],
@@ -61611,7 +62628,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 493,
+          "line": 524,
           "column": 16
         }
       ],
@@ -61644,7 +62661,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 534,
+          "line": 565,
           "column": 16
         }
       ],
@@ -61677,7 +62694,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 541,
+          "line": 572,
           "column": 13
         }
       ],
@@ -61708,7 +62725,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 545,
+          "line": 576,
           "column": 15
         }
       ],
@@ -61739,7 +62756,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 550,
+          "line": 581,
           "column": 17
         }
       ],
@@ -61770,7 +62787,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 571,
+          "line": 602,
           "column": 13
         }
       ],
@@ -61801,7 +62818,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 578,
+          "line": 609,
           "column": 15
         }
       ],
@@ -61832,7 +62849,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 581,
+          "line": 612,
           "column": 15
         }
       ],
@@ -61863,7 +62880,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 595,
+          "line": 626,
           "column": 3
         }
       ],
@@ -61897,7 +62914,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 603,
+          "line": 634,
           "column": 3
         }
       ],
@@ -61931,7 +62948,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 605,
+          "line": 636,
           "column": 16
         }
       ],
@@ -61964,7 +62981,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 616,
+          "line": 647,
           "column": 16
         }
       ],
@@ -61997,7 +63014,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 637,
+          "line": 668,
           "column": 9
         }
       ],
@@ -62030,12 +63047,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 640,
+          "line": 671,
           "column": 18
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 647,
+          "line": 678,
           "column": 18
         }
       ],
@@ -62065,7 +63082,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 658,
+          "line": 689,
           "column": 16
         }
       ],
@@ -62098,7 +63115,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 660,
+          "line": 691,
           "column": 11
         }
       ],
@@ -62129,7 +63146,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 670,
+          "line": 701,
           "column": 16
         }
       ],
@@ -62162,7 +63179,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 675,
+          "line": 706,
           "column": 11
         }
       ],
@@ -62193,7 +63210,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 688,
+          "line": 719,
           "column": 11
         }
       ],
@@ -62224,7 +63241,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 707,
+          "line": 738,
           "column": 11
         }
       ],
@@ -62255,7 +63272,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 728,
+          "line": 759,
           "column": 16
         }
       ],
@@ -62288,7 +63305,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 733,
+          "line": 764,
           "column": 11
         }
       ],
@@ -62321,7 +63338,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 740,
+          "line": 771,
           "column": 11
         }
       ],
@@ -62352,12 +63369,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 741,
+          "line": 772,
           "column": 11
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 785,
+          "line": 816,
           "column": 11
         }
       ],
@@ -62388,7 +63405,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 779,
+          "line": 810,
           "column": 16
         }
       ],
@@ -62421,7 +63438,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 787,
+          "line": 818,
           "column": 11
         }
       ],
@@ -62452,7 +63469,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 788,
+          "line": 819,
           "column": 11
         }
       ],
@@ -62483,7 +63500,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 793,
+          "line": 824,
           "column": 11
         }
       ],
@@ -62514,7 +63531,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 795,
+          "line": 826,
           "column": 11
         }
       ],
@@ -62547,7 +63564,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 817,
+          "line": 848,
           "column": 11
         }
       ],
@@ -62578,7 +63595,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 837,
+          "line": 868,
           "column": 16
         }
       ],
@@ -62611,7 +63628,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 849,
+          "line": 879,
           "column": 16
         }
       ],
@@ -62644,7 +63661,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 854,
+          "line": 884,
           "column": 16
         }
       ],
@@ -62675,7 +63692,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 855,
+          "line": 885,
           "column": 16
         }
       ],
@@ -62706,7 +63723,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 856,
+          "line": 886,
           "column": 16
         }
       ],
@@ -62737,7 +63754,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 857,
+          "line": 887,
           "column": 16
         }
       ],
@@ -62768,7 +63785,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 858,
+          "line": 888,
           "column": 16
         }
       ],
@@ -62799,7 +63816,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 859,
+          "line": 889,
           "column": 16
         }
       ],
@@ -62830,7 +63847,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 860,
+          "line": 890,
           "column": 7
         }
       ],
@@ -62861,7 +63878,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 864,
+          "line": 894,
           "column": 16
         }
       ],
@@ -62892,7 +63909,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 870,
+          "line": 900,
           "column": 9
         }
       ],
@@ -62925,7 +63942,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 881,
+          "line": 911,
           "column": 9
         }
       ],
@@ -62958,7 +63975,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 892,
+          "line": 922,
           "column": 9
         }
       ],
@@ -62991,7 +64008,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 903,
+          "line": 933,
           "column": 9
         }
       ],
@@ -63024,7 +64041,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 916,
+          "line": 946,
           "column": 9
         }
       ],
@@ -63057,7 +64074,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 918,
+          "line": 948,
           "column": 11
         }
       ],
@@ -63088,22 +64105,22 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 921,
-          "column": 15
-        },
-        {
-          "fileId": "src/lib/utils-os.ts",
-          "line": 940,
-          "column": 13
-        },
-        {
-          "fileId": "src/lib/utils-os.ts",
-          "line": 954,
+          "line": 951,
           "column": 15
         },
         {
           "fileId": "src/lib/utils-os.ts",
           "line": 970,
+          "column": 13
+        },
+        {
+          "fileId": "src/lib/utils-os.ts",
+          "line": 984,
+          "column": 15
+        },
+        {
+          "fileId": "src/lib/utils-os.ts",
+          "line": 1000,
           "column": 13
         }
       ],
@@ -63134,7 +64151,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 935,
+          "line": 965,
           "column": 9
         }
       ],
@@ -63167,7 +64184,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 950,
+          "line": 980,
           "column": 9
         }
       ],
@@ -63200,7 +64217,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 967,
+          "line": 997,
           "column": 9
         }
       ],
@@ -63233,7 +64250,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 980,
+          "line": 1010,
           "column": 16
         }
       ],
@@ -63266,7 +64283,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1000,
+          "line": 1030,
           "column": 16
         }
       ],
@@ -63304,7 +64321,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1010,
+          "line": 1040,
           "column": 16
         }
       ],
@@ -63337,7 +64354,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1021,
+          "line": 1051,
           "column": 16
         }
       ],
@@ -63370,7 +64387,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1031,
+          "line": 1061,
           "column": 17
         }
       ],
@@ -63401,7 +64418,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1041,
+          "line": 1071,
           "column": 9
         }
       ],
@@ -63434,7 +64451,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1045,
+          "line": 1075,
           "column": 16
         }
       ],
@@ -63467,7 +64484,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1053,
+          "line": 1083,
           "column": 11
         }
       ],
@@ -63498,7 +64515,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1073,
+          "line": 1103,
           "column": 16
         }
       ],
@@ -63531,7 +64548,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1075,
+          "line": 1105,
           "column": 11
         }
       ],
@@ -63562,7 +64579,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1081,
+          "line": 1111,
           "column": 11
         }
       ],
@@ -63593,7 +64610,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1089,
+          "line": 1119,
           "column": 16
         }
       ],
@@ -63626,7 +64643,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1091,
+          "line": 1121,
           "column": 11
         }
       ],
@@ -63657,7 +64674,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1093,
+          "line": 1123,
           "column": 11
         }
       ],
@@ -63688,7 +64705,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1100,
+          "line": 1130,
           "column": 11
         }
       ],
@@ -63719,12 +64736,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1102,
+          "line": 1132,
           "column": 9
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1415,
+          "line": 1445,
           "column": 15
         }
       ],
@@ -63755,7 +64772,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1103,
+          "line": 1133,
           "column": 14
         }
       ],
@@ -63786,7 +64803,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1114,
+          "line": 1144,
           "column": 3
         }
       ],
@@ -63825,7 +64842,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1120,
+          "line": 1150,
           "column": 9
         }
       ],
@@ -63856,7 +64873,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1122,
+          "line": 1152,
           "column": 11
         }
       ],
@@ -63887,7 +64904,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1125,
+          "line": 1155,
           "column": 13
         }
       ],
@@ -63918,7 +64935,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1127,
+          "line": 1157,
           "column": 18
         }
       ],
@@ -63948,7 +64965,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1131,
+          "line": 1161,
           "column": 15
         }
       ],
@@ -63979,7 +64996,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1133,
+          "line": 1163,
           "column": 13
         }
       ],
@@ -64009,7 +65026,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1140,
+          "line": 1170,
           "column": 20
         }
       ],
@@ -64039,7 +65056,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1141,
+          "line": 1171,
           "column": 17
         }
       ],
@@ -64070,7 +65087,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1144,
+          "line": 1174,
           "column": 19
         }
       ],
@@ -64101,7 +65118,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1164,
+          "line": 1194,
           "column": 16
         }
       ],
@@ -64134,7 +65151,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1174,
+          "line": 1204,
           "column": 11
         }
       ],
@@ -64165,7 +65182,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1175,
+          "line": 1205,
           "column": 11
         }
       ],
@@ -64196,7 +65213,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1179,
+          "line": 1209,
           "column": 11
         }
       ],
@@ -64227,7 +65244,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1195,
+          "line": 1225,
           "column": 11
         }
       ],
@@ -64258,7 +65275,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1196,
+          "line": 1226,
           "column": 11
         }
       ],
@@ -64289,12 +65306,12 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1210,
+          "line": 1240,
           "column": 17
         },
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1278,
+          "line": 1308,
           "column": 19
         }
       ],
@@ -64325,7 +65342,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1229,
+          "line": 1259,
           "column": 15
         }
       ],
@@ -64356,7 +65373,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1235,
+          "line": 1265,
           "column": 15
         }
       ],
@@ -64387,7 +65404,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1267,
+          "line": 1297,
           "column": 17
         }
       ],
@@ -64418,7 +65435,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1269,
+          "line": 1299,
           "column": 19
         }
       ],
@@ -64451,7 +65468,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1301,
+          "line": 1331,
           "column": 13
         }
       ],
@@ -64482,7 +65499,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1302,
+          "line": 1332,
           "column": 13
         }
       ],
@@ -64513,7 +65530,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1303,
+          "line": 1333,
           "column": 13
         }
       ],
@@ -64544,7 +65561,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1305,
+          "line": 1335,
           "column": 13
         }
       ],
@@ -64575,7 +65592,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1310,
+          "line": 1340,
           "column": 13
         }
       ],
@@ -64606,7 +65623,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1331,
+          "line": 1361,
           "column": 14
         }
       ],
@@ -64636,7 +65653,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1344,
+          "line": 1374,
           "column": 7
         }
       ],
@@ -64667,7 +65684,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1345,
+          "line": 1375,
           "column": 3
         }
       ],
@@ -64721,7 +65738,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1358,
+          "line": 1388,
           "column": 11
         }
       ],
@@ -64754,7 +65771,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1403,
+          "line": 1433,
           "column": 16
         }
       ],
@@ -64787,7 +65804,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1407,
+          "line": 1437,
           "column": 11
         }
       ],
@@ -64818,7 +65835,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1427,
+          "line": 1457,
           "column": 17
         }
       ],
@@ -64849,7 +65866,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1428,
+          "line": 1458,
           "column": 19
         }
       ],
@@ -64880,7 +65897,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1452,
+          "line": 1482,
           "column": 14
         }
       ],
@@ -64916,7 +65933,7 @@
       "locations": [
         {
           "fileId": "src/lib/utils-os.ts",
-          "line": 1465,
+          "line": 1495,
           "column": 14
         }
       ],
@@ -75976,7 +76993,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<(nextState: State) => State>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<(nextState: State) => State>",
         "symbolIds": [
           "src/lib/taon-state-machine.test.ts#(Anonymous function)"
         ]
@@ -76019,7 +77036,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<() => Promise<void>>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<() => Promise<void>>",
         "symbolIds": [
           "src/lib/taon-state-machine.test.ts#(Anonymous function)"
         ]
@@ -76057,10 +77074,353 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<{ (...data: any[]): void; (message?: any, ...optionalParams: any[]): void; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<{ (...data: any[]): void; (message?: any, ...optionalParams: any[]): void; }>",
         "symbolIds": []
       },
       "value": "vi.spyOn(console, 'warn').mockImplementation(() => {})",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#basePath": {
+      "id": "src/lib/utils-files-folders.test.ts#basePath",
+      "name": "basePath",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 5,
+          "column": 9
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 145,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
+        "symbolIds": []
+      },
+      "value": "path.resolve('test-project')",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#destPath": {
+      "id": "src/lib/utils-files-folders.test.ts#destPath",
+      "name": "destPath",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 6,
+          "column": 9
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 146,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
+        "symbolIds": []
+      },
+      "value": "path.resolve('test-project-copy')",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#filter": {
+      "id": "src/lib/utils-files-folders.test.ts#filter",
+      "name": "filter",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 8,
+          "column": 9
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 148,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "any",
+        "symbolIds": []
+      },
+      "value": "UtilsFilesFoldersSync.filterOnlyCopy(\n    ['src', 'package.json', '.vscode', 'sub-projects/**/src'],\n    basePath,\n  )",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#shouldCopy": {
+      "id": "src/lib/utils-files-folders.test.ts#shouldCopy",
+      "name": "shouldCopy",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 13,
+          "column": 9
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 153,
+          "column": 9
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "(relativePath: string) => boolean",
+        "symbolIds": [
+          "src/lib/utils-files-folders.test.ts#shouldCopy"
+        ]
+      },
+      "value": "(relativePath: string): boolean => {\n    return filter(\n      path.join(basePath, relativePath),\n      path.join(destPath, relativePath),\n    );\n  }",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#globalFilter": {
+      "id": "src/lib/utils-files-folders.test.ts#globalFilter",
+      "name": "globalFilter",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 86,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "any",
+        "symbolIds": []
+      },
+      "value": "UtilsFilesFoldersSync.filterDontCopy(\n      ['**/node_modules'],\n      basePath,\n    )",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#excludedPaths": {
+      "id": "src/lib/utils-files-folders.test.ts#excludedPaths",
+      "name": "excludedPaths",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 91,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string[]",
+        "symbolIds": []
+      },
+      "value": "[\n      'node_modules',\n      'src/node_modules',\n      'sub-projects/app1/node_modules',\n      'sub-projects/app1/libs/node_modules',\n      'sub-projects/app1/node_modules/package.json',\n    ]",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#relativePath": {
+      "id": "src/lib/utils-files-folders.test.ts#relativePath",
+      "name": "relativePath",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 99,
+          "column": 16
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "string",
+        "symbolIds": []
+      },
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#exactFilter": {
+      "id": "src/lib/utils-files-folders.test.ts#exactFilter",
+      "name": "exactFilter",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 112,
+          "column": 11
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 237,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "any",
+        "symbolIds": []
+      },
+      "value": "UtilsFilesFoldersSync.filterOnlyCopy(\n      ['sub-projects/app1/dist'],\n      basePath,\n    )",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#emptyFilter": {
+      "id": "src/lib/utils-files-folders.test.ts#emptyFilter",
+      "name": "emptyFilter",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 135,
+          "column": 11
+        },
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 258,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "any",
+        "symbolIds": []
+      },
+      "value": "UtilsFilesFoldersSync.filterOnlyCopy([], basePath)",
+      "taonCategory": "other"
+    },
+    "src/lib/utils-files-folders.test.ts#check": {
+      "id": "src/lib/utils-files-folders.test.ts#check",
+      "name": "check",
+      "kind": "variable",
+      "fileId": "src/lib/utils-files-folders.test.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/utils-files-folders.test.ts",
+          "line": 242,
+          "column": 11
+        }
+      ],
+      "exported": false,
+      "exportPaths": [],
+      "docs": {
+        "description": "",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "(relativePath: string) => boolean",
+        "symbolIds": [
+          "src/lib/utils-files-folders.test.ts#check"
+        ]
+      },
+      "value": "(relativePath: string): boolean =>\n      exactFilter(path.join(basePath, relativePath), destPath)",
       "taonCategory": "other"
     },
     "src/lib/utils-jwt.test.ts#SECRET": {
@@ -76791,7 +78151,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<{ (buffer: Uint8Array | string, cb?: (err?: Error | null) => void): boolean; (str: Uint8Array | string, encoding?: BufferEncoding, cb?: (err?: Error | null) => void): boolean; }>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<{ (buffer: Uint8Array | string, cb?: (err?: Error | null) => void): boolean; (str: Uint8Array | string, encoding?: BufferEncoding, cb?: (err?: Error | null) => void): boolean; }>",
         "symbolIds": []
       },
       "value": "vi\n        .spyOn(process.stdout, 'write')\n        .mockImplementation(() => true)",
@@ -76911,7 +78271,7 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/node_modules/@vitest/spy/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Procedure>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Mock<import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/vitest/node_modules/@vitest/spy/dist/index\", { with: { \"resolution-mode\": \"import\" } }).Procedure>",
         "symbolIds": []
       },
       "value": "vi.fn()",
@@ -80105,7 +81465,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-network.ts",
-        "line": 309,
+        "line": 345,
         "column": 5
       },
       "signatures": [],
@@ -80131,7 +81491,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-network.ts",
-        "line": 310,
+        "line": 346,
         "column": 5
       },
       "signatures": [],
@@ -80157,7 +81517,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-network.ts",
-        "line": 311,
+        "line": 347,
         "column": 5
       },
       "signatures": [],
@@ -80183,7 +81543,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-network.ts",
-        "line": 312,
+        "line": 348,
         "column": 5
       },
       "signatures": [],
@@ -80209,7 +81569,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-network.ts",
-        "line": 313,
+        "line": 349,
         "column": 5
       },
       "signatures": [],
@@ -80519,7 +81879,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-files-folders.ts",
-        "line": 244,
+        "line": 245,
         "column": 5
       },
       "signatures": [],
@@ -80545,7 +81905,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-files-folders.ts",
-        "line": 245,
+        "line": 246,
         "column": 5
       },
       "signatures": [],
@@ -80571,7 +81931,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-files-folders.ts",
-        "line": 249,
+        "line": 250,
         "column": 5
       },
       "signatures": [],
@@ -80597,7 +81957,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-files-folders.ts",
-        "line": 1103,
+        "line": 1172,
         "column": 5
       },
       "signatures": [],
@@ -80623,7 +81983,7 @@
       "decorators": [],
       "location": {
         "fileId": "src/lib/utils-files-folders.ts",
-        "line": 1104,
+        "line": 1173,
         "column": 5
       },
       "signatures": [],
@@ -87012,7 +88372,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/chalk/types/index\").Chalk",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/chalk/types/index\").Chalk",
         "symbolIds": []
       }
     },
@@ -87366,7 +88726,7 @@
       },
       "signatures": [],
       "type": {
-        "text": "import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<boolean>",
+        "text": "import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/rxjs/dist/types/index\").Observable<boolean>",
         "symbolIds": []
       }
     },
@@ -90177,6 +91537,11 @@
       "kind": "references"
     },
     {
+      "fromId": "src/lib/utils-network.ts#UtilsNetwork.getLocalIpOrigins",
+      "toId": "src/lib/utils-network.ts#getLocalIpOrigins",
+      "kind": "references"
+    },
+    {
       "fromId": "src/lib/utils-etc-hosts.ts#UtilsEtcHosts.getPath",
       "toId": "src/lib/utils-etc-hosts.ts#getPath",
       "kind": "references"
@@ -90945,6 +92310,16 @@
       "fromId": "src/lib/utils-jwt.ts#payload",
       "toId": "src/lib/utils-jwt.ts#T",
       "kind": "references"
+    },
+    {
+      "fromId": "src/lib/utils-secret-env.ts#withTimeout",
+      "toId": "src/lib/utils-secret-env.ts#T",
+      "kind": "parameter"
+    },
+    {
+      "fromId": "src/lib/utils-secret-env.ts#withTimeout",
+      "toId": "src/lib/utils-secret-env.ts#T",
+      "kind": "returns"
     },
     {
       "fromId": "src/lib/utils-temp-folder.ts#UtilsTempFolder.getPath",
@@ -92775,6 +94150,11 @@
     },
     {
       "moduleId": "src/lib/build-info._auto-generated_.ts",
+      "name": "CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "symbolId": "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM"
+    },
+    {
+      "moduleId": "src/lib/build-info._auto-generated_.ts",
       "name": "CURRENT_PACKAGE_VERSION",
       "symbolId": "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
     },
@@ -93404,9 +94784,14 @@
       "symbolId": "src/lib/utils-crypto.ts#UtilsCrypto"
     },
     {
-      "moduleId": "src/lib/decode-env.ts",
+      "moduleId": "src/lib/decode-encode-env.ts",
       "name": "decodeEnv",
-      "symbolId": "src/lib/decode-env.ts#decodeEnv"
+      "symbolId": "src/lib/decode-encode-env.ts#decodeEnv"
+    },
+    {
+      "moduleId": "src/lib/decode-encode-env.ts",
+      "name": "encodeEnv",
+      "symbolId": "src/lib/decode-encode-env.ts#encodeEnv"
     },
     {
       "moduleId": "src/lib/lowdb/core/Low.ts",
@@ -94001,7 +95386,12 @@
     {
       "moduleId": "src/lib/index.ts",
       "name": "decodeEnv",
-      "symbolId": "src/lib/decode-env.ts#decodeEnv"
+      "symbolId": "src/lib/decode-encode-env.ts#decodeEnv"
+    },
+    {
+      "moduleId": "src/lib/index.ts",
+      "name": "encodeEnv",
+      "symbolId": "src/lib/decode-encode-env.ts#encodeEnv"
     },
     {
       "moduleId": "src/lib/index.ts",

@@ -32,6 +32,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComp
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs } from './EXAMPLES.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml } from './MOBILE_DEV_COMMANDS.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml } from './MOBILE_DEV_COMMANDS.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml } from './MOBILE_DEV_COMMANDS.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs } from './MOBILE_DEV_COMMANDS.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs } from './MOBILE_DEV_COMMANDS.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs } from './MOBILE_DEV_COMMANDS.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml } from './PHILOSOPHY.component.html.de-DE.i18n.data';
@@ -74,6 +80,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthers
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs } from './TAON-VS-OTHERS.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml } from './TROUBLESHOOTING.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml } from './TROUBLESHOOTING.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml } from './TROUBLESHOOTING.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs } from './TROUBLESHOOTING.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs } from './TROUBLESHOOTING.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs } from './TROUBLESHOOTING.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml } from './link-test.component.html.de-DE.i18n.data';
@@ -110,6 +122,12 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsExamplesComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsMobileDevCommandsComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsPhilosophyComponentHtml 
@@ -152,6 +170,12 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTaonVsOthersComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsTroubleshootingComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTnpDocsLinkTestComponentHtml 

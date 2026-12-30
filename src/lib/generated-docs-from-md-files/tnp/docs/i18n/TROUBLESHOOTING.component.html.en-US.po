@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:1
+msgid "Troubleshooting"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:2
+msgid "1. Syncing project build fails"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:3
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock0, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:8
+msgid "2. UI changes not reflected"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:9
+msgid "Restart ng build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:10
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock1, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:15
+msgid "or any"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:16
+msgid "3. Mobile development commands fails"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:17
+msgid "Check your environment"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:18
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:23
+msgid "4. I want to clear whole db on cloudflare worker with my new deploy"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:24
+msgid "This will do clear deployment. Task name"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:24
+msgid "may be different."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/TROUBLESHOOTING.component.html:26
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock5, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""

@@ -1,0 +1,249 @@
+msgid ""
+msgstr ""
+"Language: en-US\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:1
+msgid "Mobile Development"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:2
+msgid "Taon supports mobile application development for both iOS and Android using Capacitor."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:3
+msgid "Mobile development requires additional platform-specific tools, such as Xcode for iOS and Android Studio for Android. To verify that your development environment has all the required tools installed and configured correctly, run the following command:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:7
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock0, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:12
+msgid "No Need for the Xcode or Android Studio GUI"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:13
+msgid "Since Taon focuses on Capacitor-based WebView development, you can develop, build, and run your mobile applications directly from the Taon CLI without having to open Xcode or Android Studio during your everyday development workflow."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:16
+msgid "This provides a clean and consistent development experience with a strong focus on TypeScript, allowing you to build mobile applications using the same technologies, tools, and patterns you already use for web development."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:19
+msgid "Taon automatically handles the native configuration required by supported\n<strong>Capacitor plugins</strong>, so you don't have to manually modify native Android\nor iOS project files."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:22
+msgid "You can focus entirely on your application's functionality while Taon takes care of the underlying native integration."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:24
+msgid "Mobile Development Commands"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:25
+msgid "Some commands are similar to their Capacitor counterparts, but they already handle the entire initialization process, including"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:25
+msgid ". Taon let's you develop mobile app without xcode, android-studio gui."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:26
+msgid "Run an Android or iOS app with a development server"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:27
+msgid "Start the watch build and the standard app build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:28
+msgid "In the first terminal, run:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:29
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock2, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:34
+msgid "In the second terminal, run:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:35
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:40
+msgid "Build and install the native app with the development server"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:41
+msgid "In the third terminal, run the command for your target platform."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:42
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:75
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:121
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:134
+msgid "<strong>iOS</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:43
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock4, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:48
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:81
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:115
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:128
+msgid "<strong>Android</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:49
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock5, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:54
+msgid "Open Xcode or Android Studio"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:55
+msgid "<strong>Xcode</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:56
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock6, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:61
+msgid "<strong>Android Studio</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:62
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock7, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:67
+msgid "Install a production app directly on a device"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:68
+msgid "Use these commands to install an app that connects to your production domain without requiring a local development server."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:69
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:88
+msgid "Make sure the following tasks are defined in your"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:69
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:88
+msgid "configuration:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:70
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock9, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:76
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock10, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:82
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock11, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:87
+msgid "Build a release for the App Store or Google Play Store"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:89
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock13, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:94
+msgid "<strong>iOS (App Store)</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:95
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock14, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:100
+msgid "<strong>Android (Google Play Store)</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:101
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock15, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:106
+msgid "Launch an iOS Simulator or Android Emulator"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:107
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock16, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:112
+msgid "Retrieve Google Sign-In configuration details"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:113
+msgid "Before running these commands, use"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:113
+msgid "or"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:113
+msgid "to generate or update the native project files."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:114
+msgid "The following commands provide the information required to configure Google Sign-In in the Google Cloud Console."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:116
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:122
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock20, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:127
+msgid "View debug logs"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:129
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:135
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:140
+msgid "Platform-specific commands"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:141
+msgid "Retrieve the Android signing certificate SHA-1 fingerprint"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:142
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:147
+msgid "Retrieve the Apple Developer Team ID"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/docs/docs/MOBILE-DEV.component.html:148
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""

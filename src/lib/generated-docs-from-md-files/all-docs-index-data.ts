@@ -138,7 +138,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/docs/architecture.md",
     "headingId": "build-and-run-a-standalone-project",
     "headingTitle": "Build and run a standalone project",
-    "text": "Build and run a standalone project The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the library watch build in one terminal. taon build:lib taon build:watch:lib Start the Node.js application in a second terminal (ng server). Taon watch build lib mode is needed when we want to see ng serve changes. taon app:normal For projects that support other runtime targets, the CLI also provides the following development commands. Command Target taon app:websql Browser-local WebSQL backend taon app:cloudflare Cloudflare Worker taon app:electron Electron taon app:normal Normal NodeJS See the CLI command guide.",
+    "text": "Build and run a standalone project The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the watch build in one terminal. taon build:watch (or single pass) taon build Start the Node.js application in a second terminal (ng server). Taon watch app and to see ng serve changes use command. taon app:normal For projects that support other runtime targets, the CLI also provides the following development commands. Command Target taon app:websql Browser-local WebSQL backend taon app:cloudflare Cloudflare Worker taon app:electron Electron taon app:normal Normal NodeJS See the CLI command guide.",
     "api": false
   },
   {
@@ -146,6 +146,76 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "further-reading",
     "headingTitle": "Further reading",
     "text": "Further reading Controllers Entities Migrations",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "asset-management-in-taon",
+    "headingTitle": "Asset Management in Taon",
+    "text": "Asset Management in Taon Taon provides built-in asset management for standalone projects, allowing developers to easily reference, discover, and share static assets across applications and libraries. Assets can include images, videos, audio files, JSON files, fonts, and other static resources. Asset paths are resolved automatically at build time, making asset references portable across Taon projects. Asset management is supported only in standalone Taon projects, not directly in container projects.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "asset-directory-structure",
+    "headingTitle": "Asset Directory Structure",
+    "text": "Asset Directory Structure Taon uses two dedicated asset locations: src/ ├── assets/ │ ├── images/ │ ├── videos/ │ ├── data/ │ └── shared/ │ ├── images/ │ └── icons/ Directory Purpose src/assets/ Assets used within the current project. src/assets/shared/ Assets that can be distributed and reused by other Taon projects. Shared assets are included in the published npm package alongside other generated package directories: my-package/ ├── assets/ ├── lib/ ├── browser/ ├── websql/ └── package.json",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "asset-api-overview",
+    "headingTitle": "Asset API Overview",
+    "text": "Asset API Overview Taon provides three functions for working with assets: Function Description Recursive Taon.asset() Resolves the URL of a single asset. — Taon.assetsFrom() Returns an array of resolved asset URLs from a directory. Yes Taon.assetsListFrom() Returns an array of asset filenames from a directory. No These functions are processed by the Taon build-time parser and replaced with their corresponding values during compilation.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "referencing-a-single-asset",
+    "headingTitle": "Referencing a Single Asset",
+    "text": "Referencing a Single Asset Use Taon.asset() to obtain the correct URL of an asset without manually constructing its final deployment path. @Component({ selector: 'app-logo', template: `<img [src]=\"logoUrl\" />`, }) export class LogoComponent { logoUrl = Taon.assets('/src/assets/images/logo.png'); } During compilation, Taon replaces: Taon.assets('src/assets/images/logo.png') With a resolved asset URL, for example: 'assets-for/my-package/images/logo.png' This allows developers to reference assets using their original source paths without depending on the final build directory structure.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "sharing-assets-across-projects",
+    "headingTitle": "Sharing Assets Across Projects",
+    "text": "Sharing Assets Across Projects Assets placed inside src/assets/shared/ are distributed with the published npm package and can be reused by other Taon projects. For example, move your logo to: src/assets/shared/images/logo.png And update the component: @Component({ selector: 'app-logo', template: `<img [src]=\"logoUrl\" />`, }) export class LogoComponent { logoUrl = Taon.assets('/src/assets/shared/images/logo.png'); } When another Taon project imports this component, it can simply use: <app-logo /> The referenced logo remains available without requiring the consuming project to manually copy or configure the asset. This is particularly useful for: Reusable UI components Shared design systems Component libraries Default images and icons Framework modules with built-in resources Branding shared across multiple applications",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "discovering-assets-in-a-directory",
+    "headingTitle": "Discovering Assets in a Directory",
+    "text": "Discovering Assets in a Directory Use Taon.assetsFrom() to retrieve an array of resolved asset URLs from a directory. The directory is scanned recursively at build time, including its nested directories. const images = Taon.assetsFrom('src/assets/images'); Example generated value: const images = [ 'assets/assets-for/my-package/images/pic1.png', 'assets/assets-for/my-package/images/pic2.png', 'assets/assets-for/my-package/images/gallery/pic3.png', ]; This is useful when working with collections of assets without maintaining a manual list of filenames.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "example-image-gallery",
+    "headingTitle": "Example: Image Gallery",
+    "text": "Example: Image Gallery export class GallerySliderComponent { images: GalleryImage[] = Taon.assetsFrom( 'src/assets/gallery-kolonie', ) .filter(f => !f.toLowerCase().endsWith('.mp4')) .map(src => ({ src, width: 1200, height: 800, })); } New assets added to the directory will automatically be included the next time the project is built.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "listing-asset-filenames",
+    "headingTitle": "Listing Asset Filenames",
+    "text": "Listing Asset Filenames Use Taon.assetsListFrom() when you only need filenames instead of resolved asset URLs. Unlike Taon.assetsFrom(), this function scans only the first level of the specified directory. Given the following directory structure: src/assets/users/ ├── user1.png ├── user2.png └── archived/ └── user3.png The following code: const filenames = Taon.assetsListFrom('src/assets/users'); Is replaced at build time with: const filenames = [ 'user1.png', 'user2.png', ]; Files inside nested directories are not included.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "build-time-asset-resolution",
+    "headingTitle": "Build-Time Asset Resolution",
+    "text": "Build-Time Asset Resolution Taon asset functions are evaluated during compilation rather than performing filesystem operations at runtime. Conceptually, the process works as follows: Source code ↓ Taon asset parser ↓ Asset path resolution / directory scanning ↓ Generated strings or arrays ↓ Compiled application This approach provides several benefits: No runtime filesystem access is required. No manual asset manifest is needed. Asset references remain portable across Taon projects. Shared assets can be distributed through npm packages. Asset collections are automatically generated during compilation. Use static string paths when calling asset functions so that the Taon parser can resolve them at build time.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/assets.md",
+    "headingId": "best-practices",
+    "headingTitle": "Best Practices",
+    "text": "Best Practices To copy assets relative path use VSCode right click Copy Relative Path and remember to add / at the beginning like this /src/assets/images/logo.png (istead just src/assets...) Use Taon.asset() instead of hardcoding generated asset URLs. Keep application-specific assets inside src/assets/. Place assets required by reusable components and libraries inside src/assets/shared/. Use Taon.assetsFrom() for galleries, media collections, and recursively discovered resources. Use Taon.assetsListFrom() when only filenames are required. Rebuild the project after adding, removing, or renaming assets. By handling asset resolution at build time, Taon makes static resources an integral part of reusable TypeScript applications and libraries.",
     "api": false
   },
   {
@@ -544,14 +614,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "taon-migrations",
     "headingTitle": "Taon Migrations",
-    "text": "Taon Migrations Taon provides a database migration system built on top of TypeORM, supporting both traditional Node.js backends and WebSQL browser backends . Migration classes are generated automatically, can be shared between Taon projects, and can be versioned in Git alongside application code. Migrations can be executed locally or integrated into CI/CD workflows to keep database schemas synchronized with application changes.",
+    "text": "Taon Migrations Taon provides a database migration system built on top of TypeORM, supporting Node.js backends, WebSQL browser backends, and Cloudflare Workers with D1. Migration classes are generated automatically, can be shared between Taon projects, and can be versioned in Git alongside application code. Migrations can be executed locally or integrated into CI/CD workflows to keep database schemas synchronized with application changes.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "1-migration-workflow",
     "headingTitle": "1. Migration Workflow",
-    "text": "1. Migration Workflow The typical migration workflow is: DATABASE SCHEMA CHANGE │ ▼ CREATE MIGRATION │ ▼ IMPLEMENT up() IMPLEMENT down() │ ▼ REVIEW & ENABLE │ ▼ RUN MIGRATIONS │ ┌───────────┴───────────┐ │ │ ▼ ▼ NODE.JS BACKEND WEBSQL BACKEND │ │ ▼ ▼ SQL DATABASE BROWSER DATABASE Taon manages migration discovery and execution through its context system. Each migration belongs to a specific Taon context, allowing applications with multiple contexts to manage their database changes independently.",
+    "text": "1. Migration Workflow The typical migration workflow is: Database schema change ↓ Create migration ↓ Implement up() and down() using explicit SQL ↓ Review and enable ↓ Collect ordered SQL statements ↓ Execute against the target database ├── Node.js backend ├── WebSQL browser backend └── Cloudflare Workers / D1 Taon manages migration discovery and execution through its context system. Each migration belongs to a specific Taon context, allowing applications with multiple contexts to manage their database changes independently.",
     "api": false
   },
   {
@@ -579,35 +649,63 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "migration-safety",
     "headingTitle": "Migration Safety",
-    "text": "Migration Safety Newly generated migrations are disabled by default. isReadyToRun(): boolean { return false; } After implementing and reviewing the migration, enable it: isReadyToRun(): boolean { return true; } This prevents incomplete migration classes from being executed accidentally.",
+    "text": "Migration Safety Newly generated migrations are disabled by default. isReadyToRun(): boolean { return false; } After implementing and reviewing the migration, remove the generated isReadyToRun() override to enable it, as instructed in the generated template. This prevents incomplete migration classes from being executed accidentally.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "4-writing-migrations",
     "headingTitle": "4. Writing Migrations",
-    "text": "4. Writing Migrations Taon migrations extend TaonBaseMigration and use TypeORM's QueryRunner API. Each migration implements two methods: up() — applies the database changes. down() — reverses the changes when the migration is reverted. Use TypeORM's QueryRunner methods for schema operations such as creating tables, adding columns, and modifying indexes. Raw SQL can be used when the TypeORM API does not support a required operation.",
+    "text": "4. Writing Migrations Taon migrations extend TaonBaseMigration and follow a mandatory SQL-only migration contract across all supported execution environments. up() applies database changes. down() reverses database changes where possible. Both methods receive Pick<QueryRunner, 'query'>. Only queryRunner.query() may be used to perform database operations. TypeORM schema manipulation methods are no longer supported in Taon migrations.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "why-explicit-sql-is-mandatory",
+    "headingTitle": "Why explicit SQL is mandatory",
+    "text": "Why explicit SQL is mandatory Taon collects the ordered SQL statements before executing them against the target database. In particular, Cloudflare D1 migrations may be collected without access to the actual database. Every query must therefore be discoverable during collection, in exactly the order in which it will execute.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "mandatory-rules-for-developers-and-ai-coding-agents",
+    "headingTitle": "Mandatory rules for developers and AI coding agents",
+    "text": "Mandatory rules for developers and AI coding agents Write every schema and data change as explicit SQL. Use sequential, awaited queryRunner.query() calls, preferably one SQL statement per call. Do not use TypeScript or JavaScript conditions, ternary expressions, loops, early returns, or exception handling to control which queries are collected. Do not use hasTable(), hasColumn(), createTable(), addColumn(), dropColumn(), or other TypeORM schema manipulation or introspection methods. Do not inject repositories, use entity managers, or perform database operations outside queryRunner.query(). Do not inspect query results to construct or select subsequent queries. Do not depend on external services, runtime database state, random values, or environment-dependent SQL generation. Use literal SQL or deterministic template literals with stable identifiers, such as names obtained from ClassHelpers.getName(). Apply these rules equally to up() and down(). These are requirements, not optional best practices. AI coding agents must not generate legacy TypeORM migration patterns.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "example-migration",
-    "headingTitle": "Example Migration",
-    "text": "Example Migration @TaonMigration({ className: 'MainContext_1735315075962_firstMigration', }) export class MainContext_1735315075962_firstMigration extends TaonBaseMigration { anyTaonRepository = this.inject(AnyTaonRepository); isReadyToRun(): boolean { return true; } async up(queryRunner: QueryRunner): Promise<void> { await queryRunner.addColumn( 'users', new TableColumn({ name: 'displayName', type: 'varchar', isNullable: true, }), ); } async down(queryRunner: QueryRunner): Promise<void> { await queryRunner.dropColumn('users', 'displayName'); } }",
+    "headingTitle": "Example migration",
+    "text": "Example migration @TaonMigration({ className: 'MainContext_1735315075962_firstMigration', }) export class MainContext_1735315075962_firstMigration extends TaonBaseMigration { // Remove this method after implementing and reviewing the migration. public isReadyToRun(): boolean { return false; } async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { await queryRunner.query(` ALTER TABLE \"users\" ADD COLUMN \"displayName\" TEXT; `); await queryRunner.query(` CREATE INDEX IF NOT EXISTS \"idx_users_displayName\" ON \"users\" (\"displayName\"); `); } async down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { await queryRunner.query(` DROP INDEX IF EXISTS \"idx_users_displayName\"; `); await queryRunner.query(` ALTER TABLE \"users\" DROP COLUMN \"displayName\"; `); } }",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
-    "headingId": "injecting-taon-repositories",
-    "headingTitle": "Injecting Taon Repositories",
-    "text": "Injecting Taon Repositories Migrations can access Taon repositories using this.inject(). userRepository = this.inject(UserRepository); This can be useful for data transformations requiring application-level logic. For schema changes, prefer working directly with QueryRunner to keep the migration explicit and predictable.",
+    "headingId": "resolving-class-names-with-classhelpers",
+    "headingTitle": "Resolving class names with ClassHelpers",
+    "text": "Resolving class names with ClassHelpers Use ClassHelpers.getName() to obtain the unique Taon class name from a class constructor or an instance. import { ClassHelpers } from 'taon/src'; const className = ClassHelpers.getName(UserEntity); // An existing instance is also supported: // ClassHelpers.getName(userEntityInstance); When an entity's database table name matches its Taon class name, this helper can be used to build SQL queries deterministically: async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { const tableName = ClassHelpers.getName(UserEntity); await queryRunner.query(` ALTER TABLE \"${tableName}\" ADD COLUMN \"avatar\" TEXT; `); } async down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { const tableName = ClassHelpers.getName(UserEntity); await queryRunner.query(` ALTER TABLE \"${tableName}\" DROP COLUMN \"avatar\"; `); } UserEntity represents an existing imported entity class in your project. The helper resolves a class name, not arbitrary database metadata. If the entity uses a custom table name, use the actual table name instead. Keep historical migration identifiers stable: renaming an entity must not silently change the SQL of an existing migration. Use trusted, valid SQL identifiers; escape embedded double quotes if applicable.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
-    "headingId": "transactions",
-    "headingTitle": "Transactions",
-    "text": "Transactions Generated migration templates include transaction handling. Preserve the generated transaction behavior when modifying migration code: BEGIN TRANSACTION │ ▼ EXECUTE up() │ ┌───┴───┐ │ │ SUCCESS ERROR │ │ ▼ ▼ COMMIT ROLLBACK Database engines may differ in their support for transactional schema changes. Always test migrations against the target database.",
+    "headingId": "sql-conditions-are-allowed",
+    "headingTitle": "SQL conditions are allowed",
+    "text": "SQL conditions are allowed The restriction applies to TypeScript/JavaScript control flow, not SQL expressions. The database may evaluate conditions at execution time using WHERE, CASE WHEN, EXISTS, NOT EXISTS, ON CONFLICT, and supported conditional DDL syntax. await queryRunner.query(` UPDATE \"users\" SET \"displayName\" = 'Anonymous' WHERE \"displayName\" IS NULL; `); All SQL statements must still be collected regardless of the database state.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "idempotency-and-sqlite-limitations",
+    "headingTitle": "Idempotency and SQLite limitations",
+    "text": "Idempotency and SQLite limitations Prefer idempotent statements where supported, such as CREATE TABLE IF NOT EXISTS, CREATE INDEX IF NOT EXISTS, DROP TABLE IF EXISTS, and DROP INDEX IF EXISTS. Individual statements are not required to be idempotent. SQLite and Cloudflare D1 do not support ALTER TABLE ADD COLUMN IF NOT EXISTS or ALTER TABLE DROP COLUMN IF EXISTS. Use valid unconditional statements and rely on Taon's migration tracking to avoid rerunning completed migrations. Do not introduce JavaScript conditions to compensate for unsupported SQL syntax. Complex schema changes may require creating a replacement table, copying data, dropping the old table, and renaming the replacement. Preserve constraints, indexes, triggers, and foreign-key relationships as appropriate. Test the full sequence against the target database engine and version.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "transactions-and-execution-safety",
+    "headingTitle": "Transactions and execution safety",
+    "text": "Transactions and execution safety Transaction handling belongs to Taon's migration execution layer, not individual migration methods. Do not add manual transaction commands to migration SQL unless explicitly supported by the target execution mechanism. Atomic execution and migration tracking are important because not all SQL statements can safely be executed twice. A failed or partially applied migration must not be blindly retried. Review the database state and migration history before recovery. A down() method can reverse schema changes, but cannot necessarily restore deleted data. Review destructive operations and back up important data before production execution or rollback.",
     "api": false
   },
   {
@@ -677,7 +775,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "schema-migrations-vs-raw-data-snapshots",
     "headingTitle": "Schema Migrations vs. Raw Data Snapshots",
-    "text": "Schema Migrations vs. Raw Data Snapshots Feature Schema migrations Raw migrations / snapshots Main purpose Evolve database structure Save and restore database contents Implementation TypeORM migration classes Sudo backoffice Version control Migration source files Exported snapshot files Typical use Production schema evolution Development data restoration Reversible Through down() when implemented Through restoring a suitable snapshot",
+    "text": "Schema Migrations vs. Raw Data Snapshots Feature Schema migrations Raw migrations / snapshots Main purpose Evolve database structure Save and restore database contents Implementation SQL-only Taon migration classes Sudo backoffice Version control Migration source files Exported snapshot files Typical use Production schema evolution Development data restoration Reversible Through down() when implemented Through restoring a suitable snapshot",
     "api": false
   },
   {
@@ -726,14 +824,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "11-recommended-practices",
     "headingTitle": "11. Recommended Practices",
-    "text": "11. Recommended Practices Keep migrations in version control. Migration history should evolve alongside application code. Review generated migrations before enabling them. Generated classes start with isReadyToRun() returning false for a reason. Implement both up() and down(). Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed. Prefer TypeORM's QueryRunner API. Use raw SQL when necessary and account for database-specific behavior. Test migrations in both Node.js and WebSQL when targeting both runtimes. Shared migration classes do not guarantee identical database engine behavior. Use persistent database mode when data matters. Avoid destructive database recreation outside disposable development environments. Use Sudo snapshots for development data. Schema migrations and database snapshots solve different problems. Integrate migrations into release workflows. Validate database changes before deploying application code that depends on them.",
+    "text": "11. Recommended Practices Keep migrations in version control. Migration history should evolve alongside application code. Review generated migrations before enabling them. Generated classes start with isReadyToRun() returning false for a reason. Implement both up() and down(). Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed. Use explicit SQL exclusively. Follow the SQL-only migration contract in both up() and down(). Test migrations against every target runtime. Node.js, WebSQL and Cloudflare D1 may differ in supported SQL syntax and transaction behavior. Use persistent database mode when data matters. Avoid destructive database recreation outside disposable development environments. Use Sudo snapshots for development data. Schema migrations and database snapshots solve different problems. Integrate migrations into release workflows. Validate database changes before deploying application code that depends on them.",
     "api": false
   },
   {
     "filePath": "@taon-dev/docs/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "summary",
     "headingTitle": "Summary",
-    "text": "Summary Taon migrations provide a unified way to manage database evolution across Node.js and browser-based WebSQL applications. The migration system integrates with Taon's context architecture, supports reusable migration classes, and can participate in automated build and deployment workflows. One migration architecture. Multiple execution environments. Consistent database evolution.",
+    "text": "Summary Taon migrations provide a unified way to manage database evolution across Node.js, browser-based WebSQL, and Cloudflare D1 applications. The migration system integrates with Taon's context architecture, supports reusable migration classes, and can participate in automated build and deployment workflows. One migration architecture. Explicit SQL. Multiple execution environments. Consistent database evolution.",
     "api": false
   },
   {
@@ -1237,7 +1335,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/AGENTS.md",
     "headingId": "references",
     "headingTitle": "References",
-    "text": "References Read the references relevant to the current task. General rules Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Canonical examples Official Taon documentation Taon CLI command reference When working across multiple standalone projects, also consult their project-specific .ai instructions. Do not assume that instructions from one standalone project necessarily apply to every other project in the container.",
+    "text": "References Read the references relevant to the current task. General rules Architecture and runtime targets Taon contexts Isomorphic code regions Building-block references Coding rules Testing Assets Canonical examples Official Taon documentation Taon CLI command reference When working across multiple standalone projects, also consult their project-specific .ai instructions. Do not assume that instructions from one standalone project necessarily apply to every other project in the container.",
     "api": false
   },
   {
@@ -1335,7 +1433,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "2-supported-build-artifacts",
     "headingTitle": "2. Supported Build Artifacts",
-    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. | Artifact | Entry point | |---|---| | NPM library | ./src/lib/index.ts | | CLI tool | ./src/cli.ts | | Angular / Node.js application | ./src/app.ts | | Electron desktop application | ./src/app.electron.ts | | VS Code extension | ./src/app.vscode.ts | | Mobile application (Android / iOS) | Angular application served by ./src/app.ts | A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
     "api": false
   },
   {
@@ -1398,7 +1496,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "application-commands",
     "headingTitle": "Application Commands",
-    "text": "Application Commands Command Alias Purpose taon app:normal taon an Run Angular development server with Node.js backend taon app:cloudflare taon ac Run application with local Cloudflare backend development taon app:websql taon aw Run application in browser-based WebSQL mode taon app:electron taon ae Run Electron desktop application",
+    "text": "Application Commands | Command | Alias | Purpose | |---|---|---| | taon app:normal | taon an | Run Angular development server with Node.js backend | | taon app:cloudflare | taon ac | Run application with local Cloudflare backend development | | taon app:websql | taon aw | Run application in browser-based WebSQL mode | | taon app:electron | taon ae | Run Electron desktop application |",
     "api": false
   },
   {
@@ -1431,6 +1529,13 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "@taon-dev/docs/docs/CLI.md",
+    "headingId": "native-mobile-development-android-and-ios",
+    "headingTitle": "Native Mobile Development (Android and iOS)",
+    "text": "Native Mobile Development (Android and iOS) Taon uses Capacitor to run the existing Angular application inside a native mobile application. Command Alias Purpose taon run:android taon ra Build and launch the Android application taon run:ios taon ri Build and launch the iOS application Unlike taon app:* commands, taon run:* commands do not start a separate Angular development server. They automatically detect the port assigned to the running taon app:normal development server and configure the native application to connect to it. Taon automatically prepares native project files, synchronizes Capacitor plugins and configuration, builds the native application, and launches it on the selected emulator or simulator. No manual Capacitor commands are required. Android development requires an Android SDK, JDK and configured emulator. iOS development requires macOS with Xcode and an available simulator.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "5-recommended-development-workflows",
     "headingTitle": "5. Recommended Development Workflows",
     "text": "5. Recommended Development Workflows For workflows involving both an application and a reusable library, build the library before starting the application.",
@@ -1455,6 +1560,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "scenario-3-vs-code-extension-and-npm-library",
     "headingTitle": "Scenario 3: VS Code Extension and NPM Library",
     "text": "Scenario 3: VS Code Extension and NPM Library Terminal 1 — Start the library-only watch build taon bw Wait for the initial library build to complete. Then start the VS Code debugger using the project's launch configuration. Each debugger start recreates the extension's menu options.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/CLI.md",
+    "headingId": "scenario-4-native-mobile-application-and-npm-library",
+    "headingTitle": "Scenario 4: Native Mobile Application and NPM Library",
+    "text": "Scenario 4: Native Mobile Application and NPM Library Use three terminals. Terminal 1 — Start the library watch build taon bw Wait for the initial library build to complete. Terminal 2 — Start the normal Angular development server taon an Wait for the development server to become available. Terminal 3 — Launch the native mobile application For Android: taon ra For iOS (macOS only): taon ri Both mobile targets reuse the same normal Angular development server, including its live reload functionality. You can run Android and iOS simultaneously in separate terminals on a suitably configured macOS machine. Native code or plugin changes may require restarting the corresponding taon run:* command.",
     "api": false
   },
   {
@@ -1580,7 +1692,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/docs/docs/CLI.md",
     "headingId": "11-quick-command-reference",
     "headingTitle": "11. Quick Command Reference",
-    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev — Unit tests (isomorphic, *.test.ts) taon test — Angular tests (frontend only, *.spec.ts ) taon spec — E2E (*.e2e.ts files) NOT READY YET taon e2e — Lint (all files in src) taon lint — Prettier (all files in src) taon prettier —",
+    "text": "11. Quick Command Reference | Category | Command | Alias | |---|---|---| | New project | taon new | — | | Development build | taon build | taon b | | Clean build | taon clear:build | taon cb | | Production build | taon build:prod | taon bp | | Watch build | taon build:watch | taon bw | | Application menu | taon app | — | | Web application | taon app:normal | taon an | | Cloudflare application | taon app:cloudflare | taon ac | | WebSQL application | taon app:websql | taon aw | | Electron application | taon app:electron | taon ae | | iOS application | taon run:ios | taon ri | | Android application | taon run:android | taon ra | | Release menu | taon release | taon r | | Automated release | taon auto:release | taon ar | | Global development link | taon link:global | — | | Branding | taon branding | — | | Code refactoring | taon refactor | — | | Add Cloudflare subproject | taon sub add | — | | Deploy Cloudflare subproject | taon sub deploy | — | | Local Cloudflare Worker | taon sub dev | — | | Unit tests (isomorphic, *.test.ts) | taon test | — | | Angular tests (frontend only, *.spec.ts ) | taon spec | — | | E2E (*.e2e.ts files) NOT READY YET | taon e2e | — | | Lint (all files in src) | taon lint | — | | Prettier (all files in src) | taon prettier | — |",
     "api": false
   },
   {
@@ -1665,6 +1777,111 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "smart-conventional-commits-branching",
     "headingTitle": "Smart Conventional Commits Branching",
     "text": "Smart Conventional Commits Branching Checkout branch + add changes + commit message + push branch Create special branches (with metadata inside name) that can be use later with command taon push to \"re-push\" changes and use matadata from branch name as commit message. fix Quick commit and push bugfix taon pfix JIRA-379089 JIRA-380320 proper counter message [my-lib] <=> git checkout -b bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message + git add + git commit -m \"fix(my-lib): proper counter message JIRA-379089 JIRA-380320\" + git push origin bugfix/JIRA-379089-JIRA-380320--my-lib--proper-counter-message taon pfix <=> taon pushfix <=> taon push:fix feature Quick commit and push feature taon pf JIRA-379089 JIRA-380320 admin notification [my-lib] <>=> git checkout -b feature/JIRA-379089-JIRA-380320--my-lib--admin-notification + git add + git commit -m \"feat(my-lib): admin notification JIRA-379089 JIRA-380320\" + git push origin feature/JIRA-379089-JIRA-380320--my-lib--admin-notification taon pf <=> taon pushfeature <=> taon push:feature chore Quick commit and push chore taon pc JIRA-379089 update deps <=> git checkout -b chore/JIRA-379089-update-deps + git add + git commit -m \"chore: update deps JIRA-379089\" + git push origin chore/JIRA-379089-update-deps taon pc <=> taon chore <=> taon pchore docs Quick commit and push docs update taon pd explained installation <=> git checkout -b docs/explained-installation + git add + git commit -m \"docs:explained installation\" + git push origin docs/explained-installation taon pd <=> taon pdocs test Quick commit and push tests update taon ptest admin permission new use case <=> git checkout -b test/admin-permission-new-use-case + git add + git commit -m \"test: admin permission new use case\" + git push origin test/admin-permission-new-use-case taon push:test <=> taon ptest <=> taon ptests styl Quick commit and push style update (formatting, linting etc.) taon pstyle proper project methods <=> git checkout -b style/proper-project-methods + git add + git commit -m \"style: proper project methods\" + git push origin style/proper-project-methods taon pstyl <=> taon pstyle refactor Quick commit and push code refactor taon pref new permission module <=> git checkout -b refactor/new-permission-module + git add + git commit -m \"refactor: new permission module\" + git push origin refactor/new-permission-module taon pref <=> taon prefactor release Quick commit and push release commit taon prelease <=> git checkout -b release/version-v1-2-3 + git add + git commit -m \"release: version v1.2.3\" + git push origin release/version-1-2-3 taon prel <=> taon prelase",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "mobile-development",
+    "headingTitle": "Mobile Development",
+    "text": "Mobile Development Taon supports mobile application development for both iOS and Android using Capacitor. Mobile development requires additional platform-specific tools, such as Xcode for iOS and Android Studio for Android. To verify that your development environment has all the required tools installed and configured correctly, run the following command: taon check",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "no-need-for-the-xcode-or-android-studio-gui",
+    "headingTitle": "No Need for the Xcode or Android Studio GUI",
+    "text": "No Need for the Xcode or Android Studio GUI Since Taon focuses on Capacitor-based WebView development, you can develop, build, and run your mobile applications directly from the Taon CLI without having to open Xcode or Android Studio during your everyday development workflow. This provides a clean and consistent development experience with a strong focus on TypeScript, allowing you to build mobile applications using the same technologies, tools, and patterns you already use for web development. Taon automatically handles the native configuration required by supported Capacitor plugins, so you don't have to manually modify native Android or iOS project files. You can focus entirely on your application's functionality while Taon takes care of the underlying native integration.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "mobile-development-commands",
+    "headingTitle": "Mobile Development Commands",
+    "text": "Mobile Development Commands Some commands are similar to their Capacitor counterparts, but they already handle the entire initialization process, including cap sync. Taon let's you develop mobile app without xcode, android-studio gui.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "run-an-android-or-ios-app-with-a-development-server",
+    "headingTitle": "Run an Android or iOS app with a development server",
+    "text": "Run an Android or iOS app with a development server",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "start-the-watch-build-and-the-standard-app-build",
+    "headingTitle": "Start the watch build and the standard app build",
+    "text": "Start the watch build and the standard app build In the first terminal, run: taon bw In the second terminal, run: taon an",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "build-and-install-the-native-app-with-the-development-server",
+    "headingTitle": "Build and install the native app with the development server",
+    "text": "Build and install the native app with the development server In the third terminal, run the command for your target platform. iOS taon run:ios Android taon run:android",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "open-xcode-or-android-studio",
+    "headingTitle": "Open Xcode or Android Studio",
+    "text": "Open Xcode or Android Studio Xcode taon open:ios Android Studio taon open:android",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "install-a-production-app-directly-on-a-device",
+    "headingTitle": "Install a production app directly on a device",
+    "text": "Install a production app directly on a device Use these commands to install an app that connects to your production domain without requiring a local development server. Make sure the following tasks are defined in your taon.json configuration: { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"android\", \"taskName\": \"android:install\", \"installLocally\": true, \"skipTagGitPush\": true, }, { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"ios\", \"taskName\": \"ios:install\", \"installLocally\": true, \"skipTagGitPush\": true, }, iOS taon ar ios:install Android taon ar android:install",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "build-a-release-for-the-app-store-or-google-play-store",
+    "headingTitle": "Build a release for the App Store or Google Play Store",
+    "text": "Build a release for the App Store or Google Play Store Make sure the following tasks are defined in your taon.json configuration: { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"android\", \"taskName\": \"android\", }, { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"ios\", \"taskName\": \"ios\", }, iOS (App Store) taon ar ios Android (Google Play Store) taon ar android",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "launch-an-ios-simulator-or-android-emulator",
+    "headingTitle": "Launch an iOS Simulator or Android Emulator",
+    "text": "Launch an iOS Simulator or Android Emulator taon open:device",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "retrieve-google-sign-in-configuration-details",
+    "headingTitle": "Retrieve Google Sign-In configuration details",
+    "text": "Retrieve Google Sign-In configuration details Before running these commands, use taon run:android or taon run:ios to generate or update the native project files. The following commands provide the information required to configure Google Sign-In in the Google Cloud Console. Android taon android:google iOS taon ios:google",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "view-debug-logs",
+    "headingTitle": "View debug logs",
+    "text": "View debug logs Android taon android:debug iOS taon ios:debug",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "platform-specific-commands",
+    "headingTitle": "Platform-specific commands",
+    "text": "Platform-specific commands",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "retrieve-the-android-signing-certificate-sha-1-fingerprint",
+    "headingTitle": "Retrieve the Android signing certificate SHA-1 fingerprint",
+    "text": "Retrieve the Android signing certificate SHA-1 fingerprint taon android:sha1",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/docs/docs/MOBILE-DEV.md",
+    "headingId": "retrieve-the-apple-developer-team-id",
+    "headingTitle": "Retrieve the Apple Developer Team ID",
+    "text": "Retrieve the Apple Developer Team ID taon ios:teamid",
     "api": false
   },
   {
@@ -1795,6 +2012,41 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "@taon-dev/session/README.md",
+    "headingId": "sign-in-with-apple",
+    "headingTitle": "Sign in with Apple",
+    "text": "Sign in with Apple Apple is another identity provider (TaonSessionIdentityProvider.APPLE) stored in TaonSessionUserIdentityEntity. Apple's stable sub claim is saved as providerUserId, and email claims are used only after the identity token has been verified. Short-lived authentication state is held in the existing SQL persistence layer using a generic session authentication-transaction entity; no Apple-specific identity or transaction entity is added. Apple sign-in is optional. When socialLogin.apple.enabled is not true, or the client ID for the current platform is missing, the Apple button is hidden, the Apple SDK is not loaded and the backend rejects Apple requests.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/README.md",
+    "headingId": "configuration",
+    "headingTitle": "Configuration",
+    "text": "Configuration provider.socialLogin.apple = { enabled: true, appleLoginServiceId: 'com.example.web', appleLoginBundleId: 'com.example.app', // appleRedirectUri: AUTOMATICALLY GENERATED BY TAON }; provider.linkSocialAccountEmail = true; Property Visibility Required Platforms enabled Public Yes All appleLoginServiceId (Services ID) Public Yes Web, Android appleLoginBundleId (Bundle ID) Public Yes Capacitor iOS appleRedirectUri (HTTPS return URL) Public No (auto generated) Web, Android The app's Taon environment config uses APPLE_LOGIN_CLIENT_ID, APPLE_LOGIN_CLIENT_ID_CAPACITOR_IOS and APPLE_LOGIN_REDIRECT_URI for the public values. The app decorator intentionally does not assign the backend-only Team ID, Key ID or private key; configure those directly on the server-side provider override. If you source them from Taon environment files, keep them in the angular-node-app environment only, not the shared or mobile environment. Use the existing encrypted-secret function syntax for the .p8 key: config: { APPLE_LOGIN_TEAM_ID: 'YOUR_TEAM_ID', APPLE_LOGIN_KEY_ID: 'YOUR_KEY_ID', APPLE_LOGIN_PRIVATE_KEY: () => '-----BEGIN PRIVATE KEY-----\\n...\\n-----END PRIVATE KEY-----', } Taon encrypts function-valued environment secrets. The private key remains a lazy backend-only function; Team ID and Key ID are also backend-only, but are ordinary configuration values. Do not copy these three fields into env.ts or a mobile artifact environment. Only the public client IDs and redirect URL are serialized for the frontend.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/README.md",
+    "headingId": "authentication-flow",
+    "headingTitle": "Authentication flow",
+    "text": "Authentication flow The backend creates a five-minute transaction bound to the app context, platform, client ID, operation (login or connect), and authenticated user/session for account linking. Its random state and nonce are stored as hashes in SQL. Web uses Apple's first-party JavaScript popup and returns the authorization code, state and (when available) an identity token to the backend. The backend exchanges the code at Apple's token endpoint using a short-lived ES256 client secret, validates the exchanged identity token, and checks state, audience, nonce and identity consistency. Native iOS uses Apple's AuthenticationServices flow through @capgo/capacitor-social-login and verifies its signed identity token directly; code exchange is not required. Android uses a first-party system-browser authorization URL with response_mode=form_post. Apple posts the code and state to the configured HTTPS appleRedirectUri, the backend exchanges and verifies the code, then redirects to the app with a short-lived one-time handoff code. Android must register the ${appId}://apple-auth URI scheme in its native intent filter so Capacitor's appUrlOpen listener can receive the handoff. This flow does not use the plugin's Firebase-hosted BroadcastChannel callback. Nonce and handoff consumption use conditional SQL updates, so concurrent requests can claim each transaction only once on Node.js and Cloudflare D1. Expired transactions are cleaned during creation, and transaction creation is rate-limited by caller IP. Cloudflare KV is not used for authentication single-use guarantees. Identity tokens, authorization codes, access/refresh tokens, generated client secrets and private keys are never logged or returned to the frontend. The backend verifies the RS256 signature against https://appleid.apple.com/auth/keys, issuer https://appleid.apple.com, exact expected audience, expiration, subject and transaction nonce. email_verified and is_private_email accept boolean true or string 'true'; missing or false values are unverified. Private relay detection also checks the address domain case-insensitively.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/README.md",
+    "headingId": "apple-developer-setup",
+    "headingTitle": "Apple Developer setup",
+    "text": "Apple Developer setup An Apple Developer Program membership is required for every scenario, including local testing. Publishing to the App Store is not required for web sign-in or for development builds installed from Xcode; it is only needed to distribute the iOS app to users. Register an App ID with the Sign in with Apple capability. Its Bundle ID is appleLoginBundleId. Register a Services ID and enable Sign in with Apple. Associate it with the primary App ID. This Services ID is appleLoginServiceId. Configure the website domain and the HTTPS return URL of the Services ID. The return URL is appleRedirectUri. Apple does not accept localhost or plain HTTP, so use an HTTPS tunnel for local testing. For Capacitor iOS, enable the Sign in with Apple capability for the app target and its provisioning profile. For Capacitor Android, use an HTTPS return URL handled by this backend's TaonSessionController.appleCallback endpoint. Register the app URI scheme in android/app/src/main/AndroidManifest.xml, for example: <intent-filter> <action android:name=\"android.intent.action.VIEW\" /> <category android:name=\"android.intent.category.DEFAULT\" /> <category android:name=\"android.intent.category.BROWSABLE\" /> <data android:scheme=\"com.example.app\" android:host=\"apple-auth\" /> </intent-filter> Replace com.example.app with the app ID configured in Taon. The Apple Services ID return URL must exactly match APPLE_LOGIN_REDIRECT_URI and the backend callback URL. Use an HTTPS development tunnel for local testing.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/README.md",
+    "headingId": "account-linking",
+    "headingTitle": "Account linking",
+    "text": "Account linking An existing Apple sub always resolves its original user, whatever the current email, a private relay email or no email at all. With linkSocialAccountEmail = true, a new Apple identity with a verified, non-private email joins the user that already owns the same verified email through any provider, in any login order. Matches with several users are rejected. Unverified emails are never linked automatically. Automatic linking trusts the verified email of every enabled provider, so enable it only for providers that verify email ownership. With linkSocialAccountEmail = false, identities are never linked by email. With Hide My Email, the private relay address is stored as a provider email but is never used to match another identity for automatic email linking, regardless of which provider signs in first. A new relay identity creates an independent user. To attach it to an existing user, sign in with the existing method and explicitly connect Apple in the profile. An Apple identity already assigned to another user cannot be connected, and the last sign-in method cannot be disconnected. If Apple does not return an email for a new identity, sign-in is rejected because no email is invented. Apple sends the email in the token for the first authorization and normally in later tokens as well, but it is only needed to create a new identity.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/README.md",
     "headingId": "protect-an-endpoint-with-session-middleware",
     "headingTitle": "Protect an endpoint with session middleware",
     "text": "Protect an endpoint with session middleware Add TaonSessionMiddleware to an endpoint that requires a signed-in user. Put it before inherited middleware so subsequent middleware can use the user and session IDs attached to the request. import { TaonSessionMiddleware } from '@taon-dev/session/src'; import { GET, Taon, TaonBaseController, TaonController } from 'taon/src'; @TaonController({ className: 'AccountController', }) export class AccountController extends TaonBaseController { @GET({ middlewares: ({ parentMiddlewares }) => ({ TaonSessionMiddleware, ...parentMiddlewares, }), }) me(): Taon.Response<string> { //#region @websqlFunc return async req => { return `User ID: ${req.userId}`; }; //#endregion } }",
@@ -1888,7 +2140,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
     "headingId": "session-metadata-and-lifecycle",
     "headingTitle": "Session metadata and lifecycle",
-    "text": "Session metadata and lifecycle New sessions capture the initiating request's user agent, resolved client IP, a browser/OS device label where recognizable, login time, last activity, expiry, identity ID, and authentication provider. Client IP resolution uses req.ip from Taon's runtime adapter, falling back to the connection's remote address. Session code does not independently trust forwarding headers. Configure the deployment's trusted proxy boundary correctly; Express and the Cloudflare adapter remain responsible for that boundary. Device labels and user agents are descriptive, not authentication evidence. Access tokens and refresh-token records reference the Session. Authenticated requests update activity, refresh extends expiry, and logout revokes the Session. Refresh cookies use / so logout receives them. Older tokens without a session reference remain supported until expiry.",
+    "text": "Session metadata and lifecycle New sessions capture the initiating request's user agent, resolved client IP, a browser/OS device label where recognizable, login time, last activity, expiry, identity ID, and authentication provider. Client IP resolution uses req.ip from Taon's runtime adapter, falling back to the connection's remote address. Session code does not independently trust forwarding headers. Configure the deployment's trusted proxy boundary correctly; Express and the Cloudflare adapter remain responsible for that boundary. Device labels and user agents are descriptive, not authentication evidence. Access tokens and refresh-token records reference the Session. Authenticated requests update activity, refresh extends expiry, and logout revokes the Session. Auth cookies use the Taon API context path. Older tokens without a session reference remain supported until expiry.",
+    "api": false
+  },
+  {
+    "filePath": "@taon-dev/session/src/lib/taon-session/taon-session.md",
+    "headingId": "account-deletion",
+    "headingTitle": "Account deletion",
+    "text": "Account deletion Authenticated users can permanently delete their own account through the profile. The endpoint requires the active session to have been created within the preceding five minutes; token refresh does not reset this window, so the user must sign in again when it has elapsed. Account deletion removes user identities, sessions, authentication transactions, notification recipients, role/group memberships, related audit events, refresh-token KV entries, and the User row. Database changes and the application hook run in one Taon transaction. The hook runs before the User is removed and receives the transaction-scoped EntityManager: async onDeleteAccount( user: TaonSessionUserEntity, manager: EntityManager, ): Promise<void> { // Delete application-owned database records through manager. } The default hook is empty. Application implementations should be safe to retry and should use the supplied manager for transactional database cleanup. Taon does not delete profile-picture files or revoke provider-side authorizations; social identities and their local authentication data are removed.",
     "api": false
   },
   {
@@ -2105,7 +2364,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/docs/architecture.md",
     "headingId": "build-and-run-a-standalone-project",
     "headingTitle": "Build and run a standalone project",
-    "text": "Build and run a standalone project The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the library watch build in one terminal. taon build:lib taon build:watch:lib Start the Node.js application in a second terminal (ng server). Taon watch build lib mode is needed when we want to see ng serve changes. taon app:normal For projects that support other runtime targets, the CLI also provides the following development commands. Command Target taon app:websql Browser-local WebSQL backend taon app:cloudflare Cloudflare Worker taon app:electron Electron taon app:normal Normal NodeJS See the CLI command guide.",
+    "text": "Build and run a standalone project The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the watch build in one terminal. taon build:watch (or single pass) taon build Start the Node.js application in a second terminal (ng server). Taon watch app and to see ng serve changes use command. taon app:normal For projects that support other runtime targets, the CLI also provides the following development commands. Command Target taon app:websql Browser-local WebSQL backend taon app:cloudflare Cloudflare Worker taon app:electron Electron taon app:normal Normal NodeJS See the CLI command guide.",
     "api": false
   },
   {
@@ -2113,6 +2372,76 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "further-reading",
     "headingTitle": "Further reading",
     "text": "Further reading Controllers Entities Migrations",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "asset-management-in-taon",
+    "headingTitle": "Asset Management in Taon",
+    "text": "Asset Management in Taon Taon provides built-in asset management for standalone projects, allowing developers to easily reference, discover, and share static assets across applications and libraries. Assets can include images, videos, audio files, JSON files, fonts, and other static resources. Asset paths are resolved automatically at build time, making asset references portable across Taon projects. Asset management is supported only in standalone Taon projects, not directly in container projects.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "asset-directory-structure",
+    "headingTitle": "Asset Directory Structure",
+    "text": "Asset Directory Structure Taon uses two dedicated asset locations: src/ ├── assets/ │ ├── images/ │ ├── videos/ │ ├── data/ │ └── shared/ │ ├── images/ │ └── icons/ Directory Purpose src/assets/ Assets used within the current project. src/assets/shared/ Assets that can be distributed and reused by other Taon projects. Shared assets are included in the published npm package alongside other generated package directories: my-package/ ├── assets/ ├── lib/ ├── browser/ ├── websql/ └── package.json",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "asset-api-overview",
+    "headingTitle": "Asset API Overview",
+    "text": "Asset API Overview Taon provides three functions for working with assets: Function Description Recursive Taon.asset() Resolves the URL of a single asset. — Taon.assetsFrom() Returns an array of resolved asset URLs from a directory. Yes Taon.assetsListFrom() Returns an array of asset filenames from a directory. No These functions are processed by the Taon build-time parser and replaced with their corresponding values during compilation.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "referencing-a-single-asset",
+    "headingTitle": "Referencing a Single Asset",
+    "text": "Referencing a Single Asset Use Taon.asset() to obtain the correct URL of an asset without manually constructing its final deployment path. @Component({ selector: 'app-logo', template: `<img [src]=\"logoUrl\" />`, }) export class LogoComponent { logoUrl = Taon.assets('/src/assets/images/logo.png'); } During compilation, Taon replaces: Taon.assets('src/assets/images/logo.png') With a resolved asset URL, for example: 'assets-for/my-package/images/logo.png' This allows developers to reference assets using their original source paths without depending on the final build directory structure.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "sharing-assets-across-projects",
+    "headingTitle": "Sharing Assets Across Projects",
+    "text": "Sharing Assets Across Projects Assets placed inside src/assets/shared/ are distributed with the published npm package and can be reused by other Taon projects. For example, move your logo to: src/assets/shared/images/logo.png And update the component: @Component({ selector: 'app-logo', template: `<img [src]=\"logoUrl\" />`, }) export class LogoComponent { logoUrl = Taon.assets('/src/assets/shared/images/logo.png'); } When another Taon project imports this component, it can simply use: <app-logo /> The referenced logo remains available without requiring the consuming project to manually copy or configure the asset. This is particularly useful for: Reusable UI components Shared design systems Component libraries Default images and icons Framework modules with built-in resources Branding shared across multiple applications",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "discovering-assets-in-a-directory",
+    "headingTitle": "Discovering Assets in a Directory",
+    "text": "Discovering Assets in a Directory Use Taon.assetsFrom() to retrieve an array of resolved asset URLs from a directory. The directory is scanned recursively at build time, including its nested directories. const images = Taon.assetsFrom('src/assets/images'); Example generated value: const images = [ 'assets/assets-for/my-package/images/pic1.png', 'assets/assets-for/my-package/images/pic2.png', 'assets/assets-for/my-package/images/gallery/pic3.png', ]; This is useful when working with collections of assets without maintaining a manual list of filenames.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "example-image-gallery",
+    "headingTitle": "Example: Image Gallery",
+    "text": "Example: Image Gallery export class GallerySliderComponent { images: GalleryImage[] = Taon.assetsFrom( 'src/assets/gallery-kolonie', ) .filter(f => !f.toLowerCase().endsWith('.mp4')) .map(src => ({ src, width: 1200, height: 800, })); } New assets added to the directory will automatically be included the next time the project is built.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "listing-asset-filenames",
+    "headingTitle": "Listing Asset Filenames",
+    "text": "Listing Asset Filenames Use Taon.assetsListFrom() when you only need filenames instead of resolved asset URLs. Unlike Taon.assetsFrom(), this function scans only the first level of the specified directory. Given the following directory structure: src/assets/users/ ├── user1.png ├── user2.png └── archived/ └── user3.png The following code: const filenames = Taon.assetsListFrom('src/assets/users'); Is replaced at build time with: const filenames = [ 'user1.png', 'user2.png', ]; Files inside nested directories are not included.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "build-time-asset-resolution",
+    "headingTitle": "Build-Time Asset Resolution",
+    "text": "Build-Time Asset Resolution Taon asset functions are evaluated during compilation rather than performing filesystem operations at runtime. Conceptually, the process works as follows: Source code ↓ Taon asset parser ↓ Asset path resolution / directory scanning ↓ Generated strings or arrays ↓ Compiled application This approach provides several benefits: No runtime filesystem access is required. No manual asset manifest is needed. Asset references remain portable across Taon projects. Shared assets can be distributed through npm packages. Asset collections are automatically generated during compilation. Use static string paths when calling asset functions so that the Taon parser can resolve them at build time.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/assets.md",
+    "headingId": "best-practices",
+    "headingTitle": "Best Practices",
+    "text": "Best Practices To copy assets relative path use VSCode right click Copy Relative Path and remember to add / at the beginning like this /src/assets/images/logo.png (istead just src/assets...) Use Taon.asset() instead of hardcoding generated asset URLs. Keep application-specific assets inside src/assets/. Place assets required by reusable components and libraries inside src/assets/shared/. Use Taon.assetsFrom() for galleries, media collections, and recursively discovered resources. Use Taon.assetsListFrom() when only filenames are required. Rebuild the project after adding, removing, or renaming assets. By handling asset resolution at build time, Taon makes static resources an integral part of reusable TypeScript applications and libraries.",
     "api": false
   },
   {
@@ -2511,14 +2840,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "taon-migrations",
     "headingTitle": "Taon Migrations",
-    "text": "Taon Migrations Taon provides a database migration system built on top of TypeORM, supporting both traditional Node.js backends and WebSQL browser backends . Migration classes are generated automatically, can be shared between Taon projects, and can be versioned in Git alongside application code. Migrations can be executed locally or integrated into CI/CD workflows to keep database schemas synchronized with application changes.",
+    "text": "Taon Migrations Taon provides a database migration system built on top of TypeORM, supporting Node.js backends, WebSQL browser backends, and Cloudflare Workers with D1. Migration classes are generated automatically, can be shared between Taon projects, and can be versioned in Git alongside application code. Migrations can be executed locally or integrated into CI/CD workflows to keep database schemas synchronized with application changes.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "1-migration-workflow",
     "headingTitle": "1. Migration Workflow",
-    "text": "1. Migration Workflow The typical migration workflow is: DATABASE SCHEMA CHANGE │ ▼ CREATE MIGRATION │ ▼ IMPLEMENT up() IMPLEMENT down() │ ▼ REVIEW & ENABLE │ ▼ RUN MIGRATIONS │ ┌───────────┴───────────┐ │ │ ▼ ▼ NODE.JS BACKEND WEBSQL BACKEND │ │ ▼ ▼ SQL DATABASE BROWSER DATABASE Taon manages migration discovery and execution through its context system. Each migration belongs to a specific Taon context, allowing applications with multiple contexts to manage their database changes independently.",
+    "text": "1. Migration Workflow The typical migration workflow is: Database schema change ↓ Create migration ↓ Implement up() and down() using explicit SQL ↓ Review and enable ↓ Collect ordered SQL statements ↓ Execute against the target database ├── Node.js backend ├── WebSQL browser backend └── Cloudflare Workers / D1 Taon manages migration discovery and execution through its context system. Each migration belongs to a specific Taon context, allowing applications with multiple contexts to manage their database changes independently.",
     "api": false
   },
   {
@@ -2546,35 +2875,63 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "migration-safety",
     "headingTitle": "Migration Safety",
-    "text": "Migration Safety Newly generated migrations are disabled by default. isReadyToRun(): boolean { return false; } After implementing and reviewing the migration, enable it: isReadyToRun(): boolean { return true; } This prevents incomplete migration classes from being executed accidentally.",
+    "text": "Migration Safety Newly generated migrations are disabled by default. isReadyToRun(): boolean { return false; } After implementing and reviewing the migration, remove the generated isReadyToRun() override to enable it, as instructed in the generated template. This prevents incomplete migration classes from being executed accidentally.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "4-writing-migrations",
     "headingTitle": "4. Writing Migrations",
-    "text": "4. Writing Migrations Taon migrations extend TaonBaseMigration and use TypeORM's QueryRunner API. Each migration implements two methods: up() — applies the database changes. down() — reverses the changes when the migration is reverted. Use TypeORM's QueryRunner methods for schema operations such as creating tables, adding columns, and modifying indexes. Raw SQL can be used when the TypeORM API does not support a required operation.",
+    "text": "4. Writing Migrations Taon migrations extend TaonBaseMigration and follow a mandatory SQL-only migration contract across all supported execution environments. up() applies database changes. down() reverses database changes where possible. Both methods receive Pick<QueryRunner, 'query'>. Only queryRunner.query() may be used to perform database operations. TypeORM schema manipulation methods are no longer supported in Taon migrations.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "why-explicit-sql-is-mandatory",
+    "headingTitle": "Why explicit SQL is mandatory",
+    "text": "Why explicit SQL is mandatory Taon collects the ordered SQL statements before executing them against the target database. In particular, Cloudflare D1 migrations may be collected without access to the actual database. Every query must therefore be discoverable during collection, in exactly the order in which it will execute.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "mandatory-rules-for-developers-and-ai-coding-agents",
+    "headingTitle": "Mandatory rules for developers and AI coding agents",
+    "text": "Mandatory rules for developers and AI coding agents Write every schema and data change as explicit SQL. Use sequential, awaited queryRunner.query() calls, preferably one SQL statement per call. Do not use TypeScript or JavaScript conditions, ternary expressions, loops, early returns, or exception handling to control which queries are collected. Do not use hasTable(), hasColumn(), createTable(), addColumn(), dropColumn(), or other TypeORM schema manipulation or introspection methods. Do not inject repositories, use entity managers, or perform database operations outside queryRunner.query(). Do not inspect query results to construct or select subsequent queries. Do not depend on external services, runtime database state, random values, or environment-dependent SQL generation. Use literal SQL or deterministic template literals with stable identifiers, such as names obtained from ClassHelpers.getName(). Apply these rules equally to up() and down(). These are requirements, not optional best practices. AI coding agents must not generate legacy TypeORM migration patterns.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "example-migration",
-    "headingTitle": "Example Migration",
-    "text": "Example Migration @TaonMigration({ className: 'MainContext_1735315075962_firstMigration', }) export class MainContext_1735315075962_firstMigration extends TaonBaseMigration { anyTaonRepository = this.inject(AnyTaonRepository); isReadyToRun(): boolean { return true; } async up(queryRunner: QueryRunner): Promise<void> { await queryRunner.addColumn( 'users', new TableColumn({ name: 'displayName', type: 'varchar', isNullable: true, }), ); } async down(queryRunner: QueryRunner): Promise<void> { await queryRunner.dropColumn('users', 'displayName'); } }",
+    "headingTitle": "Example migration",
+    "text": "Example migration @TaonMigration({ className: 'MainContext_1735315075962_firstMigration', }) export class MainContext_1735315075962_firstMigration extends TaonBaseMigration { // Remove this method after implementing and reviewing the migration. public isReadyToRun(): boolean { return false; } async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { await queryRunner.query(` ALTER TABLE \"users\" ADD COLUMN \"displayName\" TEXT; `); await queryRunner.query(` CREATE INDEX IF NOT EXISTS \"idx_users_displayName\" ON \"users\" (\"displayName\"); `); } async down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { await queryRunner.query(` DROP INDEX IF EXISTS \"idx_users_displayName\"; `); await queryRunner.query(` ALTER TABLE \"users\" DROP COLUMN \"displayName\"; `); } }",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
-    "headingId": "injecting-taon-repositories",
-    "headingTitle": "Injecting Taon Repositories",
-    "text": "Injecting Taon Repositories Migrations can access Taon repositories using this.inject(). userRepository = this.inject(UserRepository); This can be useful for data transformations requiring application-level logic. For schema changes, prefer working directly with QueryRunner to keep the migration explicit and predictable.",
+    "headingId": "resolving-class-names-with-classhelpers",
+    "headingTitle": "Resolving class names with ClassHelpers",
+    "text": "Resolving class names with ClassHelpers Use ClassHelpers.getName() to obtain the unique Taon class name from a class constructor or an instance. import { ClassHelpers } from 'taon/src'; const className = ClassHelpers.getName(UserEntity); // An existing instance is also supported: // ClassHelpers.getName(userEntityInstance); When an entity's database table name matches its Taon class name, this helper can be used to build SQL queries deterministically: async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { const tableName = ClassHelpers.getName(UserEntity); await queryRunner.query(` ALTER TABLE \"${tableName}\" ADD COLUMN \"avatar\" TEXT; `); } async down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> { const tableName = ClassHelpers.getName(UserEntity); await queryRunner.query(` ALTER TABLE \"${tableName}\" DROP COLUMN \"avatar\"; `); } UserEntity represents an existing imported entity class in your project. The helper resolves a class name, not arbitrary database metadata. If the entity uses a custom table name, use the actual table name instead. Keep historical migration identifiers stable: renaming an entity must not silently change the SQL of an existing migration. Use trusted, valid SQL identifiers; escape embedded double quotes if applicable.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
-    "headingId": "transactions",
-    "headingTitle": "Transactions",
-    "text": "Transactions Generated migration templates include transaction handling. Preserve the generated transaction behavior when modifying migration code: BEGIN TRANSACTION │ ▼ EXECUTE up() │ ┌───┴───┐ │ │ SUCCESS ERROR │ │ ▼ ▼ COMMIT ROLLBACK Database engines may differ in their support for transactional schema changes. Always test migrations against the target database.",
+    "headingId": "sql-conditions-are-allowed",
+    "headingTitle": "SQL conditions are allowed",
+    "text": "SQL conditions are allowed The restriction applies to TypeScript/JavaScript control flow, not SQL expressions. The database may evaluate conditions at execution time using WHERE, CASE WHEN, EXISTS, NOT EXISTS, ON CONFLICT, and supported conditional DDL syntax. await queryRunner.query(` UPDATE \"users\" SET \"displayName\" = 'Anonymous' WHERE \"displayName\" IS NULL; `); All SQL statements must still be collected regardless of the database state.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "idempotency-and-sqlite-limitations",
+    "headingTitle": "Idempotency and SQLite limitations",
+    "text": "Idempotency and SQLite limitations Prefer idempotent statements where supported, such as CREATE TABLE IF NOT EXISTS, CREATE INDEX IF NOT EXISTS, DROP TABLE IF EXISTS, and DROP INDEX IF EXISTS. Individual statements are not required to be idempotent. SQLite and Cloudflare D1 do not support ALTER TABLE ADD COLUMN IF NOT EXISTS or ALTER TABLE DROP COLUMN IF EXISTS. Use valid unconditional statements and rely on Taon's migration tracking to avoid rerunning completed migrations. Do not introduce JavaScript conditions to compensate for unsupported SQL syntax. Complex schema changes may require creating a replacement table, copying data, dropping the old table, and renaming the replacement. Preserve constraints, indexes, triggers, and foreign-key relationships as appropriate. Test the full sequence against the target database engine and version.",
+    "api": false
+  },
+  {
+    "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
+    "headingId": "transactions-and-execution-safety",
+    "headingTitle": "Transactions and execution safety",
+    "text": "Transactions and execution safety Transaction handling belongs to Taon's migration execution layer, not individual migration methods. Do not add manual transaction commands to migration SQL unless explicitly supported by the target execution mechanism. Atomic execution and migration tracking are important because not all SQL statements can safely be executed twice. A failed or partially applied migration must not be blindly retried. Review the database state and migration history before recovery. A down() method can reverse schema changes, but cannot necessarily restore deleted data. Review destructive operations and back up important data before production execution or rollback.",
     "api": false
   },
   {
@@ -2644,7 +3001,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "schema-migrations-vs-raw-data-snapshots",
     "headingTitle": "Schema Migrations vs. Raw Data Snapshots",
-    "text": "Schema Migrations vs. Raw Data Snapshots Feature Schema migrations Raw migrations / snapshots Main purpose Evolve database structure Save and restore database contents Implementation TypeORM migration classes Sudo backoffice Version control Migration source files Exported snapshot files Typical use Production schema evolution Development data restoration Reversible Through down() when implemented Through restoring a suitable snapshot",
+    "text": "Schema Migrations vs. Raw Data Snapshots Feature Schema migrations Raw migrations / snapshots Main purpose Evolve database structure Save and restore database contents Implementation SQL-only Taon migration classes Sudo backoffice Version control Migration source files Exported snapshot files Typical use Production schema evolution Development data restoration Reversible Through down() when implemented Through restoring a suitable snapshot",
     "api": false
   },
   {
@@ -2693,14 +3050,14 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "11-recommended-practices",
     "headingTitle": "11. Recommended Practices",
-    "text": "11. Recommended Practices Keep migrations in version control. Migration history should evolve alongside application code. Review generated migrations before enabling them. Generated classes start with isReadyToRun() returning false for a reason. Implement both up() and down(). Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed. Prefer TypeORM's QueryRunner API. Use raw SQL when necessary and account for database-specific behavior. Test migrations in both Node.js and WebSQL when targeting both runtimes. Shared migration classes do not guarantee identical database engine behavior. Use persistent database mode when data matters. Avoid destructive database recreation outside disposable development environments. Use Sudo snapshots for development data. Schema migrations and database snapshots solve different problems. Integrate migrations into release workflows. Validate database changes before deploying application code that depends on them.",
+    "text": "11. Recommended Practices Keep migrations in version control. Migration history should evolve alongside application code. Review generated migrations before enabling them. Generated classes start with isReadyToRun() returning false for a reason. Implement both up() and down(). Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed. Use explicit SQL exclusively. Follow the SQL-only migration contract in both up() and down(). Test migrations against every target runtime. Node.js, WebSQL and Cloudflare D1 may differ in supported SQL syntax and transaction behavior. Use persistent database mode when data matters. Avoid destructive database recreation outside disposable development environments. Use Sudo snapshots for development data. Schema migrations and database snapshots solve different problems. Integrate migrations into release workflows. Validate database changes before deploying application code that depends on them.",
     "api": false
   },
   {
     "filePath": "isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.md",
     "headingId": "summary",
     "headingTitle": "Summary",
-    "text": "Summary Taon migrations provide a unified way to manage database evolution across Node.js and browser-based WebSQL applications. The migration system integrates with Taon's context architecture, supports reusable migration classes, and can participate in automated build and deployment workflows. One migration architecture. Multiple execution environments. Consistent database evolution.",
+    "text": "Summary Taon migrations provide a unified way to manage database evolution across Node.js, browser-based WebSQL, and Cloudflare D1 applications. The migration system integrates with Taon's context architecture, supports reusable migration classes, and can participate in automated build and deployment workflows. One migration architecture. Explicit SQL. Multiple execution environments. Consistent database evolution.",
     "api": false
   },
   {
@@ -3715,7 +4072,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "taon/README.md",
     "headingId": "supported-application-and-library-types",
     "headingTitle": "Supported application and library types",
-    "text": "Supported application and library types Technology Supported artifacts / capabilities Status TypeScript Isomorphic libraries, backends and frontends, CLI-s ✅ Ready Angular Angular libraries, web applications and PWAs ✅ Ready Node.js Backends deployable to any server with a single command (Taon Cloud) 🧪 Local proof of concept Cloudflare Workers Serverless backends deployable with a single command ✅ Ready Electron Cross-platform desktop applications ✅ Ready Capacitor Cross-platform mobile applications 🚧 Not ready yet Visual Studio Code / VSCodium Editor extensions ✅ Ready",
+    "text": "Supported application and library types Technology Supported artifacts / capabilities Status TypeScript Isomorphic libraries, backends and frontends, CLI-s ✅ Ready Angular Angular libraries, web applications and PWAs ✅ Ready Node.js Backends deployable to any server with a single command (Taon Cloud) 🧪 Local proof of concept Cloudflare Workers Serverless backends deployable with a single command ✅ Ready Electron Cross-platform desktop applications ✅ Ready Capacitor Cross-platform mobile applications ✅ Ready Visual Studio Code / VSCodium Editor extensions ✅ Ready",
     "api": false
   },
   {
@@ -4569,7 +4926,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "2-supported-build-artifacts",
     "headingTitle": "2. Supported Build Artifacts",
-    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. Artifact Entry point NPM library ./src/lib/index.ts CLI tool ./src/cli.ts Angular / Node.js application ./src/app.ts Electron desktop application ./src/app.electron.ts VS Code extension ./src/app.vscode.ts Mobile application (planned) ./src/app.mobile.ts A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
+    "text": "2. Supported Build Artifacts Taon can produce multiple artifact types from a shared project architecture. | Artifact | Entry point | |---|---| | NPM library | ./src/lib/index.ts | | CLI tool | ./src/cli.ts | | Angular / Node.js application | ./src/app.ts | | Electron desktop application | ./src/app.electron.ts | | VS Code extension | ./src/app.vscode.ts | | Mobile application (Android / iOS) | Angular application served by ./src/app.ts | A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application.",
     "api": false
   },
   {
@@ -4632,7 +4989,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "application-commands",
     "headingTitle": "Application Commands",
-    "text": "Application Commands Command Alias Purpose taon app:normal taon an Run Angular development server with Node.js backend taon app:cloudflare taon ac Run application with local Cloudflare backend development taon app:websql taon aw Run application in browser-based WebSQL mode taon app:electron taon ae Run Electron desktop application",
+    "text": "Application Commands | Command | Alias | Purpose | |---|---|---| | taon app:normal | taon an | Run Angular development server with Node.js backend | | taon app:cloudflare | taon ac | Run application with local Cloudflare backend development | | taon app:websql | taon aw | Run application in browser-based WebSQL mode | | taon app:electron | taon ae | Run Electron desktop application |",
     "api": false
   },
   {
@@ -4665,6 +5022,13 @@ export const TaonDev__DocsDocsIndexData = [
   },
   {
     "filePath": "tnp/docs/COMMANDS.md",
+    "headingId": "native-mobile-development-android-and-ios",
+    "headingTitle": "Native Mobile Development (Android and iOS)",
+    "text": "Native Mobile Development (Android and iOS) Taon uses Capacitor to run the existing Angular application inside a native mobile application. Command Alias Purpose taon run:android taon ra Build and launch the Android application taon run:ios taon ri Build and launch the iOS application Unlike taon app:* commands, taon run:* commands do not start a separate Angular development server. They automatically detect the port assigned to the running taon app:normal development server and configure the native application to connect to it. Taon automatically prepares native project files, synchronizes Capacitor plugins and configuration, builds the native application, and launches it on the selected emulator or simulator. No manual Capacitor commands are required. Android development requires an Android SDK, JDK and configured emulator. iOS development requires macOS with Xcode and an available simulator.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "5-recommended-development-workflows",
     "headingTitle": "5. Recommended Development Workflows",
     "text": "5. Recommended Development Workflows For workflows involving both an application and a reusable library, build the library before starting the application.",
@@ -4689,6 +5053,13 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "scenario-3-vs-code-extension-and-npm-library",
     "headingTitle": "Scenario 3: VS Code Extension and NPM Library",
     "text": "Scenario 3: VS Code Extension and NPM Library Terminal 1 — Start the library-only watch build taon bw Wait for the initial library build to complete. Then start the VS Code debugger using the project's launch configuration. Each debugger start recreates the extension's menu options.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/COMMANDS.md",
+    "headingId": "scenario-4-native-mobile-application-and-npm-library",
+    "headingTitle": "Scenario 4: Native Mobile Application and NPM Library",
+    "text": "Scenario 4: Native Mobile Application and NPM Library Use three terminals. Terminal 1 — Start the library watch build taon bw Wait for the initial library build to complete. Terminal 2 — Start the normal Angular development server taon an Wait for the development server to become available. Terminal 3 — Launch the native mobile application For Android: taon ra For iOS (macOS only): taon ri Both mobile targets reuse the same normal Angular development server, including its live reload functionality. You can run Android and iOS simultaneously in separate terminals on a suitably configured macOS machine. Native code or plugin changes may require restarting the corresponding taon run:* command.",
     "api": false
   },
   {
@@ -4814,7 +5185,7 @@ export const TaonDev__DocsDocsIndexData = [
     "filePath": "tnp/docs/COMMANDS.md",
     "headingId": "11-quick-command-reference",
     "headingTitle": "11. Quick Command Reference",
-    "text": "11. Quick Command Reference Category Command Alias New project taon new — Development build taon build taon b Clean build taon clear:build taon cb Production build taon build:prod taon bp Watch build taon build:watch taon bw Application menu taon app — Web application taon app:normal taon an Cloudflare application taon app:cloudflare taon ac WebSQL application taon app:websql taon aw Electron application taon app:electron taon ae Release menu taon release taon r Automated release taon auto:release taon ar Global development link taon link:global — Branding taon branding — Code refactoring taon refactor — Add Cloudflare subproject taon sub add — Deploy Cloudflare subproject taon sub deploy — Local Cloudflare Worker taon sub dev — Unit tests (isomorphic, *.test.ts) taon test — Angular tests (frontend only, *.spec.ts ) taon spec — E2E (*.e2e.ts files) NOT READY YET taon e2e — Lint (all files in src) taon lint — Prettier (all files in src) taon prettier —",
+    "text": "11. Quick Command Reference | Category | Command | Alias | |---|---|---| | New project | taon new | — | | Development build | taon build | taon b | | Clean build | taon clear:build | taon cb | | Production build | taon build:prod | taon bp | | Watch build | taon build:watch | taon bw | | Application menu | taon app | — | | Web application | taon app:normal | taon an | | Cloudflare application | taon app:cloudflare | taon ac | | WebSQL application | taon app:websql | taon aw | | Electron application | taon app:electron | taon ae | | iOS application | taon run:ios | taon ri | | Android application | taon run:android | taon ra | | Release menu | taon release | taon r | | Automated release | taon auto:release | taon ar | | Global development link | taon link:global | — | | Branding | taon branding | — | | Code refactoring | taon refactor | — | | Add Cloudflare subproject | taon sub add | — | | Deploy Cloudflare subproject | taon sub deploy | — | | Local Cloudflare Worker | taon sub dev | — | | Unit tests (isomorphic, *.test.ts) | taon test | — | | Angular tests (frontend only, *.spec.ts ) | taon spec | — | | E2E (*.e2e.ts files) NOT READY YET | taon e2e | — | | Lint (all files in src) | taon lint | — | | Prettier (all files in src) | taon prettier | — |",
     "api": false
   },
   {
@@ -4850,6 +5221,97 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "4-super-easy-realtime-sockets-communication",
     "headingTitle": "4. Super easy realtime / sockets communication",
     "text": "4. Super easy realtime / sockets communication Real-time communication as simple as possible! React to entity changes (or custom events) more easily than ever before! app.ts (imports) import { Taon, TaonBaseContext } from 'taon/src'; import { Observable, Subject, debounce, debounceTime, map, of, scan, } from 'rxjs'; import { CLIENT_DEV_NORMAL_APP_PORT, CLIENT_DEV_WEBSQL_APP_PORT, HOST_BACKEND_PORT, } from './app.hosts'; import { Helpers } from 'tnp-core/src'; import { _ } from 'tnp-core/src'; import { UntilDestroy, untilDestroyed } from '@ngneat/until-destroy'; //#region @browser import { Component, inject, Injectable } from '@angular/core'; import { CommonModule } from '@angular/common'; //#endregion app.ts (constants) const host = 'http://localhost:' + HOST_BACKEND_PORT; const frontendHost = 'http://localhost:' + (Helpers.isWebSQL ? CLIENT_DEV_WEBSQL_APP_PORT : CLIENT_DEV_NORMAL_APP_PORT); const saveNewUserEventKey = 'saveNewUserEventKey'; app.ts (angular component + module) //#region @browser @Component({ template: `hello from realtime subscribers<br /> <br /> <button (click)=\"saveNewUser()\">save new user</button> <br />`, standalone: false, }) @UntilDestroy() export class RealtimeClassSubscriberComponent { $destroy = new Subject(); readonly messages$: Observable<string[]> = of([]); saveNewUser() { UserContext.realtime.client.triggerCustomEvent( saveNewUserEventKey, ); } ngOnInit(): void { console.log('realtime client subscribers start listening!'); UserContext.realtime.client .listenChangesEntityTable(UserEntity) .pipe(untilDestroyed(this), debounceTime(1000)) .subscribe(message => { console.log('realtime message from class subscriber ', message); }); } } //#endregion //#region @browser @NgModule({ exports: [RealtimeClassSubscriberComponent], imports: [CommonModule], declarations: [RealtimeClassSubscriberModule], }) export class SingleFileModule {} //#endregion app.ts (user entity) @TaonEntity({ className: 'UserEntity', }) export class UserEntity extends TaonBaseEntity { //#region @websql @PrimarGeneratedColumn() //#endregion id: number; //#region @websql @StringColumn() //#endregion name: string; } app.ts (user subscriber) @TaonSubscriber({ className: 'RealtimeClassSubscriber', }) export class RealtimeClassSubscriber extends Taon.Base.SubscriberForEntity { listenTo() { return UserEntity; } afterInsert(entity: any) { console.log(`AFTER INSERT: `, entity); UserContext.realtime.server.triggerEntityTableChanges(UserEntity); } } app.ts (user controller) @TaonController({ className: 'RealtimeUserController', }) export class RealtimeUserController extends TaonBaseCrudController<UserEntity> { entityClassResolveFn = () => UserEntity; realtimeClassSubscriber = this.inject(RealtimeClassSubscriber); async initExampleDbData() { //#region @websql await this.saveNewUser(); //#endregion } async saveNewUser() { //#region @websqlFunc const counterUser = await this.db.count(); await this.db.save( _.merge(new UserEntity(), { name: 'user' + (counterUser + 1) }), ); Helpers.info(`new user${counterUser + 1} saved.`); //#endregion } } app.ts (user context + start function) var UserContext = Taon.createContext(() => ({ host, frontendHost, contextName: 'UserContext', contexts: { TaonBaseContext }, controllers: { RealtimeUserController }, subscribers: { RealtimeClassSubscriber }, entities: { RealtimeUserEntity: UserEntity }, database: true, logs: { realtime: true, // db: true, // framework: true, }, })); async function start() { const userContext = await UserContext.initialize(); const realtimeUserController = userContext.getClassInstance(RealtimeUserController); //#region @websql UserContext.realtime.server .listenChangesCustomEvent(saveNewUserEventKey) .subscribe(async () => { console.log('save new user event'); await realtimeUserController.saveNewUser(); }); //#endregion } export default start;",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "mobile-development-commands",
+    "headingTitle": "Mobile Development Commands",
+    "text": "Mobile Development Commands Some commands are similar to their Capacitor counterparts, but they already handle the entire initialization process, including cap sync. Taon let's you develop mobile app without xcode, android-studio gui.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "run-an-android-or-ios-app-with-a-development-server",
+    "headingTitle": "Run an Android or iOS app with a development server",
+    "text": "Run an Android or iOS app with a development server",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "start-the-watch-build-and-the-standard-app-build",
+    "headingTitle": "Start the watch build and the standard app build",
+    "text": "Start the watch build and the standard app build In the first terminal, run: taon bw In the second terminal, run: taon an",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "build-and-install-the-native-app-with-the-development-server",
+    "headingTitle": "Build and install the native app with the development server",
+    "text": "Build and install the native app with the development server In the third terminal, run the command for your target platform. iOS taon run:ios Android taon run:android",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "open-xcode-or-android-studio",
+    "headingTitle": "Open Xcode or Android Studio",
+    "text": "Open Xcode or Android Studio Xcode taon open:ios Android Studio taon open:android",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "install-a-production-app-directly-on-a-device",
+    "headingTitle": "Install a production app directly on a device",
+    "text": "Install a production app directly on a device Use these commands to install an app that connects to your production domain without requiring a local development server. Make sure the following tasks are defined in your taon.json configuration: { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"android\", \"taskName\": \"android:install\", \"installLocally\": true, \"skipTagGitPush\": true, }, { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"ios\", \"taskName\": \"ios:install\", \"installLocally\": true, \"skipTagGitPush\": true, }, iOS taon ar ios:install Android taon ar android:install",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "build-a-release-for-the-app-store-or-google-play-store",
+    "headingTitle": "Build a release for the App Store or Google Play Store",
+    "text": "Build a release for the App Store or Google Play Store Make sure the following tasks are defined in your taon.json configuration: { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"android\", \"taskName\": \"android\", }, { \"artifactName\": \"mobile-app\", \"askUserBeforeFinalAction\": false, \"envName\": \"prod\", \"releaseType\": \"manual-taon\", \"targetMobile\": \"ios\", \"taskName\": \"ios\", }, iOS (App Store) taon ar ios Android (Google Play Store) taon ar android",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "launch-an-ios-simulator-or-android-emulator",
+    "headingTitle": "Launch an iOS Simulator or Android Emulator",
+    "text": "Launch an iOS Simulator or Android Emulator taon open:device",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "retrieve-google-sign-in-configuration-details",
+    "headingTitle": "Retrieve Google Sign-In configuration details",
+    "text": "Retrieve Google Sign-In configuration details Before running these commands, use taon run:android or taon run:ios to generate or update the native project files. The following commands provide the information required to configure Google Sign-In in the Google Cloud Console. Android taon android:google iOS taon ios:google",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "view-debug-logs",
+    "headingTitle": "View debug logs",
+    "text": "View debug logs Android taon android:debug iOS taon ios:debug",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "platform-specific-commands",
+    "headingTitle": "Platform-specific commands",
+    "text": "Platform-specific commands",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "retrieve-the-android-signing-certificate-sha-1-fingerprint",
+    "headingTitle": "Retrieve the Android signing certificate SHA-1 fingerprint",
+    "text": "Retrieve the Android signing certificate SHA-1 fingerprint taon android:sha1",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/MOBILE_DEV_COMMANDS.md",
+    "headingId": "retrieve-the-apple-developer-team-id",
+    "headingTitle": "Retrieve the Apple Developer Team ID",
+    "text": "Retrieve the Apple Developer Team ID taon ios:teamid",
     "api": false
   },
   {
@@ -5067,6 +5529,41 @@ export const TaonDev__DocsDocsIndexData = [
     "headingId": "which-platform-fits-your-project",
     "headingTitle": "Which platform fits your project?",
     "text": "Which platform fits your project? Choose Taon when a development team needs a custom TypeScript application with control over the public site, APIs, permissions, and workflows. The team owns the integration, deployment, and maintenance. Choose WordPress when publishing is the main job and editors need an established CMS and theme ecosystem. Add WooCommerce when the site also needs a store. Choose PrestaShop when running a store is the main job and its built-in catalog, stock, and order workflows cover most of your requirements.",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/TROUBLESHOOTING.md",
+    "headingId": "troubleshooting",
+    "headingTitle": "Troubleshooting",
+    "text": "Troubleshooting",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/TROUBLESHOOTING.md",
+    "headingId": "1-syncing-project-build-fails",
+    "headingTitle": "1. Syncing project build fails",
+    "text": "1. Syncing project build fails taon cloud --restart",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/TROUBLESHOOTING.md",
+    "headingId": "2-ui-changes-not-reflected",
+    "headingTitle": "2. UI changes not reflected",
+    "text": "2. UI changes not reflected Restart ng build taon app:normal or any taon app:(normal|cloudflare|electron)",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/TROUBLESHOOTING.md",
+    "headingId": "3-mobile-development-commands-fails",
+    "headingTitle": "3. Mobile development commands fails",
+    "text": "3. Mobile development commands fails Check your environment taon check",
+    "api": false
+  },
+  {
+    "filePath": "tnp/docs/TROUBLESHOOTING.md",
+    "headingId": "4-i-want-to-clear-whole-db-on-cloudflare-worker-with-my-new-deploy",
+    "headingTitle": "4. I want to clear whole db on cloudflare worker with my new deploy",
+    "text": "4. I want to clear whole db on cloudflare worker with my new deploy This will do clear deployment. Task name cloudflare:prod may be different. taon ar cloudflare:prod --release.clearDb",
     "api": false
   },
   {

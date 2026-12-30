@@ -14,6 +14,7 @@
         "BUILD_BASE_HREF",
         "PROJECT_NPM_NAME",
         "CURRENT_PACKAGE_TAON_VERSION",
+        "CURRENT_TAON_ANGULAR_VERSION_NUM",
         "CURRENT_PACKAGE_VERSION"
       ],
       "symbolIds": [
@@ -22,6 +23,7 @@
         "src/lib/build-info._auto-generated_.ts#BUILD_BASE_HREF",
         "src/lib/build-info._auto-generated_.ts#PROJECT_NPM_NAME",
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_TAON_VERSION",
+        "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM",
         "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION"
       ]
     },
@@ -301,6 +303,39 @@
       "value": "'v21'",
       "taonCategory": "other"
     },
+    "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM": {
+      "id": "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "name": "CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "kind": "variable",
+      "fileId": "src/lib/build-info._auto-generated_.ts",
+      "locations": [
+        {
+          "fileId": "src/lib/build-info._auto-generated_.ts",
+          "line": 25,
+          "column": 14
+        }
+      ],
+      "exported": true,
+      "exportPaths": [
+        "src/lib/build-info._auto-generated_.ts"
+      ],
+      "docs": {
+        "description": "Taon angular version number for package",
+        "tags": []
+      },
+      "decorators": [],
+      "modifiers": [],
+      "typeParameters": [],
+      "heritage": [],
+      "members": [],
+      "signatures": [],
+      "type": {
+        "text": "21",
+        "symbolIds": []
+      },
+      "value": "21",
+      "taonCategory": "other"
+    },
     "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION": {
       "id": "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_VERSION",
       "name": "CURRENT_PACKAGE_VERSION",
@@ -309,7 +344,7 @@
       "locations": [
         {
           "fileId": "src/lib/build-info._auto-generated_.ts",
-          "line": 25,
+          "line": 29,
           "column": 14
         }
       ],
@@ -328,10 +363,10 @@
       "members": [],
       "signatures": [],
       "type": {
-        "text": "\"21.0.4\"",
+        "text": "\"21.0.0\"",
         "symbolIds": []
       },
-      "value": "'21.0.4'",
+      "value": "'21.0.0'",
       "taonCategory": "other"
     },
     "src/lib/i18n/my-organization-proj.ts.en-US.i18n.data.ts#EnUsTraslationOverrideSrcLibMyOrganizationProjTs": {
@@ -494,7 +529,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{}, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#$Global"
             ]
@@ -533,7 +568,7 @@
         {
           "kind": "extends",
           "type": {
-            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/home/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
+            "text": "BaseCommandLineFeature<{ anyCLIparamsHere: string; }, BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-helpers/src\").BaseProjectResolver<BaseProject<BaseProject<any, any>, import(\"/Users/dfilipiak/.taon/taon-containers/container-v21/node_modules/tnp-core/src\").CoreModels.BaseProjectType>>>",
             "symbolIds": [
               "src/lib/start-cli.ts#__type",
               "src/lib/start-cli.ts#$Version"
@@ -1051,6 +1086,11 @@
       "moduleId": "src/lib/build-info._auto-generated_.ts",
       "name": "CURRENT_PACKAGE_TAON_VERSION",
       "symbolId": "src/lib/build-info._auto-generated_.ts#CURRENT_PACKAGE_TAON_VERSION"
+    },
+    {
+      "moduleId": "src/lib/build-info._auto-generated_.ts",
+      "name": "CURRENT_TAON_ANGULAR_VERSION_NUM",
+      "symbolId": "src/lib/build-info._auto-generated_.ts#CURRENT_TAON_ANGULAR_VERSION_NUM"
     },
     {
       "moduleId": "src/lib/build-info._auto-generated_.ts",

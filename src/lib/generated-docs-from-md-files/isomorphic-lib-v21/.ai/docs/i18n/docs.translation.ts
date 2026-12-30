@@ -8,6 +8,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiD
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs } from './architecture.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs } from './architecture.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs } from './architecture.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml } from './assets.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml } from './assets.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml } from './assets.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs } from './assets.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs } from './assets.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs } from './assets.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.de-DE.i18n.data';
@@ -56,6 +62,12 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsArchitectureComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsAssetsComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesIsomorphicLibV21AiDocsDependencyInjectionComponentHtml 

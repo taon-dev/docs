@@ -8,6 +8,12 @@ import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAr
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs } from './architecture.component.ts.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs } from './architecture.component.ts.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs } from './architecture.component.ts.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml } from './assets.component.html.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml } from './assets.component.html.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml } from './assets.component.html.de-DE.i18n.data';
+import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs } from './assets.component.ts.en-US.i18n.data';
+import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs } from './assets.component.ts.pl-PL.i18n.data';
+import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs } from './assets.component.ts.de-DE.i18n.data';
 import { EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.en-US.i18n.data';
 import { PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.pl-PL.i18n.data';
 import { DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml } from './dependency-injection.component.html.de-DE.i18n.data';
@@ -56,6 +62,12 @@ export type DocsOverride = CoreModels.DeepPartial<EnUsTraslationOverrideSrcLibGe
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsArchitectureComponentTs 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentHtml 
+| EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs 
+| PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs 
+| DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsAssetsComponentTs 
 | EnUsTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml 
 | PlPlTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml 
 | DeDeTraslationOverrideSrcLibGeneratedDocsFromMdFilesTaonDevDocsAiDocsDependencyInjectionComponentHtml 

@@ -181,7 +181,7 @@ msgid "Build and run a standalone project"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:137
-msgid "The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the library watch build in one terminal."
+msgid "The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the watch build in one terminal."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:138
@@ -189,21 +189,29 @@ msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:143
-msgid "Start the Node.js application in a second terminal (ng server).\nTaon watch build lib mode is needed when we want to see <em>ng serve</em> changes."
+msgid "(or single pass)"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:145
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:144
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock39, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:150
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:149
+msgid "Start the Node.js application in a second terminal (ng server).\nTaon watch app and to see <em>ng serve</em> changes use command."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:151
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock40, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:156
 msgid "For projects that support other runtime targets, the CLI also provides the following development commands."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:177
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:183
 msgid "See the <a [href]=\"baseHref + &quot;/tnp/docs/COMMANDS.md&quot;\">CLI command guide</a>."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:178
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/architecture.component.html:184
 msgid "Further reading"
 msgstr ""

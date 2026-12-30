@@ -28,7 +28,9 @@ codeblock1: "false",
 // @taonSkipNextLineCut
 codeblock2: "req.ip",
 // @taonSkipNextLineCut
-codeblock3: "/"
+codeblock3: "async onDeleteAccount(\n  user: TaonSessionUserEntity,\n  manager: EntityManager,\n): Promise<void> {\n  // Delete application-owned database records through manager.\n}\n",
+// @taonSkipNextLineCut
+codeblock3Html: "<span class=\"hljs-keyword\">async</span> onDeleteAccount(\n  user: TaonSessionUserEntity,\n  <span class=\"hljs-attr\">manager</span>: EntityManager,\n): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n  <span class=\"hljs-comment\">// Delete application-owned database records through manager.</span>\n}\n"
   };
 
   headings: DocsHeading[] = [
@@ -50,6 +52,11 @@ codeblock3: "/"
   {
     "id": "session-metadata-and-lifecycle",
     "title": "Session metadata and lifecycle",
+    "level": 2
+  },
+  {
+    "id": "account-deletion",
+    "title": "Account deletion",
     "level": 2
   },
   {

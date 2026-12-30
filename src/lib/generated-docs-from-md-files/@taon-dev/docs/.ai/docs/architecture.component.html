@@ -134,19 +134,25 @@
 </table>
 <p translate="" [translate-t]="t">A project's supported targets depend on its configuration and dependencies. See <a [href]="baseHref + '/@taon-dev/docs/' + &quot;.ai/docs/isomorphic-code-regions.md&quot;">Isomorphic code regions</a> for how to write code that builds for the intended runtime.</p>
 <h2 id="build-and-run-a-standalone-project" translate="" [translate-t]="t">Build and run a standalone project</h2>
-<p translate="" [translate-t]="t">The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the library watch build in one terminal.</p>
+<p translate="" [translate-t]="t">The Taon framework README lists Node.js 22 or later as a prerequisite. From the standalone project root, start the watch build in one terminal.</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock38, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-sh hljs" [innerHTML]="context.codeblock38Html"></code></pre></div>
-<p translate="" [translate-t]="t" translate-html="">Start the Node.js application in a second terminal (ng server).
-Taon watch build lib mode is needed when we want to see <em>ng serve</em> changes.</p>
+<p translate="" [translate-t]="t">(or single pass)</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock39, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-sh hljs" [innerHTML]="context.codeblock39Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html="">Start the Node.js application in a second terminal (ng server).
+Taon watch app and to see <em>ng serve</em> changes use command.</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock40, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-sh hljs" [innerHTML]="context.codeblock40Html"></code></pre></div>
 <p translate="" [translate-t]="t">For projects that support other runtime targets, the CLI also provides the following development commands.</p>
 <table>
 <thead>
@@ -157,19 +163,19 @@ Taon watch build lib mode is needed when we want to see <em>ng serve</em> change
 </thead>
 <tbody>
 <tr>
-<td><code>{{ context.codeblock40 }}</code></td>
+<td><code>{{ context.codeblock41 }}</code></td>
 <td>Browser-local WebSQL backend</td>
 </tr>
 <tr>
-<td><code>{{ context.codeblock41 }}</code></td>
+<td><code>{{ context.codeblock42 }}</code></td>
 <td>Cloudflare Worker</td>
 </tr>
 <tr>
-<td><code>{{ context.codeblock42 }}</code></td>
+<td><code>{{ context.codeblock43 }}</code></td>
 <td>Electron</td>
 </tr>
 <tr>
-<td><code>{{ context.codeblock43 }}</code></td>
+<td><code>{{ context.codeblock44 }}</code></td>
 <td>Normal NodeJS</td>
 </tr>
 </tbody>

@@ -57,21 +57,37 @@ msgid "from Taon's runtime adapter, falling back to the connection's remote addr
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:31
-msgid "Access tokens and refresh-token records reference the Session. Authenticated requests update activity, refresh extends expiry, and logout revokes the Session. Refresh cookies use"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:33
-msgid "so logout receives them. Older tokens without a session reference remain supported until expiry."
+msgid "Access tokens and refresh-token records reference the Session. Authenticated requests update activity, refresh extends expiry, and logout revokes the Session. Auth cookies use the Taon API context path. Older tokens without a session reference remain supported until expiry."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:35
-msgid "Backoffice"
+msgid "Account deletion"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:36
-msgid "The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed."
+msgid "Authenticated users can permanently delete their own account through the profile. The endpoint requires the active session to have been created within the preceding five minutes; token refresh does not reset this window, so the user must sign in again when it has elapsed."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:40
+msgid "Account deletion removes user identities, sessions, authentication transactions, notification recipients, role/group memberships, related audit events, refresh-token KV entries, and the User row. Database changes and the application hook run in one Taon transaction. The hook runs before the User is removed and receives the transaction-scoped EntityManager:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:45
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:50
+msgid "The default hook is empty. Application implementations should be safe to retry and should use the supplied manager for transactional database cleanup. Taon does not delete profile-picture files or revoke provider-side authorizations; social identities and their local authentication data are removed."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:54
+msgid "Backoffice"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:55
+msgid "The Sessions section lists unrevoked, unexpired sessions. Expanded rows and the routed Session page use the same details component and preserve the Admin outlet. Session APIs require a super user and return explicit safe fields; token hashes and password hashes are not exposed."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/src/lib/taon-session/taon-session.component.html:59
 msgid "The entity changes include nullable Session identity/provider columns, a larger user-agent column, and a unique provider/provider-user-ID identity index. Apply these through the application's normal Taon schema management before deployment. Existing duplicate provider identities must be resolved before applying the unique index. Older sessions are not backfilled with request metadata that is no longer available."
 msgstr ""

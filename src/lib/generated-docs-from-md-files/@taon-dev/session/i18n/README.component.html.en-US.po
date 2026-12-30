@@ -57,169 +57,402 @@ msgid "to the route users should reach after signing in. In isomorphic source fi
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:24
-msgid "Protect an endpoint with session middleware"
+msgid "Sign in with Apple"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:25
-msgid "Add"
+msgid "Apple is another identity provider ("
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:25
-msgid "to an endpoint that requires a signed-in user. Put it before inherited middleware so subsequent middleware can use the user and session IDs attached to the request."
+msgid ") stored in"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:25
+msgid ". Apple's stable"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:25
+msgid "claim is saved as"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:25
+msgid ", and email claims are used only after the identity token has been verified. Short-lived authentication state is held in the existing SQL persistence layer using a generic session authentication-transaction entity; no Apple-specific identity or transaction entity is added."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:26
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock7, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "Apple sign-in is optional. When"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:31
-msgid "Protect controller methods with"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:26
+msgid "is not"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:32
-msgid "Use the"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:26
+msgid ", or the client ID for the current platform is missing, the Apple button is hidden, the Apple SDK is not loaded and the backend rejects Apple requests."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:32
-msgid "hook to apply access rules to selected methods, including inherited methods such as"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:27
+msgid "Configuration"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:32
-msgid ". First authenticate the request, then check the signed-in user's access."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:33
-msgid "In this example, the hook requires permission to manage posts before running"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:33
-msgid ". To apply the same rule to every endpoint on a controller, remove the method-name check."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:34
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:28
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock12, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:39
-msgid "Use your app's translation helper for the error message if your API returns localized errors."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:40
-msgid "Extend authorization for your application"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:41
-msgid "Extend the default groups, roles, and permissions with application-specific entries. Define a named access rule such as"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:41
-msgid "so controllers and Angular components can use the same rule."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:68
-msgid "Define groups, roles, and permissions"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
+msgid "The app's Taon environment config uses"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
-msgid "Add these definitions to your application's authorization module, shown here as"
+msgid ","
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
-msgid "."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:70
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock18, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:75
-msgid "Add an access rule"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
-msgid "Continue in the same module with a custom authorization context and repository. This example grants"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
-msgid "to superusers, members of the built-in Administrator group, and users with the"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
-msgid "role. The"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
-msgid "group and"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
-msgid "permission illustrate additional RBAC entries you can use in other rules."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:77
-msgid "The backend evaluates the rule against the current authorization context. The browser reads the result from the context snapshot and can use it to show or hide UI actions. Enforce access on the backend for every protected operation."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:83
-msgid "Keep the framework's"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:83
-msgid "spelling and the"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:83
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:171
 msgid "and"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:83
-msgid "regions. They connect the browser and backend implementations of the access rule."
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
+msgid "for the public values. The app decorator intentionally does not assign the backend-only Team ID, Key ID or private key; configure those directly on the server-side provider override. If you source them from Taon environment files, keep them in the"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:84
-msgid "Backoffice"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
+msgid "environment only, not the shared or mobile environment. Use the existing encrypted-secret function syntax for the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:69
+msgid "key:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:70
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:75
+msgid "Taon encrypts function-valued environment secrets. The private key remains a lazy backend-only function; Team ID and Key ID are also backend-only, but are ordinary configuration values. Do not copy these three fields into"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:75
+msgid "or a mobile artifact environment. Only the public client IDs and redirect URL are serialized for the frontend."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:76
+msgid "Authentication flow"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:77
+msgid "The backend creates a five-minute transaction bound to the app context, platform, client ID, operation (login or connect), and authenticated user/session for account linking. Its random state and nonce are stored as hashes in SQL. Web uses Apple's first-party JavaScript popup and returns the authorization code, state and (when available) an identity token to the backend. The backend exchanges the code at Apple's token endpoint using a short-lived ES256 client secret, validates the exchanged identity token, and checks state, audience, nonce and identity consistency."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid "Native iOS uses Apple's AuthenticationServices flow through"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid "and verifies its signed identity token directly; code exchange is not required. Android uses a first-party system-browser authorization URL with"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid ". Apple posts the code and state to the configured HTTPS"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid ", the backend exchanges and verifies the code, then redirects to the app with a short-lived one-time handoff code. Android must register the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid "URI scheme in its native intent filter so Capacitor's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:78
+msgid "listener can receive the handoff. This flow does not use the plugin's Firebase-hosted BroadcastChannel callback."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:79
+msgid "Nonce and handoff consumption use conditional SQL updates, so concurrent requests can claim each transaction only once on Node.js and Cloudflare D1. Expired transactions are cleaned during creation, and transaction creation is rate-limited by caller IP. Cloudflare KV is not used for authentication single-use guarantees. Identity tokens, authorization codes, access/refresh tokens, generated client secrets and private keys are never logged or returned to the frontend."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid "The backend verifies the RS256 signature against"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid ", issuer"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid ", exact expected audience, expiration, subject and transaction nonce."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid "accept boolean"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid "or string"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:80
+msgid "; missing or false values are unverified. Private relay detection also checks the address domain case-insensitively."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:81
+msgid "Apple Developer setup"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:82
+msgid "An Apple Developer Program membership is required for every scenario, including local testing. Publishing to the App Store is not required for web sign-in or for development builds installed from Xcode; it is only needed to distribute the iOS app to users."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:85
-msgid "Taon Session includes Taon Admin pages for inspecting sessions, managing user accounts, and configuring access."
+msgid "Register an App ID with the Sign in with Apple capability. Its Bundle ID is"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:86
-msgid "Sessions"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:85
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:88
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:157
+msgid "."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:87
-msgid "See who is signed in and inspect the origin of each session."
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:88
+msgid "Register a Services ID and enable Sign in with Apple. Associate it with the primary App ID. This Services ID is"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:89
-msgid "Users"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:91
+msgid "Configure the website domain and the HTTPS return URL of the Services ID. The return URL is"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:90
-msgid "Browse user accounts and inspect the groups, roles, and permissions associated with each user."
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:91
+msgid ". Apple does not accept"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:92
-msgid "Authorization"
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:91
+msgid "or plain HTTP, so use an HTTPS tunnel for local testing."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:93
-msgid "Manage groups, roles, and permissions from their respective pages."
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:94
+msgid "For Capacitor iOS, enable the Sign in with Apple capability for the app target and its provisioning profile."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:95
-msgid "Organize users by team or responsibility so you can manage access for users with common needs."
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:97
+msgid "For Capacitor Android, use an HTTPS return URL handled by this backend's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:97
+msgid "endpoint. Register the app URI scheme in"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:97
+msgid ", for example:"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:98
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock41, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:103
+msgid "Replace"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:103
+msgid "with the app ID configured in Taon. The Apple Services ID return URL must exactly match"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:103
+msgid "and the backend callback URL. Use an HTTPS development tunnel for local testing."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:106
+msgid "Account linking"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:107
+msgid "An existing Apple"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:107
+msgid "always resolves its original user, whatever the current email, a private relay email or no email at all."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:108
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:109
+msgid "With"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:108
+msgid ", a new Apple identity with a verified, non-private email joins the user that already owns the same verified email through any provider, in any login order. Matches with several users are rejected. Unverified emails are never linked automatically. Automatic linking trusts the verified email of every enabled provider, so enable it only for providers that verify email ownership."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:109
+msgid ", identities are never linked by email."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:110
+msgid "With Hide My Email, the private relay address is stored as a provider email but is never used to match another identity for automatic email linking, regardless of which provider signs in first. A new relay identity creates an independent user. To attach it to an existing user, sign in with the existing method and explicitly connect Apple in the profile. An Apple identity already assigned to another user cannot be connected, and the last sign-in method cannot be disconnected."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:111
+msgid "If Apple does not return an email for a new identity, sign-in is rejected because no email is invented. Apple sends the email in the token for the first authorization and normally in later tokens as well, but it is only needed to create a new identity."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:112
+msgid "Protect an endpoint with session middleware"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:113
+msgid "Add"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:113
+msgid "to an endpoint that requires a signed-in user. Put it before inherited middleware so subsequent middleware can use the user and session IDs attached to the request."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:114
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock48, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:119
+msgid "Protect controller methods with"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:120
+msgid "Use the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:120
+msgid "hook to apply access rules to selected methods, including inherited methods such as"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:120
+msgid ". First authenticate the request, then check the signed-in user's access."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:121
+msgid "In this example, the hook requires permission to manage posts before running"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:121
+msgid ". To apply the same rule to every endpoint on a controller, remove the method-name check."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:122
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock53, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:127
+msgid "Use your app's translation helper for the error message if your API returns localized errors."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:128
+msgid "Extend authorization for your application"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:129
+msgid "Extend the default groups, roles, and permissions with application-specific entries. Define a named access rule such as"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:129
+msgid "so controllers and Angular components can use the same rule."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:156
+msgid "Define groups, roles, and permissions"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:157
+msgid "Add these definitions to your application's authorization module, shown here as"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:158
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock59, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:163
+msgid "Add an access rule"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:164
+msgid "Continue in the same module with a custom authorization context and repository. This example grants"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:164
+msgid "to superusers, members of the built-in Administrator group, and users with the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:164
+msgid "role. The"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:164
+msgid "group and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:164
+msgid "permission illustrate additional RBAC entries you can use in other rules."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:165
+msgid "The backend evaluates the rule against the current authorization context. The browser reads the result from the context snapshot and can use it to show or hide UI actions. Enforce access on the backend for every protected operation."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:166
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock64, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:171
+msgid "Keep the framework's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:171
+msgid "spelling and the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:171
+msgid "regions. They connect the browser and backend implementations of the access rule."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:172
+msgid "Backoffice"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:173
+msgid "Taon Session includes Taon Admin pages for inspecting sessions, managing user accounts, and configuring access."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:174
+msgid "Sessions"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:175
+msgid "See who is signed in and inspect the origin of each session."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:177
+msgid "Users"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:178
+msgid "Browse user accounts and inspect the groups, roles, and permissions associated with each user."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:180
+msgid "Authorization"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:181
+msgid "Manage groups, roles, and permissions from their respective pages."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:183
+msgid "Organize users by team or responsibility so you can manage access for users with common needs."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:186
 msgid "Define roles around responsibilities such as managing posts. Use roles to assign a common set of capabilities to multiple users."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:101
+#: src/lib/generated-docs-from-md-files/@taon-dev/session/README.component.html:189
 msgid "Define individual capabilities and use them to control access to specific actions."
 msgstr ""

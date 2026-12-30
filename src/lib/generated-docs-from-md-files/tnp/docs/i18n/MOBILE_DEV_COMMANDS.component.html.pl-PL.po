@@ -1,0 +1,213 @@
+msgid ""
+msgstr ""
+"Language: pl-PL\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:1
+msgid "Mobile Development Commands"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:2
+msgid "Some commands are similar to their Capacitor counterparts, but they already handle the entire initialization process, including"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:2
+msgid ". Taon let's you develop mobile app without xcode, android-studio gui."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:3
+msgid "Run an Android or iOS app with a development server"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:4
+msgid "Start the watch build and the standard app build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:5
+msgid "In the first terminal, run:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:6
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock1, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:11
+msgid "In the second terminal, run:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:12
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock2, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:17
+msgid "Build and install the native app with the development server"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:18
+msgid "In the third terminal, run the command for your target platform."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:19
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:52
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:98
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:111
+msgid "<strong>iOS</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:20
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock3, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:25
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:58
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:92
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:105
+msgid "<strong>Android</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:26
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock4, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:31
+msgid "Open Xcode or Android Studio"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:32
+msgid "<strong>Xcode</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:33
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock5, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:38
+msgid "<strong>Android Studio</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:39
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock6, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:44
+msgid "Install a production app directly on a device"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:45
+msgid "Use these commands to install an app that connects to your production domain without requiring a local development server."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:46
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:65
+msgid "Make sure the following tasks are defined in your"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:46
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:65
+msgid "configuration:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:47
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock8, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:53
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock9, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:59
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock10, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:64
+msgid "Build a release for the App Store or Google Play Store"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:66
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock12, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:71
+msgid "<strong>iOS (App Store)</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:72
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock13, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:77
+msgid "<strong>Android (Google Play Store)</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:78
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock14, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:83
+msgid "Launch an iOS Simulator or Android Emulator"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:84
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock15, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:89
+msgid "Retrieve Google Sign-In configuration details"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:90
+msgid "Before running these commands, use"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:90
+msgid "or"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:90
+msgid "to generate or update the native project files."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:91
+msgid "The following commands provide the information required to configure Google Sign-In in the Google Cloud Console."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:93
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock18, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:99
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock19, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:104
+msgid "View debug logs"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:106
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock20, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:112
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:117
+msgid "Platform-specific commands"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:118
+msgid "Retrieve the Android signing certificate SHA-1 fingerprint"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:119
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:124
+msgid "Retrieve the Apple Developer Team ID"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/MOBILE_DEV_COMMANDS.component.html:125
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""

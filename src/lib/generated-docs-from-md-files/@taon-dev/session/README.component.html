@@ -21,24 +21,112 @@
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock4Html"></code></pre></div>
 <p><span translate="" [translate-t]="t">Set </span><code>{{ context.codeblock5 }}</code><span translate="" [translate-t]="t"> to the route users should reach after signing in. In isomorphic source files, scope the Angular imports to the browser build using your project's Taon build markers.</span></p>
-<h2 id="protect-an-endpoint-with-session-middleware" translate="" [translate-t]="t">Protect an endpoint with session middleware</h2>
-<p><span translate="" [translate-t]="t">Add </span><code>{{ context.codeblock6 }}</code><span translate="" [translate-t]="t"> to an endpoint that requires a signed-in user. Put it before inherited middleware so subsequent middleware can use the user and session IDs attached to the request.</span></p>
-<div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock7, $event)">
-            <span class="material-icons" aria-hidden="true">content_copy</span>
-          </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock7Html"></code></pre></div>
-<h2 id="protect-controller-methods-with-beforeeachrequest"><span translate="" [translate-t]="t">Protect controller methods with </span><code>{{ context.codeblock8 }}</code></h2>
-<p><span translate="" [translate-t]="t">Use the </span><code>{{ context.codeblock9 }}</code><span translate="" [translate-t]="t"> hook to apply access rules to selected methods, including inherited methods such as </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t">. First authenticate the request, then check the signed-in user's access.</span></p>
-<p><span translate="" [translate-t]="t">In this example, the hook requires permission to manage posts before running </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t">. To apply the same rule to every endpoint on a controller, remove the method-name check.</span></p>
+<h2 id="sign-in-with-apple" translate="" [translate-t]="t">Sign in with Apple</h2>
+<p><span translate="" [translate-t]="t">Apple is another identity provider (</span><code>{{ context.codeblock6 }}</code><span translate="" [translate-t]="t">) stored in </span><code>{{ context.codeblock7 }}</code><span translate="" [translate-t]="t">. Apple's stable </span><code>{{ context.codeblock8 }}</code><span translate="" [translate-t]="t"> claim is saved as </span><code>{{ context.codeblock9 }}</code><span translate="" [translate-t]="t">, and email claims are used only after the identity token has been verified. Short-lived authentication state is held in the existing SQL persistence layer using a generic session authentication-transaction entity; no Apple-specific identity or transaction entity is added.</span></p>
+<p><span translate="" [translate-t]="t">Apple sign-in is optional. When </span><code>{{ context.codeblock10 }}</code><span translate="" [translate-t]="t"> is not </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t">, or the client ID for the current platform is missing, the Apple button is hidden, the Apple SDK is not loaded and the backend rejects Apple requests.</span></p>
+<h3 id="configuration" translate="" [translate-t]="t">Configuration</h3>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
           <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock12, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
         </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock12Html"></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Visibility</th>
+<th>Required</th>
+<th>Platforms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{{ context.codeblock13 }}</code></td>
+<td>Public</td>
+<td>Yes</td>
+<td>All</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock14 }}</code> (Services ID)</td>
+<td>Public</td>
+<td>Yes</td>
+<td>Web, Android</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock15 }}</code> (Bundle ID)</td>
+<td>Public</td>
+<td>Yes</td>
+<td>Capacitor iOS</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock16 }}</code> (HTTPS return URL)</td>
+<td>Public</td>
+<td>No (auto generated)</td>
+<td>Web, Android</td>
+</tr>
+</tbody>
+</table>
+<p><span translate="" [translate-t]="t">The app's Taon environment config uses </span><code>{{ context.codeblock17 }}</code><span translate="" [translate-t]="t">, </span><code>{{ context.codeblock18 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> for the public values. The app decorator intentionally does not assign the backend-only Team ID, Key ID or private key; configure those directly on the server-side provider override. If you source them from Taon environment files, keep them in the </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t"> environment only, not the shared or mobile environment. Use the existing encrypted-secret function syntax for the </span><code>{{ context.codeblock21 }}</code><span translate="" [translate-t]="t"> key:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock22, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock22Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Taon encrypts function-valued environment secrets. The private key remains a lazy backend-only function; Team ID and Key ID are also backend-only, but are ordinary configuration values. Do not copy these three fields into </span><code>{{ context.codeblock23 }}</code><span translate="" [translate-t]="t"> or a mobile artifact environment. Only the public client IDs and redirect URL are serialized for the frontend.</span></p>
+<h3 id="authentication-flow" translate="" [translate-t]="t">Authentication flow</h3>
+<p translate="" [translate-t]="t">The backend creates a five-minute transaction bound to the app context, platform, client ID, operation (login or connect), and authenticated user/session for account linking. Its random state and nonce are stored as hashes in SQL. Web uses Apple's first-party JavaScript popup and returns the authorization code, state and (when available) an identity token to the backend. The backend exchanges the code at Apple's token endpoint using a short-lived ES256 client secret, validates the exchanged identity token, and checks state, audience, nonce and identity consistency.</p>
+<p><span translate="" [translate-t]="t">Native iOS uses Apple's AuthenticationServices flow through </span><code>{{ context.codeblock24 }}</code><span translate="" [translate-t]="t"> and verifies its signed identity token directly; code exchange is not required. Android uses a first-party system-browser authorization URL with </span><code>{{ context.codeblock25 }}</code><span translate="" [translate-t]="t">. Apple posts the code and state to the configured HTTPS </span><code>{{ context.codeblock26 }}</code><span translate="" [translate-t]="t">, the backend exchanges and verifies the code, then redirects to the app with a short-lived one-time handoff code. Android must register the </span><code>{{ context.codeblock27 }}</code><span translate="" [translate-t]="t"> URI scheme in its native intent filter so Capacitor's </span><code>{{ context.codeblock28 }}</code><span translate="" [translate-t]="t"> listener can receive the handoff. This flow does not use the plugin's Firebase-hosted BroadcastChannel callback.</span></p>
+<p translate="" [translate-t]="t">Nonce and handoff consumption use conditional SQL updates, so concurrent requests can claim each transaction only once on Node.js and Cloudflare D1. Expired transactions are cleaned during creation, and transaction creation is rate-limited by caller IP. Cloudflare KV is not used for authentication single-use guarantees. Identity tokens, authorization codes, access/refresh tokens, generated client secrets and private keys are never logged or returned to the frontend.</p>
+<p><span translate="" [translate-t]="t">The backend verifies the RS256 signature against </span><code>{{ context.codeblock29 }}</code><span translate="" [translate-t]="t">, issuer </span><code>{{ context.codeblock30 }}</code><span translate="" [translate-t]="t">, exact expected audience, expiration, subject and transaction nonce. </span><code>{{ context.codeblock31 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock32 }}</code><span translate="" [translate-t]="t"> accept boolean </span><code>{{ context.codeblock33 }}</code><span translate="" [translate-t]="t"> or string </span><code>{{ context.codeblock34 }}</code><span translate="" [translate-t]="t">; missing or false values are unverified. Private relay detection also checks the address domain case-insensitively.</span></p>
+<h3 id="apple-developer-setup" translate="" [translate-t]="t">Apple Developer setup</h3>
+<p translate="" [translate-t]="t">An Apple Developer Program membership is required for every scenario, including local testing. Publishing to the App Store is not required for web sign-in or for development builds installed from Xcode; it is only needed to distribute the iOS app to users.</p>
+<ol>
+<li>
+<p><span translate="" [translate-t]="t">Register an App ID with the Sign in with Apple capability. Its Bundle ID is </span><code>{{ context.codeblock35 }}</code><span translate="" [translate-t]="t">.</span></p>
+</li>
+<li>
+<p><span translate="" [translate-t]="t">Register a Services ID and enable Sign in with Apple. Associate it with the primary App ID. This Services ID is </span><code>{{ context.codeblock36 }}</code><span translate="" [translate-t]="t">.</span></p>
+</li>
+<li>
+<p><span translate="" [translate-t]="t">Configure the website domain and the HTTPS return URL of the Services ID. The return URL is </span><code>{{ context.codeblock37 }}</code><span translate="" [translate-t]="t">. Apple does not accept </span><code>{{ context.codeblock38 }}</code><span translate="" [translate-t]="t"> or plain HTTP, so use an HTTPS tunnel for local testing.</span></p>
+</li>
+<li>
+<p translate="" [translate-t]="t">For Capacitor iOS, enable the Sign in with Apple capability for the app target and its provisioning profile.</p>
+</li>
+<li>
+<p><span translate="" [translate-t]="t">For Capacitor Android, use an HTTPS return URL handled by this backend's </span><code>{{ context.codeblock39 }}</code><span translate="" [translate-t]="t"> endpoint. Register the app URI scheme in </span><code>{{ context.codeblock40 }}</code><span translate="" [translate-t]="t">, for example:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock41, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-xml hljs" [innerHTML]="context.codeblock41Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Replace </span><code>{{ context.codeblock42 }}</code><span translate="" [translate-t]="t"> with the app ID configured in Taon. The Apple Services ID return URL must exactly match </span><code>{{ context.codeblock43 }}</code><span translate="" [translate-t]="t"> and the backend callback URL. Use an HTTPS development tunnel for local testing.</span></p>
+</li>
+</ol>
+<h3 id="account-linking" translate="" [translate-t]="t">Account linking</h3>
+<p><span translate="" [translate-t]="t">An existing Apple </span><code>{{ context.codeblock44 }}</code><span translate="" [translate-t]="t"> always resolves its original user, whatever the current email, a private relay email or no email at all.</span></p>
+<p><span translate="" [translate-t]="t">With </span><code>{{ context.codeblock45 }}</code><span translate="" [translate-t]="t">, a new Apple identity with a verified, non-private email joins the user that already owns the same verified email through any provider, in any login order. Matches with several users are rejected. Unverified emails are never linked automatically. Automatic linking trusts the verified email of every enabled provider, so enable it only for providers that verify email ownership.</span></p>
+<p><span translate="" [translate-t]="t">With </span><code>{{ context.codeblock46 }}</code><span translate="" [translate-t]="t">, identities are never linked by email.</span></p>
+<p translate="" [translate-t]="t">With Hide My Email, the private relay address is stored as a provider email but is never used to match another identity for automatic email linking, regardless of which provider signs in first. A new relay identity creates an independent user. To attach it to an existing user, sign in with the existing method and explicitly connect Apple in the profile. An Apple identity already assigned to another user cannot be connected, and the last sign-in method cannot be disconnected.</p>
+<p translate="" [translate-t]="t">If Apple does not return an email for a new identity, sign-in is rejected because no email is invented. Apple sends the email in the token for the first authorization and normally in later tokens as well, but it is only needed to create a new identity.</p>
+<h2 id="protect-an-endpoint-with-session-middleware" translate="" [translate-t]="t">Protect an endpoint with session middleware</h2>
+<p><span translate="" [translate-t]="t">Add </span><code>{{ context.codeblock47 }}</code><span translate="" [translate-t]="t"> to an endpoint that requires a signed-in user. Put it before inherited middleware so subsequent middleware can use the user and session IDs attached to the request.</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock48, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock48Html"></code></pre></div>
+<h2 id="protect-controller-methods-with-beforeeachrequest"><span translate="" [translate-t]="t">Protect controller methods with </span><code>{{ context.codeblock49 }}</code></h2>
+<p><span translate="" [translate-t]="t">Use the </span><code>{{ context.codeblock50 }}</code><span translate="" [translate-t]="t"> hook to apply access rules to selected methods, including inherited methods such as </span><code>{{ context.codeblock51 }}</code><span translate="" [translate-t]="t">. First authenticate the request, then check the signed-in user's access.</span></p>
+<p><span translate="" [translate-t]="t">In this example, the hook requires permission to manage posts before running </span><code>{{ context.codeblock52 }}</code><span translate="" [translate-t]="t">. To apply the same rule to every endpoint on a controller, remove the method-name check.</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock53, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock53Html"></code></pre></div>
 <p translate="" [translate-t]="t">Use your app's translation helper for the error message if your API returns localized errors.</p>
 <h2 id="extend-authorization-for-your-application" translate="" [translate-t]="t">Extend authorization for your application</h2>
-<p><span translate="" [translate-t]="t">Extend the default groups, roles, and permissions with application-specific entries. Define a named access rule such as </span><code>{{ context.codeblock13 }}</code><span translate="" [translate-t]="t"> so controllers and Angular components can use the same rule.</span></p>
+<p><span translate="" [translate-t]="t">Extend the default groups, roles, and permissions with application-specific entries. Define a named access rule such as </span><code>{{ context.codeblock54 }}</code><span translate="" [translate-t]="t"> so controllers and Angular components can use the same rule.</span></p>
 <table>
 <thead>
 <tr>
@@ -50,37 +138,37 @@
 <tbody>
 <tr>
 <td>Group</td>
-<td><code>{{ context.codeblock14 }}</code></td>
+<td><code>{{ context.codeblock55 }}</code></td>
 <td>Organizes users by team or responsibility.</td>
 </tr>
 <tr>
 <td>Role</td>
-<td><code>{{ context.codeblock15 }}</code></td>
+<td><code>{{ context.codeblock56 }}</code></td>
 <td>Represents a set of responsibilities that can be assigned together.</td>
 </tr>
 <tr>
 <td>Permission</td>
-<td><code>{{ context.codeblock16 }}</code></td>
+<td><code>{{ context.codeblock57 }}</code></td>
 <td>Represents access to a specific action.</td>
 </tr>
 </tbody>
 </table>
 <h3 id="define-groups-roles-and-permissions" translate="" [translate-t]="t">Define groups, roles, and permissions</h3>
-<p><span translate="" [translate-t]="t">Add these definitions to your application's authorization module, shown here as </span><code>{{ context.codeblock17 }}</code><span translate="" [translate-t]="t">.</span></p>
+<p><span translate="" [translate-t]="t">Add these definitions to your application's authorization module, shown here as </span><code>{{ context.codeblock58 }}</code><span translate="" [translate-t]="t">.</span></p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock18, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock59, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock18Html"></code></pre></div>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock59Html"></code></pre></div>
 <h3 id="add-an-access-rule" translate="" [translate-t]="t">Add an access rule</h3>
-<p><span translate="" [translate-t]="t">Continue in the same module with a custom authorization context and repository. This example grants </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> to superusers, members of the built-in Administrator group, and users with the </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t"> role. The </span><code>{{ context.codeblock21 }}</code><span translate="" [translate-t]="t"> group and </span><code>{{ context.codeblock22 }}</code><span translate="" [translate-t]="t"> permission illustrate additional RBAC entries you can use in other rules.</span></p>
+<p><span translate="" [translate-t]="t">Continue in the same module with a custom authorization context and repository. This example grants </span><code>{{ context.codeblock60 }}</code><span translate="" [translate-t]="t"> to superusers, members of the built-in Administrator group, and users with the </span><code>{{ context.codeblock61 }}</code><span translate="" [translate-t]="t"> role. The </span><code>{{ context.codeblock62 }}</code><span translate="" [translate-t]="t"> group and </span><code>{{ context.codeblock63 }}</code><span translate="" [translate-t]="t"> permission illustrate additional RBAC entries you can use in other rules.</span></p>
 <p translate="" [translate-t]="t">The backend evaluates the rule against the current authorization context. The browser reads the result from the context snapshot and can use it to show or hide UI actions. Enforce access on the backend for every protected operation.</p>
 <div class="docs-code-block"><span translate="" [translate-t]="t">
-          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock23, $event)">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock64, $event)">
             <span class="material-icons" aria-hidden="true">content_copy</span>
           </button>
-        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock23Html"></code></pre></div>
-<p><span translate="" [translate-t]="t">Keep the framework's </span><code>{{ context.codeblock24 }}</code><span translate="" [translate-t]="t"> spelling and the </span><code>{{ context.codeblock25 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock26 }}</code><span translate="" [translate-t]="t"> regions. They connect the browser and backend implementations of the access rule.</span></p>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock64Html"></code></pre></div>
+<p><span translate="" [translate-t]="t">Keep the framework's </span><code>{{ context.codeblock65 }}</code><span translate="" [translate-t]="t"> spelling and the </span><code>{{ context.codeblock66 }}</code><span translate="" [translate-t]="t"> and </span><code>{{ context.codeblock67 }}</code><span translate="" [translate-t]="t"> regions. They connect the browser and backend implementations of the access rule.</span></p>
 <h2 id="backoffice" translate="" [translate-t]="t">Backoffice</h2>
 <p translate="" [translate-t]="t">Taon Session includes Taon Admin pages for inspecting sessions, managing user accounts, and configuring access.</p>
 <h3 id="sessions" translate="" [translate-t]="t">Sessions</h3>

@@ -1,0 +1,153 @@
+<article  class="taon-md-doc"><h1 id="mobile-development" translate="" [translate-t]="t">Mobile Development</h1>
+<p translate="" [translate-t]="t">Taon supports mobile application development for both iOS and Android using Capacitor.</p>
+<p translate="" [translate-t]="t">Mobile development requires additional platform-specific tools, such as Xcode
+for iOS and Android Studio for Android. To verify that your development
+environment has all the required tools installed and configured correctly,
+run the following command:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock0, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock0Html"></code></pre></div>
+<h2 id="no-need-for-the-xcode-or-android-studio-gui" translate="" [translate-t]="t">No Need for the Xcode or Android Studio GUI</h2>
+<p translate="" [translate-t]="t">Since Taon focuses on Capacitor-based WebView development, you can develop,
+build, and run your mobile applications directly from the Taon CLI without
+having to open Xcode or Android Studio during your everyday development workflow.</p>
+<p translate="" [translate-t]="t">This provides a clean and consistent development experience with a strong
+focus on TypeScript, allowing you to build mobile applications using the
+same technologies, tools, and patterns you already use for web development.</p>
+<p translate="" [translate-t]="t" translate-html="">Taon automatically handles the native configuration required by supported
+<strong>Capacitor plugins</strong>, so you don't have to manually modify native Android
+or iOS project files.</p>
+<p translate="" [translate-t]="t">You can focus entirely on your application's functionality while Taon
+takes care of the underlying native integration.</p>
+<h1 id="mobile-development-commands" translate="" [translate-t]="t">Mobile Development Commands</h1>
+<p><span translate="" [translate-t]="t">Some commands are similar to their Capacitor counterparts, but they already handle the entire initialization process, including </span><code>{{ context.codeblock1 }}</code><span translate="" [translate-t]="t">. Taon let's you develop mobile app without xcode, android-studio gui.</span></p>
+<h2 id="run-an-android-or-ios-app-with-a-development-server" translate="" [translate-t]="t">Run an Android or iOS app with a development server</h2>
+<h3 id="start-the-watch-build-and-the-standard-app-build" translate="" [translate-t]="t">Start the watch build and the standard app build</h3>
+<p translate="" [translate-t]="t">In the first terminal, run:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock2, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock2Html"></code></pre></div>
+<p translate="" [translate-t]="t">In the second terminal, run:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock3, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock3Html"></code></pre></div>
+<h3 id="build-and-install-the-native-app-with-the-development-server" translate="" [translate-t]="t">Build and install the native app with the development server</h3>
+<p translate="" [translate-t]="t">In the third terminal, run the command for your target platform.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>iOS</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock4, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock4Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock5, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock5Html"></code></pre></div>
+<h2 id="open-xcode-or-android-studio" translate="" [translate-t]="t">Open Xcode or Android Studio</h2>
+<p translate="" [translate-t]="t" translate-html=""><strong>Xcode</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock6, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock6Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android Studio</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock7, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock7Html"></code></pre></div>
+<h2 id="install-a-production-app-directly-on-a-device" translate="" [translate-t]="t">Install a production app directly on a device</h2>
+<p translate="" [translate-t]="t">Use these commands to install an app that connects to your production domain without requiring a local development server.</p>
+<p><span translate="" [translate-t]="t">Make sure the following tasks are defined in your </span><code>{{ context.codeblock8 }}</code><span translate="" [translate-t]="t"> configuration:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock9, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-jsonc">{{ context.codeblock9 }}</code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>iOS</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock10, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock10Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock11, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock11Html"></code></pre></div>
+<h2 id="build-a-release-for-the-app-store-or-google-play-store" translate="" [translate-t]="t">Build a release for the App Store or Google Play Store</h2>
+<p><span translate="" [translate-t]="t">Make sure the following tasks are defined in your </span><code>{{ context.codeblock12 }}</code><span translate="" [translate-t]="t"> configuration:</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock13, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-jsonc">{{ context.codeblock13 }}</code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>iOS (App Store)</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock14, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock14Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android (Google Play Store)</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock15, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock15Html"></code></pre></div>
+<h2 id="launch-an-ios-simulator-or-android-emulator" translate="" [translate-t]="t">Launch an iOS Simulator or Android Emulator</h2>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock16, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock16Html"></code></pre></div>
+<h2 id="retrieve-google-sign-in-configuration-details" translate="" [translate-t]="t">Retrieve Google Sign-In configuration details</h2>
+<p><span translate="" [translate-t]="t">Before running these commands, use </span><code>{{ context.codeblock17 }}</code><span translate="" [translate-t]="t"> or </span><code>{{ context.codeblock18 }}</code><span translate="" [translate-t]="t"> to generate or update the native project files.</span></p>
+<p translate="" [translate-t]="t">The following commands provide the information required to configure Google Sign-In in the Google Cloud Console.</p>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock19, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock19Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>iOS</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock20, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock20Html"></code></pre></div>
+<h2 id="view-debug-logs" translate="" [translate-t]="t">View debug logs</h2>
+<p translate="" [translate-t]="t" translate-html=""><strong>Android</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock21, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock21Html"></code></pre></div>
+<p translate="" [translate-t]="t" translate-html=""><strong>iOS</strong></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock22, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock22Html"></code></pre></div>
+<h2 id="platform-specific-commands" translate="" [translate-t]="t">Platform-specific commands</h2>
+<h3 id="retrieve-the-android-signing-certificate-sha-1-fingerprint" translate="" [translate-t]="t">Retrieve the Android signing certificate SHA-1 fingerprint</h3>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock23, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock23Html"></code></pre></div>
+<h3 id="retrieve-the-apple-developer-team-id" translate="" [translate-t]="t">Retrieve the Apple Developer Team ID</h3>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock24, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-bash hljs" [innerHTML]="context.codeblock24Html"></code></pre></div>
+</article>

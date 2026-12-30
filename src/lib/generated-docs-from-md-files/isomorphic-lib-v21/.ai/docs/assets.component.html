@@ -1,0 +1,190 @@
+<article  class="taon-md-doc"><h1 id="asset-management-in-taon" translate="" [translate-t]="t">Asset Management in Taon</h1>
+<p translate="" [translate-t]="t">Taon provides built-in asset management for standalone projects, allowing developers to easily reference, discover, and share static assets across applications and libraries.</p>
+<p translate="" [translate-t]="t">Assets can include images, videos, audio files, JSON files, fonts, and other static resources.</p>
+<p translate="" [translate-t]="t">Asset paths are resolved automatically at build time, making asset references portable across Taon projects.</p>
+<blockquote>
+<p translate="" [translate-t]="t" translate-html="">Asset management is supported only in <strong>standalone Taon projects</strong>, not directly in container projects.</p>
+</blockquote>
+<h2 id="asset-directory-structure" translate="" [translate-t]="t">Asset Directory Structure</h2>
+<p translate="" [translate-t]="t">Taon uses two dedicated asset locations:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock0, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock0Html"></code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Directory</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{{ context.codeblock1 }}</code></td>
+<td>Assets used within the current project.</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock2 }}</code></td>
+<td>Assets that can be distributed and reused by other Taon projects.</td>
+</tr>
+</tbody>
+</table>
+<p translate="" [translate-t]="t">Shared assets are included in the published npm package alongside other generated package directories:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock3, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock3Html"></code></pre></div>
+<h2 id="asset-api-overview" translate="" [translate-t]="t">Asset API Overview</h2>
+<p translate="" [translate-t]="t">Taon provides three functions for working with assets:</p>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Description</th>
+<th>Recursive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>{{ context.codeblock4 }}</code></td>
+<td>Resolves the URL of a single asset.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock5 }}</code></td>
+<td>Returns an array of resolved asset URLs from a directory.</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td><code>{{ context.codeblock6 }}</code></td>
+<td>Returns an array of asset filenames from a directory.</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<p translate="" [translate-t]="t">These functions are processed by the Taon build-time parser and replaced with their corresponding values during compilation.</p>
+<h2 id="referencing-a-single-asset" translate="" [translate-t]="t">Referencing a Single Asset</h2>
+<p><span translate="" [translate-t]="t">Use </span><code>{{ context.codeblock7 }}</code><span translate="" [translate-t]="t"> to obtain the correct URL of an asset without manually constructing its final deployment path.</span></p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock8, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock8Html"></code></pre></div>
+<p translate="" [translate-t]="t">During compilation, Taon replaces:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock9, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock9Html"></code></pre></div>
+<p translate="" [translate-t]="t">With a resolved asset URL, for example:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock10, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock10Html"></code></pre></div>
+<p translate="" [translate-t]="t">This allows developers to reference assets using their original source paths without depending on the final build directory structure.</p>
+<h2 id="sharing-assets-across-projects" translate="" [translate-t]="t">Sharing Assets Across Projects</h2>
+<p><span translate="" [translate-t]="t">Assets placed inside </span><code>{{ context.codeblock11 }}</code><span translate="" [translate-t]="t"> are distributed with the published npm package and can be reused by other Taon projects.</span></p>
+<p translate="" [translate-t]="t">For example, move your logo to:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock12, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock12Html"></code></pre></div>
+<p translate="" [translate-t]="t">And update the component:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock13, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock13Html"></code></pre></div>
+<p translate="" [translate-t]="t">When another Taon project imports this component, it can simply use:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock14, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-html hljs" [innerHTML]="context.codeblock14Html"></code></pre></div>
+<p translate="" [translate-t]="t">The referenced logo remains available without requiring the consuming project to manually copy or configure the asset.</p>
+<p translate="" [translate-t]="t">This is particularly useful for:</p>
+<ul>
+<li>Reusable UI components</li>
+<li>Shared design systems</li>
+<li>Component libraries</li>
+<li>Default images and icons</li>
+<li>Framework modules with built-in resources</li>
+<li>Branding shared across multiple applications</li>
+</ul>
+<h2 id="discovering-assets-in-a-directory" translate="" [translate-t]="t">Discovering Assets in a Directory</h2>
+<p><span translate="" [translate-t]="t">Use </span><code>{{ context.codeblock15 }}</code><span translate="" [translate-t]="t"> to retrieve an array of resolved asset URLs from a directory.</span></p>
+<p translate="" [translate-t]="t">The directory is scanned recursively at build time, including its nested directories.</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock16, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock16Html"></code></pre></div>
+<p translate="" [translate-t]="t">Example generated value:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock17, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock17Html"></code></pre></div>
+<p translate="" [translate-t]="t">This is useful when working with collections of assets without maintaining a manual list of filenames.</p>
+<h3 id="example-image-gallery" translate="" [translate-t]="t">Example: Image Gallery</h3>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock18, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock18Html"></code></pre></div>
+<p translate="" [translate-t]="t">New assets added to the directory will automatically be included the next time the project is built.</p>
+<h2 id="listing-asset-filenames" translate="" [translate-t]="t">Listing Asset Filenames</h2>
+<p><span translate="" [translate-t]="t">Use </span><code>{{ context.codeblock19 }}</code><span translate="" [translate-t]="t"> when you only need filenames instead of resolved asset URLs.</span></p>
+<p><span translate="" [translate-t]="t">Unlike </span><code>{{ context.codeblock20 }}</code><span translate="" [translate-t]="t">, this function scans only the first level of the specified directory.</span></p>
+<p translate="" [translate-t]="t">Given the following directory structure:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock21, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock21Html"></code></pre></div>
+<p translate="" [translate-t]="t">The following code:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock22, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock22Html"></code></pre></div>
+<p translate="" [translate-t]="t">Is replaced at build time with:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock23, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-ts hljs" [innerHTML]="context.codeblock23Html"></code></pre></div>
+<p translate="" [translate-t]="t">Files inside nested directories are not included.</p>
+<h2 id="build-time-asset-resolution" translate="" [translate-t]="t">Build-Time Asset Resolution</h2>
+<p translate="" [translate-t]="t">Taon asset functions are evaluated during compilation rather than performing filesystem operations at runtime.</p>
+<p translate="" [translate-t]="t">Conceptually, the process works as follows:</p>
+<div class="docs-code-block"><span translate="" [translate-t]="t">
+          <button type="button" class="docs-code-copy" aria-label="Copy code" title="Copy code" (click)="copyCode(context.codeblock24, $event)">
+            <span class="material-icons" aria-hidden="true">content_copy</span>
+          </button>
+        </span><pre><code class="language-text hljs" [innerHTML]="context.codeblock24Html"></code></pre></div>
+<p translate="" [translate-t]="t">This approach provides several benefits:</p>
+<ul>
+<li>No runtime filesystem access is required.</li>
+<li>No manual asset manifest is needed.</li>
+<li>Asset references remain portable across Taon projects.</li>
+<li>Shared assets can be distributed through npm packages.</li>
+<li>Asset collections are automatically generated during compilation.</li>
+</ul>
+<p translate="" [translate-t]="t">Use static string paths when calling asset functions so that the Taon parser can resolve them at build time.</p>
+<h2 id="best-practices" translate="" [translate-t]="t">Best Practices</h2>
+<ul>
+<li>To copy assets relative path use VSCode right click <code>{{ context.codeblock25 }}</code> and remember to add / at the beginning like this <code>{{ context.codeblock26 }}</code> (istead just <code>{{ context.codeblock27 }}</code>)</li>
+<li>Use <code>{{ context.codeblock28 }}</code> instead of hardcoding generated asset URLs.</li>
+<li>Keep application-specific assets inside <code>{{ context.codeblock29 }}</code>.</li>
+<li>Place assets required by reusable components and libraries inside <code>{{ context.codeblock30 }}</code>.</li>
+<li>Use <code>{{ context.codeblock31 }}</code> for galleries, media collections, and recursively discovered resources.</li>
+<li>Use <code>{{ context.codeblock32 }}</code> when only filenames are required.</li>
+<li>Rebuild the project after adding, removing, or renaming assets.</li>
+</ul>
+<p translate="" [translate-t]="t">By handling asset resolution at build time, Taon makes static resources an integral part of reusable TypeScript applications and libraries.</p>
+</article>

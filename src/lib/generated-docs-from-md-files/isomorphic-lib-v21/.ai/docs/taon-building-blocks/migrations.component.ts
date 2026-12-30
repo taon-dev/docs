@@ -22,9 +22,9 @@ export class IsomorphicLibV21AiDocsTaonBuildingBlocksMigrationsMdComponent exten
   public baseHref: string = '/';
   public context: any = {
 // @taonSkipNextLineCut
-codeblock0: "                  DATABASE SCHEMA CHANGE\n                            │\n                            ▼\n                    CREATE MIGRATION\n                            │\n                            ▼\n                    IMPLEMENT up()\n                    IMPLEMENT down()\n                            │\n                            ▼\n                     REVIEW & ENABLE\n                            │\n                            ▼\n                     RUN MIGRATIONS\n                            │\n                ┌───────────┴───────────┐\n                │                       │\n                ▼                       ▼\n          NODE.JS BACKEND          WEBSQL BACKEND\n                │                       │\n                ▼                       ▼\n           SQL DATABASE          BROWSER DATABASE\n",
+codeblock0: "Database schema change\n        ↓\nCreate migration\n        ↓\nImplement up() and down() using explicit SQL\n        ↓\nReview and enable\n        ↓\nCollect ordered SQL statements\n        ↓\nExecute against the target database\n        ├── Node.js backend\n        ├── WebSQL browser backend\n        └── Cloudflare Workers / D1\n",
 // @taonSkipNextLineCut
-codeblock0Html: "                  DATABASE SCHEMA CHANGE\n                            │\n                            ▼\n                    CREATE MIGRATION\n                            │\n                            ▼\n                    IMPLEMENT up()\n                    IMPLEMENT down()\n                            │\n                            ▼\n                     REVIEW &amp; ENABLE\n                            │\n                            ▼\n                     RUN MIGRATIONS\n                            │\n                ┌───────────┴───────────┐\n                │                       │\n                ▼                       ▼\n          NODE.JS BACKEND          WEBSQL BACKEND\n                │                       │\n                ▼                       ▼\n           SQL DATABASE          BROWSER DATABASE\n",
+codeblock0Html: "Database schema change\n        ↓\nCreate migration\n        ↓\nImplement up() and down() using explicit SQL\n        ↓\nReview and enable\n        ↓\nCollect ordered SQL statements\n        ↓\nExecute against the target database\n        ├── Node.js backend\n        ├── WebSQL browser backend\n        └── Cloudflare Workers / D1\n",
 // @taonSkipNextLineCut
 codeblock1: "taon migration\n",
 // @taonSkipNextLineCut
@@ -54,125 +54,173 @@ codeblock7: "isReadyToRun(): boolean {\n  return false;\n}\n",
 // @taonSkipNextLineCut
 codeblock7Html: "isReadyToRun(): <span class=\"hljs-built_in\">boolean</span> {\n  <span class=\"hljs-keyword\">return</span> <span class=\"hljs-literal\">false</span>;\n}\n",
 // @taonSkipNextLineCut
-codeblock8: "isReadyToRun(): boolean {\n  return true;\n}\n",
-// @taonSkipNextLineCut
-codeblock8Html: "isReadyToRun(): <span class=\"hljs-built_in\">boolean</span> {\n  <span class=\"hljs-keyword\">return</span> <span class=\"hljs-literal\">true</span>;\n}\n",
+codeblock8: "isReadyToRun()",
 // @taonSkipNextLineCut
 codeblock9: "TaonBaseMigration",
 // @taonSkipNextLineCut
-codeblock10: "QueryRunner",
+codeblock10: "up()",
 // @taonSkipNextLineCut
-codeblock11: "up()",
+codeblock11: "down()",
 // @taonSkipNextLineCut
-codeblock12: "down()",
+codeblock12: "Pick<QueryRunner, 'query'>",
 // @taonSkipNextLineCut
-codeblock13: "QueryRunner",
+codeblock13: "queryRunner.query()",
 // @taonSkipNextLineCut
-codeblock14: "@TaonMigration({\n  className: 'MainContext_1735315075962_firstMigration',\n})\nexport class MainContext_1735315075962_firstMigration extends TaonBaseMigration {\n  anyTaonRepository = this.inject(AnyTaonRepository);\n\n  isReadyToRun(): boolean {\n    return true;\n  }\n\n  async up(queryRunner: QueryRunner): Promise<void> {\n    await queryRunner.addColumn(\n      'users',\n      new TableColumn({\n        name: 'displayName',\n        type: 'varchar',\n        isNullable: true,\n      }),\n    );\n  }\n\n  async down(queryRunner: QueryRunner): Promise<void> {\n    await queryRunner.dropColumn('users', 'displayName');\n  }\n}\n",
+codeblock14: "queryRunner.query()",
 // @taonSkipNextLineCut
-codeblock14Html: "<span class=\"hljs-meta\">@TaonMigration</span>({\n  <span class=\"hljs-attr\">className</span>: <span class=\"hljs-string\">&#x27;MainContext_1735315075962_firstMigration&#x27;</span>,\n})\n<span class=\"hljs-keyword\">export</span> <span class=\"hljs-class\"><span class=\"hljs-keyword\">class</span> <span class=\"hljs-title\">MainContext_1735315075962_firstMigration</span> <span class=\"hljs-keyword\">extends</span> <span class=\"hljs-title\">TaonBaseMigration</span> </span>{\n  anyTaonRepository = <span class=\"hljs-built_in\">this</span>.inject(AnyTaonRepository);\n\n  isReadyToRun(): <span class=\"hljs-built_in\">boolean</span> {\n    <span class=\"hljs-keyword\">return</span> <span class=\"hljs-literal\">true</span>;\n  }\n\n  <span class=\"hljs-keyword\">async</span> up(queryRunner: QueryRunner): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n    <span class=\"hljs-keyword\">await</span> queryRunner.addColumn(\n      <span class=\"hljs-string\">&#x27;users&#x27;</span>,\n      <span class=\"hljs-keyword\">new</span> TableColumn({\n        <span class=\"hljs-attr\">name</span>: <span class=\"hljs-string\">&#x27;displayName&#x27;</span>,\n        <span class=\"hljs-attr\">type</span>: <span class=\"hljs-string\">&#x27;varchar&#x27;</span>,\n        <span class=\"hljs-attr\">isNullable</span>: <span class=\"hljs-literal\">true</span>,\n      }),\n    );\n  }\n\n  <span class=\"hljs-keyword\">async</span> down(queryRunner: QueryRunner): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n    <span class=\"hljs-keyword\">await</span> queryRunner.dropColumn(<span class=\"hljs-string\">&#x27;users&#x27;</span>, <span class=\"hljs-string\">&#x27;displayName&#x27;</span>);\n  }\n}\n",
+codeblock15: "hasTable()",
 // @taonSkipNextLineCut
-codeblock15: "this.inject()",
+codeblock16: "hasColumn()",
 // @taonSkipNextLineCut
-codeblock16: "userRepository = this.inject(UserRepository);\n",
+codeblock17: "createTable()",
 // @taonSkipNextLineCut
-codeblock16Html: "userRepository = <span class=\"hljs-built_in\">this</span>.inject(UserRepository);\n",
+codeblock18: "addColumn()",
 // @taonSkipNextLineCut
-codeblock17: "QueryRunner",
+codeblock19: "dropColumn()",
 // @taonSkipNextLineCut
-codeblock18: "BEGIN TRANSACTION\n        │\n        ▼\n   EXECUTE up()\n        │\n    ┌───┴───┐\n    │       │\n SUCCESS   ERROR\n    │       │\n    ▼       ▼\n COMMIT   ROLLBACK\n",
+codeblock20: "queryRunner.query()",
 // @taonSkipNextLineCut
-codeblock18Html: "BEGIN TRANSACTION\n        │\n        ▼\n   EXECUTE up()\n        │\n    ┌───┴───┐\n    │       │\n SUCCESS   ERROR\n    │       │\n    ▼       ▼\n COMMIT   ROLLBACK\n",
+codeblock21: "ClassHelpers.getName()",
 // @taonSkipNextLineCut
-codeblock19: "taon release",
+codeblock22: "up()",
 // @taonSkipNextLineCut
-codeblock20: "taon migration:run\n",
+codeblock23: "down()",
 // @taonSkipNextLineCut
-codeblock20Html: "taon migration:run\n",
+codeblock24: "@TaonMigration({\n  className: 'MainContext_1735315075962_firstMigration',\n})\nexport class MainContext_1735315075962_firstMigration\n  extends TaonBaseMigration {\n\n  // Remove this method after implementing and reviewing the migration.\n  public isReadyToRun(): boolean {\n    return false;\n  }\n\n  async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> {\n    await queryRunner.query(`\n      ALTER TABLE \"users\" ADD COLUMN \"displayName\" TEXT;\n    `);\n\n    await queryRunner.query(`\n      CREATE INDEX IF NOT EXISTS \"idx_users_displayName\"\n      ON \"users\" (\"displayName\");\n    `);\n  }\n\n  async down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> {\n    await queryRunner.query(`\n      DROP INDEX IF EXISTS \"idx_users_displayName\";\n    `);\n\n    await queryRunner.query(`\n      ALTER TABLE \"users\" DROP COLUMN \"displayName\";\n    `);\n  }\n}\n",
 // @taonSkipNextLineCut
-codeblock21: "taon mr\n",
+codeblock24Html: "<span class=\"hljs-meta\">@TaonMigration</span>({\n  <span class=\"hljs-attr\">className</span>: <span class=\"hljs-string\">&#x27;MainContext_1735315075962_firstMigration&#x27;</span>,\n})\n<span class=\"hljs-keyword\">export</span> <span class=\"hljs-class\"><span class=\"hljs-keyword\">class</span> <span class=\"hljs-title\">MainContext_1735315075962_firstMigration</span>\n  <span class=\"hljs-keyword\">extends</span> <span class=\"hljs-title\">TaonBaseMigration</span> </span>{\n\n  <span class=\"hljs-comment\">// Remove this method after implementing and reviewing the migration.</span>\n  <span class=\"hljs-keyword\">public</span> isReadyToRun(): <span class=\"hljs-built_in\">boolean</span> {\n    <span class=\"hljs-keyword\">return</span> <span class=\"hljs-literal\">false</span>;\n  }\n\n  <span class=\"hljs-keyword\">async</span> up(queryRunner: Pick&lt;QueryRunner, <span class=\"hljs-string\">&#x27;query&#x27;</span>&gt;): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n    <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n      ALTER TABLE &quot;users&quot; ADD COLUMN &quot;displayName&quot; TEXT;\n    `</span>);\n\n    <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n      CREATE INDEX IF NOT EXISTS &quot;idx_users_displayName&quot;\n      ON &quot;users&quot; (&quot;displayName&quot;);\n    `</span>);\n  }\n\n  <span class=\"hljs-keyword\">async</span> down(queryRunner: Pick&lt;QueryRunner, <span class=\"hljs-string\">&#x27;query&#x27;</span>&gt;): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n    <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n      DROP INDEX IF EXISTS &quot;idx_users_displayName&quot;;\n    `</span>);\n\n    <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n      ALTER TABLE &quot;users&quot; DROP COLUMN &quot;displayName&quot;;\n    `</span>);\n  }\n}\n",
 // @taonSkipNextLineCut
-codeblock21Html: "taon mr\n",
+codeblock25: "ClassHelpers.getName()",
 // @taonSkipNextLineCut
-codeblock22: "MainContext_1735315075962_firstMigration\n",
+codeblock26: "import { ClassHelpers } from 'taon/src';\n\nconst className = ClassHelpers.getName(UserEntity);\n// An existing instance is also supported:\n// ClassHelpers.getName(userEntityInstance);\n",
 // @taonSkipNextLineCut
-codeblock22Html: "MainContext_1735315075962_firstMigration\n",
+codeblock26Html: "<span class=\"hljs-keyword\">import</span> { ClassHelpers } <span class=\"hljs-keyword\">from</span> <span class=\"hljs-string\">&#x27;taon/src&#x27;</span>;\n\n<span class=\"hljs-keyword\">const</span> className = ClassHelpers.getName(UserEntity);\n<span class=\"hljs-comment\">// An existing instance is also supported:</span>\n<span class=\"hljs-comment\">// ClassHelpers.getName(userEntityInstance);</span>\n",
 // @taonSkipNextLineCut
-codeblock23: "taon migration:revert 1735315075962\n",
+codeblock27: "async up(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> {\n  const tableName = ClassHelpers.getName(UserEntity);\n\n  await queryRunner.query(`\n    ALTER TABLE \"${tableName}\" ADD COLUMN \"avatar\" TEXT;\n  `);\n}\n\nasync down(queryRunner: Pick<QueryRunner, 'query'>): Promise<void> {\n  const tableName = ClassHelpers.getName(UserEntity);\n\n  await queryRunner.query(`\n    ALTER TABLE \"${tableName}\" DROP COLUMN \"avatar\";\n  `);\n}\n",
 // @taonSkipNextLineCut
-codeblock23Html: "taon migration:revert 1735315075962\n",
+codeblock27Html: "<span class=\"hljs-keyword\">async</span> up(queryRunner: Pick&lt;QueryRunner, <span class=\"hljs-string\">&#x27;query&#x27;</span>&gt;): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n  <span class=\"hljs-keyword\">const</span> tableName = ClassHelpers.getName(UserEntity);\n\n  <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n    ALTER TABLE &quot;<span class=\"hljs-subst\">${tableName}</span>&quot; ADD COLUMN &quot;avatar&quot; TEXT;\n  `</span>);\n}\n\n<span class=\"hljs-keyword\">async</span> down(queryRunner: Pick&lt;QueryRunner, <span class=\"hljs-string\">&#x27;query&#x27;</span>&gt;): <span class=\"hljs-built_in\">Promise</span>&lt;<span class=\"hljs-built_in\">void</span>&gt; {\n  <span class=\"hljs-keyword\">const</span> tableName = ClassHelpers.getName(UserEntity);\n\n  <span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n    ALTER TABLE &quot;<span class=\"hljs-subst\">${tableName}</span>&quot; DROP COLUMN &quot;avatar&quot;;\n  `</span>);\n}\n",
 // @taonSkipNextLineCut
-codeblock24: "down()",
+codeblock28: "UserEntity",
 // @taonSkipNextLineCut
-codeblock25: "DBRecreateMode",
+codeblock29: "WHERE",
 // @taonSkipNextLineCut
-codeblock26: "export enum DBRecreateMode {\n  DROP_DB__RUN_MIGRATIONS = 'DROP_DB__RUN_MIGRATIONS',\n  PRESERVE_DATA__RUN_MIGRATIONS = 'PRESERVE_DATA__RUN_MIGRATIONS',\n}\n",
+codeblock30: "CASE WHEN",
 // @taonSkipNextLineCut
-codeblock26Html: "<span class=\"hljs-keyword\">export</span> <span class=\"hljs-built_in\">enum</span> DBRecreateMode {\n  DROP_DB__RUN_MIGRATIONS = <span class=\"hljs-string\">&#x27;DROP_DB__RUN_MIGRATIONS&#x27;</span>,\n  PRESERVE_DATA__RUN_MIGRATIONS = <span class=\"hljs-string\">&#x27;PRESERVE_DATA__RUN_MIGRATIONS&#x27;</span>,\n}\n",
+codeblock31: "EXISTS",
 // @taonSkipNextLineCut
-codeblock27: "taon/src",
+codeblock32: "NOT EXISTS",
 // @taonSkipNextLineCut
-codeblock28: "DROP_DB__RUN_MIGRATIONS",
+codeblock33: "ON CONFLICT",
 // @taonSkipNextLineCut
-codeblock29: "PRESERVE_DATA__RUN_MIGRATIONS",
+codeblock34: "await queryRunner.query(`\n  UPDATE \"users\"\n  SET \"displayName\" = 'Anonymous'\n  WHERE \"displayName\" IS NULL;\n`);\n",
 // @taonSkipNextLineCut
-codeblock30: "DROP_DB__RUN_MIGRATIONS",
+codeblock34Html: "<span class=\"hljs-keyword\">await</span> queryRunner.query(<span class=\"hljs-string\">`\n  UPDATE &quot;users&quot;\n  SET &quot;displayName&quot; = &#x27;Anonymous&#x27;\n  WHERE &quot;displayName&quot; IS NULL;\n`</span>);\n",
 // @taonSkipNextLineCut
-codeblock31: "PRESERVE_DATA__RUN_MIGRATIONS",
+codeblock35: "CREATE TABLE IF NOT EXISTS",
 // @taonSkipNextLineCut
-codeblock32: "                  COMPANY CONTAINER\n                         │\n             ┌───────────┴───────────┐\n             │                       │\n             ▼                       ▼\n       AUTH APP-LIB             CUSTOMER APP-LIB\n             │                       │\n       Auth Entities           Customer Entities\n       Auth Repositories       Customer Repositories\n       Auth Migrations         Customer Migrations\n             │                       │\n             └───────────┬───────────┘\n                         │\n                         ▼\n                  MAIN APPLICATION\n                         │\n                         ▼\n                  TAON CONTEXTS\n                         │\n                         ▼\n                    DATABASES\n",
+codeblock36: "CREATE INDEX IF NOT EXISTS",
 // @taonSkipNextLineCut
-codeblock32Html: "                  COMPANY CONTAINER\n                         │\n             ┌───────────┴───────────┐\n             │                       │\n             ▼                       ▼\n       AUTH APP-LIB             CUSTOMER APP-LIB\n             │                       │\n       Auth Entities           Customer Entities\n       Auth Repositories       Customer Repositories\n       Auth Migrations         Customer Migrations\n             │                       │\n             └───────────┬───────────┘\n                         │\n                         ▼\n                  MAIN APPLICATION\n                         │\n                         ▼\n                  TAON CONTEXTS\n                         │\n                         ▼\n                    DATABASES\n",
+codeblock37: "DROP TABLE IF EXISTS",
 // @taonSkipNextLineCut
-codeblock33: "DROP_DB__RUN_MIGRATIONS",
+codeblock38: "DROP INDEX IF EXISTS",
 // @taonSkipNextLineCut
-codeblock34: "@taon-dev/sudo",
+codeblock39: "ALTER TABLE ADD COLUMN IF NOT EXISTS",
 // @taonSkipNextLineCut
-codeblock35: "down()",
+codeblock40: "ALTER TABLE DROP COLUMN IF EXISTS",
 // @taonSkipNextLineCut
-codeblock36: "                  DEVELOPMENT DATABASE\n                           │\n                           ▼\n                  EXPORT DATA SNAPSHOT\n                           │\n                           ▼\n                    MODIFY ENTITIES\n                           │\n                           ▼\n                  RECREATE DATABASE\n                           │\n                           ▼\n                  RESTORE DATA SNAPSHOT\n                           │\n                           ▼\n                   CONTINUE DEVELOPMENT\n",
+codeblock41: "down()",
 // @taonSkipNextLineCut
-codeblock36Html: "                  DEVELOPMENT DATABASE\n                           │\n                           ▼\n                  EXPORT DATA SNAPSHOT\n                           │\n                           ▼\n                    MODIFY ENTITIES\n                           │\n                           ▼\n                  RECREATE DATABASE\n                           │\n                           ▼\n                  RESTORE DATA SNAPSHOT\n                           │\n                           ▼\n                   CONTINUE DEVELOPMENT\n",
+codeblock42: "taon release",
 // @taonSkipNextLineCut
-codeblock37: "taon migration",
+codeblock43: "taon migration:run\n",
 // @taonSkipNextLineCut
-codeblock38: "taon m",
+codeblock43Html: "taon migration:run\n",
 // @taonSkipNextLineCut
-codeblock39: "taon migration:create",
+codeblock44: "taon mr\n",
 // @taonSkipNextLineCut
-codeblock40: "taon mc",
+codeblock44Html: "taon mr\n",
 // @taonSkipNextLineCut
-codeblock41: "taon migration:run",
+codeblock45: "MainContext_1735315075962_firstMigration\n",
 // @taonSkipNextLineCut
-codeblock42: "taon mr",
+codeblock45Html: "MainContext_1735315075962_firstMigration\n",
 // @taonSkipNextLineCut
-codeblock43: "taon migration:revert <timestamp>",
+codeblock46: "taon migration:revert 1735315075962\n",
 // @taonSkipNextLineCut
-codeblock44: "taon migration:create my-new-migration\ntaon mc my-new-migration\n",
+codeblock46Html: "taon migration:revert 1735315075962\n",
 // @taonSkipNextLineCut
-codeblock44Html: "taon migration:create my-new-migration\ntaon mc my-new-migration\n",
+codeblock47: "down()",
 // @taonSkipNextLineCut
-codeblock45: "taon migration:run\ntaon mr\n",
+codeblock48: "DBRecreateMode",
 // @taonSkipNextLineCut
-codeblock45Html: "taon migration:run\ntaon mr\n",
+codeblock49: "export enum DBRecreateMode {\n  DROP_DB__RUN_MIGRATIONS = 'DROP_DB__RUN_MIGRATIONS',\n  PRESERVE_DATA__RUN_MIGRATIONS = 'PRESERVE_DATA__RUN_MIGRATIONS',\n}\n",
 // @taonSkipNextLineCut
-codeblock46: "taon migration:revert 1794523651172\n",
+codeblock49Html: "<span class=\"hljs-keyword\">export</span> <span class=\"hljs-built_in\">enum</span> DBRecreateMode {\n  DROP_DB__RUN_MIGRATIONS = <span class=\"hljs-string\">&#x27;DROP_DB__RUN_MIGRATIONS&#x27;</span>,\n  PRESERVE_DATA__RUN_MIGRATIONS = <span class=\"hljs-string\">&#x27;PRESERVE_DATA__RUN_MIGRATIONS&#x27;</span>,\n}\n",
 // @taonSkipNextLineCut
-codeblock46Html: "taon migration:revert 1794523651172\n",
+codeblock50: "taon/src",
 // @taonSkipNextLineCut
-codeblock47: "taon migration\ntaon m\n",
+codeblock51: "DROP_DB__RUN_MIGRATIONS",
 // @taonSkipNextLineCut
-codeblock47Html: "taon migration\ntaon m\n",
+codeblock52: "PRESERVE_DATA__RUN_MIGRATIONS",
 // @taonSkipNextLineCut
-codeblock48: "isReadyToRun()",
+codeblock53: "DROP_DB__RUN_MIGRATIONS",
 // @taonSkipNextLineCut
-codeblock49: "false",
+codeblock54: "PRESERVE_DATA__RUN_MIGRATIONS",
 // @taonSkipNextLineCut
-codeblock50: "up()",
+codeblock55: "                  COMPANY CONTAINER\n                         │\n             ┌───────────┴───────────┐\n             │                       │\n             ▼                       ▼\n       AUTH APP-LIB             CUSTOMER APP-LIB\n             │                       │\n       Auth Entities           Customer Entities\n       Auth Repositories       Customer Repositories\n       Auth Migrations         Customer Migrations\n             │                       │\n             └───────────┬───────────┘\n                         │\n                         ▼\n                  MAIN APPLICATION\n                         │\n                         ▼\n                  TAON CONTEXTS\n                         │\n                         ▼\n                    DATABASES\n",
 // @taonSkipNextLineCut
-codeblock51: "down()",
+codeblock55Html: "                  COMPANY CONTAINER\n                         │\n             ┌───────────┴───────────┐\n             │                       │\n             ▼                       ▼\n       AUTH APP-LIB             CUSTOMER APP-LIB\n             │                       │\n       Auth Entities           Customer Entities\n       Auth Repositories       Customer Repositories\n       Auth Migrations         Customer Migrations\n             │                       │\n             └───────────┬───────────┘\n                         │\n                         ▼\n                  MAIN APPLICATION\n                         │\n                         ▼\n                  TAON CONTEXTS\n                         │\n                         ▼\n                    DATABASES\n",
 // @taonSkipNextLineCut
-codeblock52: "QueryRunner"
+codeblock56: "DROP_DB__RUN_MIGRATIONS",
+// @taonSkipNextLineCut
+codeblock57: "@taon-dev/sudo",
+// @taonSkipNextLineCut
+codeblock58: "down()",
+// @taonSkipNextLineCut
+codeblock59: "                  DEVELOPMENT DATABASE\n                           │\n                           ▼\n                  EXPORT DATA SNAPSHOT\n                           │\n                           ▼\n                    MODIFY ENTITIES\n                           │\n                           ▼\n                  RECREATE DATABASE\n                           │\n                           ▼\n                  RESTORE DATA SNAPSHOT\n                           │\n                           ▼\n                   CONTINUE DEVELOPMENT\n",
+// @taonSkipNextLineCut
+codeblock59Html: "                  DEVELOPMENT DATABASE\n                           │\n                           ▼\n                  EXPORT DATA SNAPSHOT\n                           │\n                           ▼\n                    MODIFY ENTITIES\n                           │\n                           ▼\n                  RECREATE DATABASE\n                           │\n                           ▼\n                  RESTORE DATA SNAPSHOT\n                           │\n                           ▼\n                   CONTINUE DEVELOPMENT\n",
+// @taonSkipNextLineCut
+codeblock60: "taon migration",
+// @taonSkipNextLineCut
+codeblock61: "taon m",
+// @taonSkipNextLineCut
+codeblock62: "taon migration:create",
+// @taonSkipNextLineCut
+codeblock63: "taon mc",
+// @taonSkipNextLineCut
+codeblock64: "taon migration:run",
+// @taonSkipNextLineCut
+codeblock65: "taon mr",
+// @taonSkipNextLineCut
+codeblock66: "taon migration:revert <timestamp>",
+// @taonSkipNextLineCut
+codeblock67: "taon migration:create my-new-migration\ntaon mc my-new-migration\n",
+// @taonSkipNextLineCut
+codeblock67Html: "taon migration:create my-new-migration\ntaon mc my-new-migration\n",
+// @taonSkipNextLineCut
+codeblock68: "taon migration:run\ntaon mr\n",
+// @taonSkipNextLineCut
+codeblock68Html: "taon migration:run\ntaon mr\n",
+// @taonSkipNextLineCut
+codeblock69: "taon migration:revert 1794523651172\n",
+// @taonSkipNextLineCut
+codeblock69Html: "taon migration:revert 1794523651172\n",
+// @taonSkipNextLineCut
+codeblock70: "taon migration\ntaon m\n",
+// @taonSkipNextLineCut
+codeblock70Html: "taon migration\ntaon m\n",
+// @taonSkipNextLineCut
+codeblock71: "isReadyToRun()",
+// @taonSkipNextLineCut
+codeblock72: "false",
+// @taonSkipNextLineCut
+codeblock73: "up()",
+// @taonSkipNextLineCut
+codeblock74: "down()",
+// @taonSkipNextLineCut
+codeblock75: "up()",
+// @taonSkipNextLineCut
+codeblock76: "down()"
   };
 
   headings: DocsHeading[] = [
@@ -212,18 +260,38 @@ codeblock52: "QueryRunner"
     "level": 2
   },
   {
+    "id": "why-explicit-sql-is-mandatory",
+    "title": "Why explicit SQL is mandatory",
+    "level": 3
+  },
+  {
+    "id": "mandatory-rules-for-developers-and-ai-coding-agents",
+    "title": "Mandatory rules for developers and AI coding agents",
+    "level": 3
+  },
+  {
     "id": "example-migration",
-    "title": "Example Migration",
+    "title": "Example migration",
     "level": 3
   },
   {
-    "id": "injecting-taon-repositories",
-    "title": "Injecting Taon Repositories",
+    "id": "resolving-class-names-with-classhelpers",
+    "title": "Resolving class names with ClassHelpers",
     "level": 3
   },
   {
-    "id": "transactions",
-    "title": "Transactions",
+    "id": "sql-conditions-are-allowed",
+    "title": "SQL conditions are allowed",
+    "level": 3
+  },
+  {
+    "id": "idempotency-and-sqlite-limitations",
+    "title": "Idempotency and SQLite limitations",
+    "level": 3
+  },
+  {
+    "id": "transactions-and-execution-safety",
+    "title": "Transactions and execution safety",
     "level": 3
   },
   {

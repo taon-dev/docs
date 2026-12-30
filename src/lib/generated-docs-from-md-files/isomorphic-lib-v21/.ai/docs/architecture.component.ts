@@ -102,21 +102,25 @@ codeblock36: "src/cli.ts",
 // @taonSkipNextLineCut
 codeblock37: "src/global.scss",
 // @taonSkipNextLineCut
-codeblock38: "taon build:lib\ntaon build:watch:lib\n",
+codeblock38: "taon build:watch\n",
 // @taonSkipNextLineCut
-codeblock38Html: "taon build:lib\ntaon build:watch:lib\n",
+codeblock38Html: "taon build:watch\n",
 // @taonSkipNextLineCut
-codeblock39: "taon app:normal\n",
+codeblock39: "taon build \n",
 // @taonSkipNextLineCut
-codeblock39Html: "taon app:normal\n",
+codeblock39Html: "taon build \n",
 // @taonSkipNextLineCut
-codeblock40: "taon app:websql",
+codeblock40: "taon app:normal\n",
 // @taonSkipNextLineCut
-codeblock41: "taon app:cloudflare",
+codeblock40Html: "taon app:normal\n",
 // @taonSkipNextLineCut
-codeblock42: "taon app:electron",
+codeblock41: "taon app:websql",
 // @taonSkipNextLineCut
-codeblock43: "taon app:normal"
+codeblock42: "taon app:cloudflare",
+// @taonSkipNextLineCut
+codeblock43: "taon app:electron",
+// @taonSkipNextLineCut
+codeblock44: "taon app:normal"
   };
 
   headings: DocsHeading[] = [

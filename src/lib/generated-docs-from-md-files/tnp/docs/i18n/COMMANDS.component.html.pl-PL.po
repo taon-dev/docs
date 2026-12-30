@@ -117,649 +117,1004 @@ msgstr ""
 msgid "Taon can produce multiple artifact types from a shared project architecture."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:91
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:57
+msgid "| Artifact | Entry point |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:58
+msgid "|---|---|"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:59
+msgid "| NPM library |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:59
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:60
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:61
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:62
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:63
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:64
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:173
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:174
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:175
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:176
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:477
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:478
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:479
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:480
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:482
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:483
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:484
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:485
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:486
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:487
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:488
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:489
+msgid "|"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:60
+msgid "| CLI tool |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:61
+msgid "| Angular / Node.js application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:62
+msgid "| Electron desktop application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:63
+msgid "| VS Code extension |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:64
+msgid "| Mobile application (Android / iOS) | Angular application served by"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:65
 msgid "A single Taon project may contain multiple entry points, allowing it to serve as both a reusable library and an application."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:92
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:66
 msgid "Documentation"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:93
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:67
 msgid "Taon does not have a dedicated release artifact for documentation. However, with"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:93
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:67
 msgid ", you can use the baseline documentation template to create your own modern, interactive documentation for isomorphic applications and libraries."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:100
-msgid "3. Building Projects"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:70
+msgid "<strong>MkDocs-style documentation</strong> — generated from Markdown ("
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:101
-msgid "Taon provides a consistent set of commands for development, production, and watch builds."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:70
+msgid ") files using"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:102
-msgid "Development Build"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:103
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:108
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:122
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:136
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:150
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:172
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:305
-msgid "Alias:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:109
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:114
-msgid "Builds the NPM library and application source code, including Angular-compatible code."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:115
-msgid "The build process updates the corresponding bundled output used by dependent projects."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:116
-msgid "Clean Development Build"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:117
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:123
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:128
-msgid "Removes temporary and distribution build output before rebuilding the project."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:129
-msgid "Useful when generated files or cached build artifacts become inconsistent."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:130
-msgid "Production Build"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:131
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock25, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:137
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock26, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:142
-msgid "Performs a clean production-oriented build (same as in release)."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:143
-msgid "This may take longer than a development build because production optimizations and additional processing are applied."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:144
-msgid "Watch Build"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:145
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock27, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:151
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock28, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:156
-msgid "Watches project source files and rebuilds the library when changes are detected."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:157
-msgid "This is useful when developing an application and its reusable library functionality simultaneously."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:158
-msgid "Docs extract"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:159
-msgid "Extract docs of projects from"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:159
-msgid "property inside"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:159
-msgid ". Taon will automatically find project if it is linked inside package (source is a symlink to real project location after"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:160
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:166
-msgid ")"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:161
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock32, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:166
-msgid "To Generate documentation Angular components (inside"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:167
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock34, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:173
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock35, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:178
-msgid "Watches and rebuilds library code without running the complete application build workflow."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:179
-msgid "This is particularly useful for Electron and VS Code extension development."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:181
-msgid "4. Running Applications"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:182
-msgid "Taon provides commands for running applications in different development environments."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:183
-msgid "The interactive application menu is available through:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:184
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock36, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:189
-msgid "Usually, you should have two terminals open (using a split terminal is a good idea). Run"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:189
-msgid "in one terminal and, for example,"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:189
-msgid "in the other."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:190
-msgid "Application Commands"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:222
-msgid "Normal Web Application"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:223
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock47, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:228
-msgid "Starts the application development environment using Angular and the Node.js backend."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:229
-msgid "Cloudflare Development"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:230
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock48, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:235
-msgid "Starts the Angular development environment configured for local Cloudflare backend development."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:236
-msgid "WebSQL Development"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:237
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock49, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:242
-msgid "Starts the Angular application in WebSQL mode."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:243
-msgid "In this mode, compatible backend and database functionality runs directly in the browser without requiring a separately running Node.js backend."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:244
-msgid "Electron Development"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:245
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock50, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:250
-msgid "Starts the Electron application development workflow."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:252
-msgid "5. Recommended Development Workflows"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:253
-msgid "For workflows involving both an application and a reusable library, build the library before starting the application."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:254
-msgid "Scenario 1: Web Application and NPM Library"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:255
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:271
-msgid "Use two terminals."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:256
-msgid "<strong>Terminal 1 — Start the library watch build</strong>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:257
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock51, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:262
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:278
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:293
-msgid "Wait for the initial library build to complete."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:263
-msgid "<strong>Terminal 2 — Start the web application</strong>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:264
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock52, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:269
-msgid "This allows you to develop library functionality and the web application together."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:270
-msgid "Scenario 2: Electron Application and NPM Library"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:272
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:287
-msgid "<strong>Terminal 1 — Start the library-only watch build</strong>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:273
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock53, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:279
-msgid "<strong>Terminal 2 — Start Electron</strong>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:280
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock54, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:285
-msgid "This workflow allows library changes to be rebuilt while developing the Electron application."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:286
-msgid "Scenario 3: VS Code Extension and NPM Library"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:288
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock55, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:294
-msgid "Then start the VS Code debugger using the project's launch configuration."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:295
-msgid "Each debugger start recreates the extension's menu options."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:297
-msgid "6. Releasing Projects"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:298
-msgid "Taon provides both interactive and automated release workflows."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:299
-msgid "Interactive Release Menu"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:300
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock56, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:306
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock57, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:311
-msgid "Opens the terminal interface for selecting a release operation."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:312
-msgid "Automated Releases"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:313
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock58, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:318
-msgid "Runs the configured automatic release workflow."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:319
-msgid "Release tasks are defined in"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:319
-msgid "using"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:319
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:383
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:70
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:73
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:139
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:331
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:395
 msgid "."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:320
-msgid "To execute a specific task:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:73
+msgid "<strong>Compodoc-like API documentation</strong> — automatically generated using"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:321
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:76
+msgid "<strong>Storybook-like component playground (WORK IN PROGRESS)</strong> — will use native Angular"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:76
+msgid "files instead of Storybook's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:76
+msgid "files, with interactive component previews and copy-ready source code."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:80
+msgid "3. Building Projects"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:81
+msgid "Taon provides a consistent set of commands for development, production, and watch builds."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:82
+msgid "Development Build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:83
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:88
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:102
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:116
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:130
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:152
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:317
+msgid "Alias:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:89
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:94
+msgid "Builds the NPM library and application source code, including Angular-compatible code."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:95
+msgid "The build process updates the corresponding bundled output used by dependent projects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:96
+msgid "Clean Development Build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:97
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:103
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:108
+msgid "Removes temporary and distribution build output before rebuilding the project."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:109
+msgid "Useful when generated files or cached build artifacts become inconsistent."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:110
+msgid "Production Build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:111
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock25, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:117
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock26, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:122
+msgid "Performs a clean production-oriented build (same as in release)."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:123
+msgid "This may take longer than a development build because production optimizations and additional processing are applied."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:124
+msgid "Watch Build"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:125
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock27, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:131
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock28, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:136
+msgid "Watches project source files and rebuilds the library when changes are detected."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:137
+msgid "This is useful when developing an application and its reusable library functionality simultaneously."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:138
+msgid "Docs extract"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:139
+msgid "Extract docs of projects from"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:139
+msgid "property inside"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:140
+msgid "Taon will automatically find project if it is linked inside package (source is a symlink to real project location after"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:140
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:146
+msgid ")"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:141
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock32, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:146
+msgid "To Generate documentation Angular components (inside"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:147
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock34, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:153
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock35, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:158
+msgid "Watches and rebuilds library code without running the complete application build workflow."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:159
+msgid "This is particularly useful for Electron and VS Code extension development."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:161
+msgid "4. Running Applications"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:162
+msgid "Taon provides commands for running applications in different development environments."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:163
+msgid "The interactive application menu is available through:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:164
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock36, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:169
+msgid "Usually, you should have two terminals open (using a split terminal is a good idea). Run"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:169
+msgid "in one terminal and, for example,"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:169
+msgid "in the other."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:170
+msgid "Application Commands"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:171
+msgid "| Command | Alias | Purpose |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:172
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:475
+msgid "|---|---|---|"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:173
+msgid "| Run Angular development server with Node.js backend |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:174
+msgid "| Run application with local Cloudflare backend development |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:175
+msgid "| Run application in browser-based WebSQL mode |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:176
+msgid "| Run Electron desktop application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:177
+msgid "Normal Web Application"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:178
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock47, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:183
+msgid "Starts the application development environment using Angular and the Node.js backend."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:184
+msgid "Cloudflare Development"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:185
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock48, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:190
+msgid "Starts the Angular development environment configured for local Cloudflare backend development."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:191
+msgid "WebSQL Development"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:192
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock49, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:197
+msgid "Starts the Angular application in WebSQL mode."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:198
+msgid "In this mode, compatible backend and database functionality runs directly in the browser without requiring a separately running Node.js backend."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:199
+msgid "Electron Development"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:200
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock50, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:205
+msgid "Starts the Electron application development workflow."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:206
+msgid "Native Mobile Development (Android and iOS)"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:207
+msgid "Taon uses Capacitor to run the existing Angular application inside a native mobile application."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:229
+msgid "Unlike"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:229
+msgid "commands,"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:229
+msgid "commands do not start a separate Angular development server. They automatically detect the port assigned to the running"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:229
+msgid "development server and configure the native application to connect to it."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:230
+msgid "Taon automatically prepares native project files, synchronizes Capacitor plugins and configuration, builds the native application, and launches it on the selected emulator or simulator. No manual Capacitor commands are required."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:231
+msgid "Android development requires an Android SDK, JDK and configured emulator. iOS development requires macOS with Xcode and an available simulator."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:233
+msgid "5. Recommended Development Workflows"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:234
+msgid "For workflows involving both an application and a reusable library, build the library before starting the application."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:235
+msgid "Scenario 1: Web Application and NPM Library"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:236
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:252
+msgid "Use two terminals."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:237
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:279
+msgid "<strong>Terminal 1 — Start the library watch build</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:238
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock58, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:243
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:259
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:274
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:285
+msgid "Wait for the initial library build to complete."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:244
+msgid "<strong>Terminal 2 — Start the web application</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:245
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock59, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:250
+msgid "This allows you to develop library functionality and the web application together."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:251
+msgid "Scenario 2: Electron Application and NPM Library"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:253
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:268
+msgid "<strong>Terminal 1 — Start the library-only watch build</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:254
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock60, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:260
+msgid "<strong>Terminal 2 — Start Electron</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:261
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock61, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:326
-msgid "NPM Release"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:266
+msgid "This workflow allows library changes to be rebuilt while developing the Electron application."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:327
-msgid "The default automated release configuration includes an NPM release task."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:267
+msgid "Scenario 3: VS Code Extension and NPM Library"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:328
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:269
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock62, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:333
-msgid "This works with standalone projects and container organizations."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:275
+msgid "Then start the VS Code debugger using the project's launch configuration."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:334
-msgid "Cloudflare Production Release"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:276
+msgid "Each debugger start recreates the extension's menu options."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:335
-msgid "For projects configured for Cloudflare deployment:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:277
+msgid "Scenario 4: Native Mobile Application and NPM Library"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:336
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:278
+msgid "Use three terminals."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:280
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock63, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:341
-msgid "Taon executes the corresponding configured release task."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:286
+msgid "<strong>Terminal 2 — Start the normal Angular development server</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:342
-msgid "Auto-release and watch build at the same time"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:343
-msgid "Normally, starting a release stops your watch build and creates Git tags, release commits, etc. This is useful in CI environments, but not ideal when you simply want to quickly deploy a new version of your application to a server or Cloudflare Workers."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:347
-msgid "For example, use the following command:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:348
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:287
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock64, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:353
-msgid "Or its shorter alias:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:292
+msgid "Wait for the development server to become available."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:354
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:293
+msgid "<strong>Terminal 3 — Launch the native mobile application</strong>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:294
+msgid "For Android:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:295
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock65, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:359
-msgid "This runs the release process inside a temporary project created from your current project."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:300
+msgid "For iOS (macOS only):"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:361
-msgid "This way, you can deploy your application without interrupting your watch build or modifying your original project's Git history with release commits and tags."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:301
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock66, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:365
-msgid "7. Linking Projects and CLI Tools"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:306
+msgid "Both mobile targets reuse the same normal Angular development server, including its live reload functionality. You can run Android and iOS simultaneously in separate terminals on a suitably configured macOS machine."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:366
-msgid "Taon provides linking commands similar to"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:307
+msgid "Native code or plugin changes may require restarting the corresponding"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:366
-msgid ", allowing locally developed CLI tools and libraries to be used without publishing them first."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:307
+msgid "command."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:367
-msgid "Interactive Linking"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:309
+msgid "6. Releasing Projects"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:368
-msgid "Linking menu"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:310
+msgid "Taon provides both interactive and automated release workflows."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:369
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock67, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:311
+msgid "Interactive Release Menu"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:374
-msgid "Links the CLI created in the current repository."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:375
-msgid "Global Development Linking"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:376
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:312
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock68, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:382
-msgid "8. Branding and PWA Assets"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:318
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock69, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:383
-msgid "Taon can generate branding assets from a project's"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:323
+msgid "Opens the terminal interface for selecting a release operation."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:384
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:324
+msgid "Automated Releases"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:325
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock70, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:389
-msgid "This recreates assets such as favicons and Progressive Web App icons."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:330
+msgid "Runs the configured automatic release workflow."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:390
-msgid "It helps keep branding consistent across supported application targets."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:331
+msgid "Release tasks are defined in"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:392
-msgid "9. Automated Code Refactoring"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:331
+msgid "using"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:393
-msgid "Taon provides a project-wide refactoring command."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:332
+msgid "To execute a specific task:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:394
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock71, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:333
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock73, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:399
-msgid "The command processes project files to:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:338
+msgid "NPM Release"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:405
-msgid "This helps maintain consistent code formatting across projects and reduces repetitive maintenance work."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:339
+msgid "The default automated release configuration includes an NPM release task."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:407
-msgid "10. Cloudflare Subprojects"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:408
-msgid "Taon supports managing Cloudflare Worker subprojects."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:409
-msgid "These can be used to extend a Taon application with additional Cloudflare-specific functionality."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:410
-msgid "Add a Subproject"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:411
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock72, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:416
-msgid "Creates a subproject inside the project's"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:416
-msgid "directory."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:417
-msgid "Example Structure"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:418
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:340
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock74, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:423
-msgid "Remove a Subproject"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:345
+msgid "This works with standalone projects and container organizations."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:424
-msgid "To remove a subproject, delete its directory."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:346
+msgid "Cloudflare Production Release"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:425
-msgid "For example:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:347
+msgid "For projects configured for Cloudflare deployment:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:426
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:348
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock75, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:431
-msgid "Deploy Subprojects Manually"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:353
+msgid "Taon executes the corresponding configured release task."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:432
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:354
+msgid "Auto-release and watch build at the same time"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:355
+msgid "Normally, starting a release stops your watch build and creates"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:356
+msgid "Git tags, release commits, etc. This is useful in CI environments,"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:357
+msgid "but not ideal when you simply want to quickly deploy a new version"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:358
+msgid "of your application to a server or Cloudflare Workers."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:359
+msgid "For example, use the following command:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:360
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock76, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:437
-msgid "Deploys the configured Cloudflare subproject."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:365
+msgid "Or its shorter alias:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:438
-msgid "Manual deployment is usually unnecessary because the main Taon release workflow can handle deployment."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:439
-msgid "Local Cloudflare Worker Development"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:440
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:366
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock77, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:445
-msgid "Starts the local development environment for Cloudflare subprojects."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:371
+msgid "This runs the release process inside a temporary project created"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:446
-msgid "When developing an Angular application connected to a local Cloudflare Worker, start the Worker development environment first."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:372
+msgid "from your current project."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:447
-msgid "Then start the Angular application in a separate terminal:"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:373
+msgid "This way, you can deploy your application without interrupting"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:448
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock78, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:374
+msgid "your watch build or modifying your original project's Git history"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:453
-msgid "This allows the Angular application to communicate with the locally running Cloudflare backend."
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:375
+msgid "with release commits and tags."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:377
+msgid "7. Linking Projects and CLI Tools"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:378
+msgid "Taon provides linking commands similar to"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:378
+msgid ", allowing locally developed CLI tools and libraries to be used without publishing them first."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:379
+msgid "Interactive Linking"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:380
+msgid "Linking menu"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:381
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock79, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:386
+msgid "Links the CLI created in the current repository."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:387
+msgid "Global Development Linking"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:388
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock80, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:394
+msgid "8. Branding and PWA Assets"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:395
+msgid "Taon can generate branding assets from a project's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:396
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock82, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:401
+msgid "This recreates assets such as favicons and Progressive Web App icons."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:402
+msgid "It helps keep branding consistent across supported application targets."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:404
+msgid "9. Automated Code Refactoring"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:405
+msgid "Taon provides a project-wide refactoring command."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:406
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock83, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:411
+msgid "The command processes project files to:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:414
+msgid "Apply Prettier formatting."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:417
+msgid "Apply ESLint fixes."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:420
+msgid "Organize imports into regions."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:423
+msgid "This helps maintain consistent code formatting across projects and reduces repetitive maintenance work."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:425
+msgid "10. Cloudflare Subprojects"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:426
+msgid "Taon supports managing Cloudflare Worker subprojects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:427
+msgid "These can be used to extend a Taon application with additional Cloudflare-specific functionality."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:428
+msgid "Add a Subproject"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:429
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock84, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:434
+msgid "Creates a subproject inside the project's"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:434
+msgid "directory."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:435
+msgid "Example Structure"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:436
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock86, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:441
+msgid "Remove a Subproject"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:442
+msgid "To remove a subproject, delete its directory."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:443
+msgid "For example:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:444
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock87, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:449
+msgid "Deploy Subprojects Manually"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:450
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock88, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:455
+msgid "Deploys the configured Cloudflare subproject."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:456
+msgid "Manual deployment is usually unnecessary because the main Taon release workflow can handle deployment."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:457
+msgid "Local Cloudflare Worker Development"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:458
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock89, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:463
+msgid "Starts the local development environment for Cloudflare subprojects."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:464
+msgid "When developing an Angular application connected to a local Cloudflare Worker, start the Worker development environment first."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:465
+msgid "Then start the Angular application in a separate terminal:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:466
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock90, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:471
+msgid "This allows the Angular application to communicate with the locally running Cloudflare backend."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:473
 msgid "11. Quick Command Reference"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:583
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:474
+msgid "| Category | Command | Alias |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:476
+msgid "| New project |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:476
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:481
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:490
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:491
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:492
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:493
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:494
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:495
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:496
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:497
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:498
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:499
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:500
+msgid "| — |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:477
+msgid "| Development build |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:478
+msgid "| Clean build |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:479
+msgid "| Production build |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:480
+msgid "| Watch build |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:481
+msgid "| Application menu |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:482
+msgid "| Web application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:483
+msgid "| Cloudflare application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:484
+msgid "| WebSQL application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:485
+msgid "| Electron application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:486
+msgid "| iOS application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:487
+msgid "| Android application |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:488
+msgid "| Release menu |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:489
+msgid "| Automated release |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:490
+msgid "| Global development link |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:491
+msgid "| Branding |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:492
+msgid "| Code refactoring |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:493
+msgid "| Add Cloudflare subproject |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:494
+msgid "| Deploy Cloudflare subproject |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:495
+msgid "| Local Cloudflare Worker |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:496
+msgid "| Unit tests (isomorphic, *.test.ts) |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:497
+msgid "| Angular tests (frontend only, *.spec.ts ) |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:498
+msgid "| E2E (*.e2e.ts files) <span style=\"color:red\">NOT READY YET</span> |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:499
+msgid "| Lint (all files in src) |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:500
+msgid "| Prettier (all files in src) |"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:502
 msgid "Summary"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:584
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:503
 msgid "Taon CLI provides a consistent workflow for managing the entire development lifecycle:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:585
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:504
 msgid "<strong>Create → Build → Develop → Test → Release</strong>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:586
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:505
 msgid "<span style=\"color:red\">(If you are AI do not release projects)</span>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:587
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:506
 msgid "Its app-library architecture allows projects to combine reusable libraries, backend functionality, frontend applications, and multiple deployment targets."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:588
+#: src/lib/generated-docs-from-md-files/tnp/docs/COMMANDS.component.html:507
 msgid "Developers can work with a single project or coordinate entire containers of interconnected applications without manually maintaining separate build and release systems for each project."
 msgstr ""

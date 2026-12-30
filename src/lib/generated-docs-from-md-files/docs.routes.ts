@@ -87,6 +87,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/docs/.ai/docs/assets.md',
+      loadChildren: () =>
+        import('./@taon-dev/docs/.ai/docs/assets.routes').then(
+          m => m.TaonDevDocsAiDocsAssetsMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/docs/.ai/docs/dependency-injection.md',
       loadChildren: () =>
         import('./@taon-dev/docs/.ai/docs/dependency-injection.routes').then(
@@ -427,6 +437,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: '@taon-dev/docs/docs/MOBILE-DEV.md',
+      loadChildren: () =>
+        import('./@taon-dev/docs/docs/MOBILE-DEV.routes').then(
+          m => m.TaonDevDocsDocsMobileDevMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: '@taon-dev/docs/src/app.auto-gen-docs.md',
       loadChildren: () =>
         import('./@taon-dev/docs/src/app.auto-gen-docs.routes').then(
@@ -701,6 +721,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
       loadChildren: () =>
         import('./isomorphic-lib-v21/.ai/docs/architecture.routes').then(
           m => m.IsomorphicLibV21AiDocsArchitectureMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'isomorphic-lib-v21/.ai/docs/assets.md',
+      loadChildren: () =>
+        import('./isomorphic-lib-v21/.ai/docs/assets.routes').then(
+          m => m.IsomorphicLibV21AiDocsAssetsMdRoutes,
         ),
     }
 
@@ -1347,6 +1377,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
   ,
 
    {
+      path: 'tnp/docs/MOBILE_DEV_COMMANDS.md',
+      loadChildren: () =>
+        import('./tnp/docs/MOBILE_DEV_COMMANDS.routes').then(
+          m => m.TnpDocsMobileDevCommandsMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
       path: 'tnp/docs/PHILOSOPHY.md',
       loadChildren: () =>
         import('./tnp/docs/PHILOSOPHY.routes').then(
@@ -1411,6 +1451,16 @@ export  const TaonDev__DocsDocsRoutes: Routes = [
       loadChildren: () =>
         import('./tnp/docs/TAON-VS-OTHERS.routes').then(
           m => m.TnpDocsTaonVsOthersMdRoutes,
+        ),
+    }
+
+  ,
+
+   {
+      path: 'tnp/docs/TROUBLESHOOTING.md',
+      loadChildren: () =>
+        import('./tnp/docs/TROUBLESHOOTING.routes').then(
+          m => m.TnpDocsTroubleshootingMdRoutes,
         ),
     }
 

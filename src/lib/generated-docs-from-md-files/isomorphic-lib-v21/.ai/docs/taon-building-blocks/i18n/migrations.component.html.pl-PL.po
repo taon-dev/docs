@@ -9,7 +9,7 @@ msgid "Taon Migrations"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:2
-msgid "Taon provides a database migration system built on top of <strong>TypeORM</strong>, supporting both traditional <strong>Node.js backends</strong> and <strong>WebSQL browser backends</strong> ."
+msgid "Taon provides a database migration system built on top of <strong>TypeORM</strong>, supporting <strong>Node.js backends</strong>, <strong>WebSQL browser backends</strong>, and <strong>Cloudflare Workers with D1</strong>."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:3
@@ -54,7 +54,7 @@ msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:21
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:37
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:111
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:130
 msgid "Short alias:"
 msgstr ""
 
@@ -123,410 +123,503 @@ msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:63
-msgid "After implementing and reviewing the migration, enable it:"
+msgid "After implementing and reviewing the migration, remove the generated"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:63
+msgid "override to enable it, as instructed in the generated template."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:64
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock8, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:69
 msgid "This prevents incomplete migration classes from being executed accidentally."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:70
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:65
 msgid "4. Writing Migrations"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:71
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:66
 msgid "Taon migrations extend"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:71
-msgid "and use TypeORM's"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:66
+msgid "and follow a mandatory <strong>SQL-only migration contract</strong> across all supported execution environments."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:71
-msgid "API."
+msgid "Both methods receive"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:71
+msgid ". Only"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:71
+msgid "may be used to perform database operations. TypeORM schema manipulation methods are no longer supported in Taon migrations."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:72
-msgid "Each migration implements two methods:"
+msgid "Why explicit SQL is mandatory"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:77
-msgid "Use TypeORM's"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:73
+msgid "Taon collects the ordered SQL statements before executing them against the target database. In particular, Cloudflare D1 migrations may be collected without access to the actual database. Every query must therefore be discoverable during collection, in exactly the order in which it will execute."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:77
-msgid "methods for schema operations such as creating tables, adding columns, and modifying indexes."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:78
-msgid "Raw SQL can be used when the TypeORM API does not support a required operation."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:79
-msgid "Example Migration"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:80
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock14, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:74
+msgid "Mandatory rules for developers and AI coding agents"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:85
-msgid "Injecting Taon Repositories"
+msgid "These are requirements, not optional best practices. AI coding agents must not generate legacy TypeORM migration patterns."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:86
-msgid "Migrations can access Taon repositories using"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:86
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:136
-msgid "."
+msgid "Example migration"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:87
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock16, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock24, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:92
-msgid "This can be useful for data transformations requiring application-level logic."
+msgid "Resolving class names with ClassHelpers"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:93
-msgid "For schema changes, prefer working directly with"
+msgid "Use"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:93
-msgid "to keep the migration explicit and predictable."
+msgid "to obtain the unique Taon class name from a class constructor or an instance."
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:94
-msgid "Transactions"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:95
-msgid "Generated migration templates include transaction handling."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:96
-msgid "Preserve the generated transaction behavior when modifying migration code:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:97
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock18, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:102
-msgid "Database engines may differ in their support for transactional schema changes. Always test migrations against the target database."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:103
-msgid "5. Running Migrations"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:104
-msgid "(Usually you don't need to do that since"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:104
-msgid "command includes migration run for every new release/deploy )"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:105
-msgid "Execute pending migrations across all detected contexts:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:106
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock20, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:112
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock21, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:117
-msgid "Unlike starting the full application, this command initializes the necessary application contexts, executes migrations, and then exits."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:118
-msgid "6. Reverting Migrations"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:119
-msgid "Taon supports reverting migrations using their timestamps."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:120
-msgid "For example, given the migration:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:121
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock22, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:126
-msgid "Use the timestamp:"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:127
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock23, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:132
-msgid "The terminal menu can also guide you through the revert process."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:133
-msgid "A migration's"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:133
-msgid "method defines how its changes are reversed."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:134
-msgid "<strong>Important:</strong> Reverting schema changes may cause data loss, particularly when dropping columns or tables. Always review the migration and back up important data before reverting production databases."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:135
-msgid "7. Database Recreation Modes"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:136
-msgid "Taon contexts support different database initialization strategies through"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:137
-msgid "The selected mode determines whether existing database data is preserved or recreated."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:138
-msgid "Available Modes"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:139
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock26, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:144
-msgid "(<strong>Websql mode</strong>) by default run DROP_DB__RUN_MIGRATIONS and\nyou can change it to PRESERVE_DATA__RUN_MIGRATIONS inside '@taon-dev/sudo'  package backoffice."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:99
+msgid "When an entity's database table name matches its Taon class name, this helper can be used to build SQL queries deterministically:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:146
-msgid "The enum is available from the"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:100
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock27, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:146
-msgid "package."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:105
+msgid "represents an existing imported entity class in your project. The helper resolves a class name, not arbitrary database metadata. If the entity uses a custom table name, use the actual table name instead. Keep historical migration identifiers stable: renaming an entity must not silently change the SQL of an existing migration. Use trusted, valid SQL identifiers; escape embedded double quotes if applicable."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:147
-msgid "Behavior Comparison"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:106
+msgid "SQL conditions are allowed"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:169
-msgid "Development Mode — Recreate Database"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:107
+msgid "The restriction applies to TypeScript/JavaScript control flow, not SQL expressions. The database may evaluate conditions at execution time using"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:170
-msgid "is the default development mode."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:107
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:115
+msgid ","
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:171
-msgid "It is useful when:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:107
+msgid ", and supported conditional DDL syntax."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:178
-msgid "However, <strong>this mode deletes existing database data</strong>."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:108
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock34, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:179
-msgid "Despite the mode's name, migrations are skipped during database recreation."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:113
+msgid "All SQL statements must still be collected regardless of the database state."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:180
-msgid "Persistent Mode — Preserve Data"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:114
+msgid "Idempotency and SQLite limitations"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:181
-msgid "keeps existing database data and applies pending migrations."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:115
+msgid "Prefer idempotent statements where supported, such as"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:182
-msgid "This mode is appropriate when database contents must survive application restarts or page reloads."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:115
+msgid ", and"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:183
-msgid "It is particularly important for production applications and persistent WebSQL environments."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:115
+msgid ". Individual statements are not required to be idempotent."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:184
-msgid "8. Sharing Migrations Between Projects"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:116
+msgid "SQLite and Cloudflare D1 do not support"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:185
-msgid "Taon migrations can be shared between standalone projects and container projects, just like other Taon framework classes."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:116
+msgid "or"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:186
-msgid "This is particularly useful for reusable application libraries that provide their own database entities and repositories."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:116
+msgid ". Use valid unconditional statements and rely on Taon's migration tracking to avoid rerunning completed migrations. Do not introduce JavaScript conditions to compensate for unsupported SQL syntax."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:187
-msgid "For example:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:117
+msgid "Complex schema changes may require creating a replacement table, copying data, dropping the old table, and renaming the replacement. Preserve constraints, indexes, triggers, and foreign-key relationships as appropriate. Test the full sequence against the target database engine and version."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:188
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock32, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:118
+msgid "Transactions and execution safety"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:193
-msgid "This allows database schema changes to remain close to the functionality that depends on them."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:119
+msgid "Transaction handling belongs to Taon's migration execution layer, not individual migration methods. Do not add manual transaction commands to migration SQL unless explicitly supported by the target execution mechanism."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:194
-msgid "Shared migration classes should be managed carefully to avoid duplicate registration or conflicting execution across contexts."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:120
+msgid "Atomic execution and migration tracking are important because not all SQL statements can safely be executed twice. A failed or partially applied migration must not be blindly retried. Review the database state and migration history before recovery."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:195
-msgid "9. Raw Migrations and Database Snapshots"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:121
+msgid "A"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:196
-msgid "Schema migrations are not always the best solution for restoring large amounts of development data."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:121
+msgid "method can reverse schema changes, but cannot necessarily restore deleted data. Review destructive operations and back up important data before production execution or rollback."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:197
-msgid "Since"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:122
+msgid "5. Running Migrations"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:197
-msgid "recreates the database by default in development mode, developers may need a convenient way to save and restore database contents."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:123
+msgid "(Usually you don't need to do that since"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:198
-msgid "Taon provides raw migration and data snapshot functionality through:"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:123
+msgid "command includes migration run for every new release/deploy )"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:200
-msgid "The Sudo backoffice can be used to create, export, and restore database snapshots."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:124
+msgid "Execute pending migrations across all detected contexts:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:201
-msgid "Schema Migrations vs. Raw Data Snapshots"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:125
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock43, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:238
-msgid "Example Development Workflow"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:239
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock36, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:244
-msgid "This is useful for preserving representative development data while working with frequently changing entity definitions."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:245
-msgid "Snapshots should be compatible with the target schema. Restoring data into a changed database structure may require transformation or additional validation."
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:246
-msgid "10. CLI Command Reference"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:278
-msgid "Create"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:279
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:131
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock44, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:284
-msgid "Run"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:136
+msgid "Unlike starting the full application, this command initializes the necessary application contexts, executes migrations, and then exits."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:285
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:137
+msgid "6. Reverting Migrations"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:138
+msgid "Taon supports reverting migrations using their timestamps."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:139
+msgid "For example, given the migration:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:140
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock45, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:290
-msgid "Revert"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:145
+msgid "Use the timestamp:"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:291
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:146
 msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock46, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:296
-msgid "Interactive Menu"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:151
+msgid "The terminal menu can also guide you through the revert process."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:297
-msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock47, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:152
+msgid "A migration's"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:302
-msgid "11. Recommended Practices"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:152
+msgid "method defines how its changes are reversed."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:153
+msgid "<strong>Important:</strong> Reverting schema changes may cause data loss, particularly when dropping columns or tables. Always review the migration and back up important data before reverting production databases."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:154
+msgid "7. Database Recreation Modes"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:155
+msgid "Taon contexts support different database initialization strategies through"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:155
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:341
+msgid "."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:156
+msgid "The selected mode determines whether existing database data is preserved or recreated."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:157
+msgid "Available Modes"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:158
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock49, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:163
+msgid "(<strong>Websql mode</strong>) by default run DROP_DB__RUN_MIGRATIONS and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:164
+msgid "you can change it to PRESERVE_DATA__RUN_MIGRATIONS inside '@taon-dev/sudo' package backoffice."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:165
+msgid "The enum is available from the"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:165
+msgid "package."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:166
+msgid "Behavior Comparison"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:188
+msgid "Development Mode — Recreate Database"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:189
+msgid "is the default development mode."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:190
+msgid "It is useful when:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:193
+msgid "Working on early database schemas."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:196
+msgid "Testing entities without preserving existing data."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:199
+msgid "Frequently changing database structures."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:202
+msgid "Recreating a clean development environment."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:205
+msgid "However, <strong>this mode deletes existing database data</strong>."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:206
+msgid "Despite the mode's name, migrations are skipped during database recreation."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:207
+msgid "Persistent Mode — Preserve Data"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:208
+msgid "keeps existing database data and applies pending migrations."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:209
+msgid "This mode is appropriate when database contents must survive application restarts or page reloads."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:210
+msgid "It is particularly important for production applications and persistent WebSQL environments."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:211
+msgid "8. Sharing Migrations Between Projects"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:212
+msgid "Taon migrations can be shared between standalone projects and container projects, just like other Taon framework classes."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:213
+msgid "This is particularly useful for reusable application libraries that provide their own database entities and repositories."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:214
+msgid "For example:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:215
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock55, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:220
+msgid "This allows database schema changes to remain close to the functionality that depends on them."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:221
+msgid "Shared migration classes should be managed carefully to avoid duplicate registration or conflicting execution across contexts."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:222
+msgid "9. Raw Migrations and Database Snapshots"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:223
+msgid "Schema migrations are not always the best solution for restoring large amounts of development data."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:224
+msgid "Since"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:224
+msgid "recreates the database by default in development mode, developers may need a convenient way to save and restore database contents."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:225
+msgid "Taon provides raw migration and data snapshot functionality through:"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:227
+msgid "The Sudo backoffice can be used to create, export, and restore database snapshots."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:228
+msgid "Schema Migrations vs. Raw Data Snapshots"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:265
+msgid "Example Development Workflow"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:266
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock59, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:271
+msgid "This is useful for preserving representative development data while working with frequently changing entity definitions."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:272
+msgid "Snapshots should be compatible with the target schema. Restoring data into a changed database structure may require transformation or additional validation."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:273
+msgid "10. CLI Command Reference"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:305
-msgid "<strong>Keep migrations in version control.</strong> Migration history should evolve alongside application code."
+msgid "Create"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:308
-msgid "<strong>Review generated migrations before enabling them.</strong> Generated classes start with"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:308
-msgid "returning"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:308
-msgid "for a reason."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:306
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock67, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:311
-msgid "Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed."
+msgid "Run"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:314
-msgid "Use raw SQL when necessary and account for database-specific behavior."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:312
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock68, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:317
-msgid "<strong>Test migrations in both Node.js and WebSQL when targeting both runtimes.</strong> Shared migration classes do not guarantee identical database engine behavior."
+msgid "Revert"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:320
-msgid "<strong>Use persistent database mode when data matters.</strong> Avoid destructive database recreation outside disposable development environments."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:318
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock69, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:323
-msgid "<strong>Use Sudo snapshots for development data.</strong> Schema migrations and database snapshots solve different problems."
+msgid "Interactive Menu"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:326
-msgid "<strong>Integrate migrations into release workflows.</strong> Validate database changes before deploying application code that depends on them."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:324
+msgid "<button type=\"button\" class=\"docs-code-copy\" aria-label=\"Copy code\" title=\"Copy code\" (click)=\"copyCode(context.codeblock70, $event)\">\n            <span class=\"material-icons\" aria-hidden=\"true\">content_copy</span>\n          </button>"
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:330
-msgid "Summary"
-msgstr ""
-
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:331
-msgid "Taon migrations provide a unified way to manage database evolution across Node.js and browser-based WebSQL applications."
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:329
+msgid "11. Recommended Practices"
 msgstr ""
 
 #: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:332
+msgid "<strong>Keep migrations in version control.</strong> Migration history should evolve alongside application code."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:335
+msgid "<strong>Review generated migrations before enabling them.</strong> Generated classes start with"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:335
+msgid "returning"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:335
+msgid "for a reason."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:338
+msgid "Reversible migrations make development and recovery easier, although some data changes cannot be fully reversed."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:341
+msgid "<strong>Use explicit SQL exclusively.</strong> Follow the SQL-only migration contract in both"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:341
+msgid "and"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:344
+msgid "<strong>Test migrations against every target runtime.</strong> Node.js, WebSQL and Cloudflare D1 may differ in supported SQL syntax and transaction behavior."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:347
+msgid "<strong>Use persistent database mode when data matters.</strong> Avoid destructive database recreation outside disposable development environments."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:350
+msgid "<strong>Use Sudo snapshots for development data.</strong> Schema migrations and database snapshots solve different problems."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:353
+msgid "<strong>Integrate migrations into release workflows.</strong> Validate database changes before deploying application code that depends on them."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:357
+msgid "Summary"
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:358
+msgid "Taon migrations provide a unified way to manage database evolution across Node.js, browser-based WebSQL, and Cloudflare D1 applications."
+msgstr ""
+
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:359
 msgid "The migration system integrates with Taon's context architecture, supports reusable migration classes, and can participate in automated build and deployment workflows."
 msgstr ""
 
-#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:333
-msgid "<strong>One migration architecture. Multiple execution environments. Consistent database evolution.</strong>"
+#: src/lib/generated-docs-from-md-files/isomorphic-lib-v21/.ai/docs/taon-building-blocks/migrations.component.html:360
+msgid "<strong>One migration architecture. Explicit SQL. Multiple execution environments. Consistent database evolution.</strong>"
 msgstr ""
